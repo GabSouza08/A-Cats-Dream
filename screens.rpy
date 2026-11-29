@@ -324,45 +324,46 @@ screen navigation():
     vbox:
         style_prefix "navigation"
 
-        xpos gui.navigation_xpos
+        xpos (0.5 if main_menu else gui.navigation_xpos)
+        xanchor (0.5 if main_menu else 0.0)
         yalign 0.5
 
         spacing gui.navigation_spacing
 
         if main_menu:
 
-            textbutton _("Start") action Start()
+            textbutton _("Start") action Start() at main_menu_button_hover
 
         else:
 
-            textbutton _("History") action ShowMenu("history")
+            textbutton _("History") action ShowMenu("history") at main_menu_button_hover
 
-            textbutton _("Save") action ShowMenu("save")
+            textbutton _("Save") action ShowMenu("save") at main_menu_button_hover
 
-        textbutton _("Load") action ShowMenu("load")
+        textbutton _("Load") action ShowMenu("load") at main_menu_button_hover
 
-        textbutton _("Preferences") action ShowMenu("preferences")
+        textbutton _("Preferences") action ShowMenu("preferences") at main_menu_button_hover
 
         if _in_replay:
 
-            textbutton _("End Replay") action EndReplay(confirm=True)
+            textbutton _("End Replay") action EndReplay(confirm=True) at main_menu_button_hover
 
         elif not main_menu:
 
-            textbutton _("Main Menu") action MainMenu()
+            textbutton _("Main Menu") action MainMenu() at main_menu_button_hover
 
-        textbutton _("About") action ShowMenu("about")
+        textbutton _("About") action ShowMenu("about") at main_menu_button_hover
 
         if renpy.variant("pc") or (renpy.variant("web") and not renpy.variant("mobile")):
 
             ## Help isn't necessary or relevant to mobile devices.
-            textbutton _("Help") action ShowMenu("help")
+            textbutton _("Help") action ShowMenu("help") at main_menu_button_hover
 
         if renpy.variant("pc"):
 
             ## The quit button is banned on iOS and unnecessary on Android and
             ## Web.
-            textbutton _("Quit") action Quit(confirm=not main_menu)
+            textbutton _("Quit") action Quit(confirm=not main_menu) at main_menu_button_hover
 
 
 style navigation_button is gui_button
@@ -387,26 +388,64 @@ screen main_menu():
     ## This ensures that any other menu screen is replaced.
     tag menu
 
-    add gui.main_menu_background
+    default menu_background = "gui/seriousmenu.jpg"
+    on "show" action SetScreenVariable("menu_background", "gui/seriousmenu.jpg" if renpy.random.randint(1, 100) <= 80 else "gui/jokemenu.png")
+
+    add menu_background at main_menu_background_motion
 
     ## This empty frame darkens the main menu.
     frame:
+        at main_menu_fade_in
         style "main_menu_frame"
 
     ## The use statement includes another screen inside this one. The actual
     ## contents of the main menu are in the navigation screen.
-    use navigation
+    fixed:
+        xfill True
+        yfill True
+        at main_menu_fade_in
+        use navigation
 
     if gui.show_name:
 
         vbox:
             style "main_menu_vbox"
+            at main_menu_title_motion
 
             text "[config.name!t]":
                 style "main_menu_title"
 
             text "[config.version]":
                 style "main_menu_version"
+
+
+transform main_menu_background_motion:
+    xalign 0.5
+    yalign 0.5
+    alpha 0.0
+    ease 1.0 alpha 1.0
+    zoom 1.0
+    ease 24.0 zoom 1.045
+    ease 24.0 zoom 1.0
+    repeat
+
+
+transform main_menu_fade_in:
+    alpha 0.0
+    ease 1.0 alpha 1.0
+
+
+transform main_menu_title_motion:
+    alpha 0.0
+    yoffset 12
+    ease 0.9 alpha 1.0 yoffset 0
+
+
+transform main_menu_button_hover:
+    on hover:
+        ease 0.12 zoom 1.06
+    on idle:
+        ease 0.12 zoom 1.0
 
 
 style main_menu_frame is empty
@@ -418,24 +457,31 @@ style main_menu_version is main_menu_text
 style main_menu_frame:
     xsize 420
     yfill True
+    xalign 0.5
 
     background "gui/overlay/main_menu.png"
 
 style main_menu_vbox:
-    xalign 1.0
-    xoffset -30
-    xmaximum 1200
+    xalign 0.5
+    xmaximum 380
     yalign 1.0
-    yoffset -30
+    yoffset -24
+    spacing 2
 
 style main_menu_text:
     properties gui.text_properties("main_menu", accent=True)
 
 style main_menu_title:
     properties gui.text_properties("title")
+    size 34
+    xalign 0.5
+    color "#ffffff"
 
 style main_menu_version:
     properties gui.text_properties("version")
+    size 16
+    xalign 0.5
+    color "#ffffff"
 
 
 ## Game Menu screen ############################################################
@@ -505,7 +551,8 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
 
                     transclude
 
-    use navigation
+    if not main_menu:
+        use navigation
 
     textbutton _("Return"):
         style "return_button"

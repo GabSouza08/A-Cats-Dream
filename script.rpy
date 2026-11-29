@@ -19,7 +19,7 @@ default hunger_lv = 0
 default lynx_pov = False
 default pairing_m_l = False
 default pairing_a_j = False
-default pairing_k = ""
+default pairing_k_v = False
 default ending = ""
 
 # lynx is a black cat (black york chocolate)
@@ -31,7 +31,6 @@ default ending = ""
 #ReCasted mod could also change chars names but idk
 #We also use the internal "Project Lumikka" Codename for ReCasted mod
 #for normal game, Project Golden Lily shall do
-#Also, Vivi reference to be added as she was the muse showdown champ
 
 #we are all witnesses to a tragedy.
 #todo: write the act 3/4, and the endings. if bad = mila dies by a decorative lily, lynx follows her and eats the lily himself to join her,
@@ -151,25 +150,25 @@ label splashscreen:
 
     hide text
 
-    scene cchla_ext
+#    scene cchla_ext
 
-    cm "Do you think, that maybe, there is a way out of this?"
+#    cm "Do you think, that maybe, there is a way out of this?"
 
-    k "I think it does. But, am I truly the one meant to be answering it?"
+#    k "I think it does. But, am I truly the one meant to be answering it?"
 
-    k "Do you take pity on me, just because i am another person soon to be expelled?"
+#    k "Do you take pity on me, just because i am another person soon to be expelled?"
 
-    k "Do you, sir?"
+#    k "Do you, sir?"
     
-    cm "I do not, because you deserved it, at the very end."
+#    cm "I do not, because you deserved it, at the very end."
 
-    k "So, tell me. What is the purpose of such thing? Just to say your concept of justice is better than ours?"
+#    k "So, tell me. What is the purpose of such thing? Just to say your concept of justice is better than ours?"
     
-    k "You are no different from those above us, you know that?"
+#    k "You are no different from those above us, you know that?"
 
-    k "You are a traitor. A liar. And all... For what?"
+#    k "You are a traitor. A liar. And all... For what?"
 
-    cm "So, its official. Love it, hate it, you are now free. For what, though? So, let it be."
+#    cm "So, its official. Love it, hate it, you are now free. For what, though? So, let it be."
 
     return
 
@@ -494,19 +493,7 @@ label start:
 
     m "Anyways... let us talk about something nicer, okay?"
 
-    "*Something walks by, breathing heavily*"
-
-    "Ah... i..."
-
-    "Hi, i... Can i get some food too?"
-
-    k "Who you may be...?"
-
-    v "I'm Vivienne."
-
-    m "Oh, i have seen you somewhere through here."
-
-    a "I wonder how many more people we can get"
+    a "I wonder how many more people we can get here."
 
     scene black with dissolve
 
@@ -525,7 +512,14 @@ label start:
     a "Soooo..."
     $ hunger_lv += 1
 
-    m "Just say already what you want, Artur!"
+    "*Something strolls by*"
+
+    "Huh? Who are you?"
+
+    "I... I am Vivienne."
+
+
+    m "Just say already what you want, Artur."
 
     j "Huh? Mila? Are you alright?"
 
@@ -608,9 +602,9 @@ label start:
     k "Wait for me!"
     $ hunger_lv += 1
 
-    scene black with dissolve 
+    scene black with dissolve
     with Pause(2)
-    
+
     show text _("A few minutes later, somewhere else...")
     with Pause(3)
     
@@ -657,9 +651,11 @@ label start:
     j "Sadly or not, i broke some things on the way and the college rep was destroyed."
     $ hunger_lv += 1
 
+    j "I ended causing up some uh, infraestructure damage? It was too costly to me to pay. And so, i was kicked."
+
     a "..."
 
-    a "Pretty cool i guess?"    
+    a "That's pretty badass i guess."
 
     a "Hopefully."
 
@@ -675,13 +671,21 @@ label start:
             pass
         
     
-    k "And i was expelled due to a riot. I mean, antifacist riot but-"
+    k "And i was expelled due to a riot. Like, art is meant to be liberating."
 
-    l "HE WON?"
+    l "I see. I heard of some... political protests happening. Was that your doing?"
 
-    k "Not yet, its in two days. but things seem grim."
+    k "Yeah, why? Proud of it?"
 
-    l "I see. But, like-"
+    l "That's cool, but not my kinda thing, i like the peacefulness."
+
+    v "Hey, it's me again. Whatchu guys talking about?"
+
+    m "How we got expelled. Or why. How was your way out, darling?"
+
+    v "Uh... what do you mean? I... don't call me that."
+
+    m "Oh, little thing, you're cute, i will give you that."
 
     "*suddenly someone passing by says something and grabs artur*"
 
@@ -689,15 +693,17 @@ label start:
 
     k "And there he goes...."
 
-    "*some other people also grab mila*"
+    "*Some other people also grab Mila.*"
+
+    k "What?"
 
     k "Seriously?"
 
-    "*Someone grabs Juju, and as you turn back... Lynx is already by someone arms. And you know you will be next.*"
+    "*Someone grabs Juju, and as you turn back... Lynx is already at someone else arms. And you know you will be next.*"
 
     k "Oh damn it. Ugh, those pesky people. I will find you."
-    $ hunger_lv += 1
 
+    $ hunger_lv += 1
 
     scene black with dissolve
 
@@ -768,7 +774,7 @@ label start:
                     "What to do?"
                     "Eat":
                         $ hunger_lv = 0
-                        $ lynx_pov = True
+                        $ lynx_event = True
                         "Your heartbeat quickens once more. But it's possibly just hunger"
                     "Wait for someone.":
                         k "Okay, can we? I'm going."
@@ -780,6 +786,8 @@ label start:
                 k "Yeah, sure."
                 k "But it needs to be really now? I just ate..."
                 j "Come on, it will be fun!"
+                k "Alright, if you say so."
+
             "Lynx":
                 $ hunger_lv += 1
                 $ discord.update(state=_("Chasing a hopeful soul..."), details=_("Act 3/4 - Across Our Lovely Reverie"))
@@ -809,6 +817,32 @@ label start:
                 l "Thanks...?"
                 $ hunger_lv += 1
                 l "...I guess now we should search for someone else? Juju perhaps?"
+                k "Why Juju?"
+                l "Why not Juju?"
+                k "I don't know?"
+                l "So do we go for her?"
+                k "I uh... This is all confusing. Yeah, let's go."
+                v "Hey! Found you both."
+                k "We are searching for the rest, did you find anyone on the way here?"
+                v "Hm, let me think... No, i didn't."
+                if pairing_m_l == False and lynx_rl < 3:
+                    l "Hm...."
+                    "He seems to be remembering something. What, though?"
+                    l "You seem familiar. *Tries to smell something*"
+                    v "Hm?"
+                    l "Oh, it's just.... Eh... This is strange now. *remembering a close memory*"
+                    l "Weren't you a person just... hours ago?"
+                    v "I was, but, i don't know, i got... expelled? I just got a letter saying i was expelled, then minutes later i woke up and-"
+                    k "We get it, Vivi. Trust me, i get it too."
+                    v "I see... That's less worse then, hopefully?"
+                    k "Yeah."
+                v "I heard of some festival though. Maybe they are there?"
+                l "Yeah, maybe. Do we check it?"
+                k "Sure!"
+                k "How did you find us though?"
+                v "I was strolling by. This is the RU, after all."
+                k "Fair enough. Let's keep walking, then."
+
             "Juju":
                 $ hunger_lv += 1
                 $ discord.update(state=_("Chasing a lovely dream..."), details=_("Act 3/4 - Across Our Lovely Reverie"))
@@ -826,6 +860,52 @@ label start:
                 $ hunger_lv += 1
                 j "Uh, no, sorry!"
                 j "We can always try to find everyone. let's.... try Lynx first?"
+                j "Like, i can swear he's always somewhere through here."
+                k "But he was taken away, no?"
+                j "....Oh yeah, there's that."
+                j "I can run there, can you though?"
+                k "Uh... can we not get dispersed already?"
+                j "Come on, it will be fun! Don't be lazy, Katie!"
+                k "I'm not lazy, you're just energetic."
+                $ juju_rl += 1
+                $ hunger_lv += 1
+                j "Thank you!"
+                k "No worries. We should keep walking to be honest. I think if we just...."
+                scene ccs_stadium with dissolve
+                j "Woah, you're kinda quick. No match for me, though!"
+                m "Uhhhh, are you two who i think?"
+                m "Oh, sure it is."
+                j "Heyy Mila!"
+                k "Found one."
+                m "Oh, pleased to see me? Hehe."
+                k "We need to find the rest."
+                m "I will be honest, i have no idea where they can be."
+                k "I don't know no more too. I found you here by accident, and..."
+                "*Some steps are heard*"
+                l "I.... ugh. I found my way out."
+                $ hunger_lv += 1
+                l "Not that far to be honest."
+                k "Can we leave now? Or do we just wait for the rest to suddenly appear?"
+                l "I have heard of a festival on the way here."
+                l "We can go there."
+                l "Or no, i don't know."
+                m "Festival of what?"
+                l "Flowers?"
+                m "You're gonna give one to someone? Maybe to Juju?"
+                j "HEY-"
+                l "I'M A CAT, I CANNOT-"
+                $ hunger_lv += 1
+                m "Hahahaha! Alright, Lyn, i get it."
+                m "Let's get going, then!"
+                j "Hey!"
+                j "Let's..."
+                m "Oh, i remember now. You used to be always round here. Running thru this place."
+                m "You're still as quick as ever."
+                j "I... thanks?"
+                k "She's hella quick, so please, DONT RUN I CANT-"
+                j "Gotchu!! *dashes back and forth*"
+                k "Aaaa- Okay, okay, calm down, let's walk. We will reach there either way."
+
             "Artur":
                 $ hunger_lv += 1
                 $ discord.update(state=_("Chasing a chaotic memory..."), details=_("Act 3/4 - Across Our Lovely Reverie"))
@@ -851,11 +931,48 @@ label start:
                 a "I think, first mission of today! Find Mila!"
                 k "Actually, that calico cat seems... familiar. Is it whom i think it is?"
                 j "HEEEEEY It's me!"
-
-    "Act 3 is incomplete."
+                k "Of course it's her. Guess my sights still as good as ever."
+                a "Yeah, but Juju is easy to see, it's unfair."
+                k "Woah, food. Was this always there?"
+                "*Bites on some food*"
+                $ hunger_lv = 0
+                j "Hey, leave some for me!"
+                k "*munch munch*"
+                j "*also eating*"
+                a "Hey... uhh.... you're all alright?"
+                a "*Also starts eating*"
+                k "I'm better now. Is everyone fine? Artur, are you better?"
+                $ artur_rl += 1
+                a "Sure i am, hehe!"
+                k "Sooooo?"
+                a "What? I am ready for whatever!"
+                j "Yeahhh, let's find the rest!"
+                k "All those things happening, i can't understand."
+                k "Why? \nOr how?"
+                k "I can only wonder about everything. All things happen so quickly, and.."
+                j "We are quicker, surely! Isn't it, Artur?"
+                a "Yeah!"
+                k "Thanks, guys. You're so fast sometimes i can barely keep up."
+                a "No worry! Now, can we get moving already!"
+                "*He walks away quickly on his feet.*"
+                j "Hey, i think we should follow him."
+                j "ARTURRRR WERE ARE YOU GOING!?!?"
+                a "*from a distance* THERES A FESTIVAL!"
+                k "STOP SCREAMING THE BOTH OF YOU!"
+                k "Thank you!"
+                j "You're welcome!!"
+                a "Ahhh can we just move already?"
+                j "You're impatient, okay."
+                j "We are going now!"
+                a "I HOPE SOOOO-"
+                k "CALM DOWN-"
+                j "Eh... Never change, Artur. Never change."
 
 label festival:
+    "Act 3 is incomplete."
+
     "This is still in progress. See you soon!"
+
     return
     
 label a_dreamy_requiem:
@@ -1074,6 +1191,38 @@ label at_worlds_end:
 
     "*The wind rustles once more.*"
 
+label heaven:
+
+    scene black with dissolve
+    with Pause(2)
+
+    show text _("In your heaven, I rest.")
+    with Pause(3)
+    hide text with dissolve
+
+    show text _("In your heaven, I SHALL rest...")
+    with Pause(3)
+    hide text with dissolve
+
+    show text _("Act 749189472148 C&*#PLETE")
+    with Pause(3)
+    hide text with dissolve
+    $ discord.update(state=_("Dead."), details=_("???????"))
+
+    show text _("Act ???? - a!Ç^)_.")
+    $ renpy.force_autosave()
+    with Pause(3)
+    hide text with dissolve
+
+    jump love
+
+label love:
+    python:
+        raise RuntimeError("Something bad happened, sorry for the inconvenience!")
+    return
+
+label vivi_katie:
+
     scene black with dissolve 
     with Pause(2)
     
@@ -1139,34 +1288,3 @@ label at_worlds_end:
     show text _("SubAct 1 - Dies Quo Viviana Rursus Amavit - Complete..")
     with Pause(3)
     hide text with dissolve
-
-label heaven:
-
-    scene black with dissolve 
-    with Pause(2)
-    
-    show text _("In your heaven, I rest.")
-    with Pause(3)
-    hide text with dissolve
-
-    show text _("In your heaven, I SHALL rest...")
-    with Pause(3)
-    hide text with dissolve
-    
-    show text _("Act 749189472148 C&*#PLETE")
-    with Pause(3)
-    hide text with dissolve
-    $ discord.update(state=_("Dead."), details=_("???????"))
-
-    show text _("Act ???? - a!Ç^)_.")
-    $ renpy.force_autosave()
-    with Pause(3)
-    hide text with dissolve
-
-    jump love
-
-
-label love:
-    python:
-        raise RuntimeError("Something bad happened, sorry for the inconvenience!")
-    return

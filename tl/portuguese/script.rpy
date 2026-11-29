@@ -1,59 +1,5 @@
 ﻿# TODO: Translation updated at 2026-11-03 17:03
 
-# game/script.rpy:143
-translate portuguese splashscreen_51341781:
-
-    # cm "Do you think, that maybe, there is a way out of this?"
-    cm "Você acha que talvez exista uma maneira de sair daqui?"
-
-# game/script.rpy:145
-translate portuguese splashscreen_686c43ba:
-
-    # k "I think it does. But, am I truly the one meant to be answering it?"
-    k "Acho que sim. Mas será que sou mesmo eu quem deve responder isso?"
-
-# game/script.rpy:147
-translate portuguese splashscreen_65709e8d:
-
-    # k "Do you take pity on me, just because i am another person soon to be expelled?"
-    k "Você tem pena de mim só porque sou mais uma pessoa prestes a ser jubilada?"
-
-# game/script.rpy:149
-translate portuguese splashscreen_6f420a96:
-
-    # k "Do you, sir?"
-    k "Tem, senhor?"
-
-# game/script.rpy:151
-translate portuguese splashscreen_a6d65e66:
-
-    # cm "I do not, because you deserved it, at the very end."
-    cm "Não, porque, no fim das contas, você mereceu."
-
-# game/script.rpy:153
-translate portuguese splashscreen_a9cb0f44:
-
-    # k "So, tell me. What is the purpose of such thing? Just to say your concept of justice is better than ours?"
-    k "Então me diga: qual é o propósito disso? Só dizer que a sua ideia de justiça é melhor que a nossa?"
-
-# game/script.rpy:155
-translate portuguese splashscreen_25e52d5a:
-
-    # k "You are no different from those above us, you know that?"
-    k "Você não é diferente daqueles que estão acima de nós, sabia?"
-
-# game/script.rpy:157
-translate portuguese splashscreen_c869acb1:
-
-    # k "You are a traitor. A liar. And all... For what?"
-    k "Você é um traidor. Um mentiroso. E tudo isso... pra quê?"
-
-# game/script.rpy:159
-translate portuguese splashscreen_8de99e8a:
-
-    # cm "So, its official. Love it, hate it, you are now free. For what, though? So, let it be."
-    cm "Então está decidido. Ame ou odeie, agora você está livre. Mas livre pra quê? Enfim, que assim seja."
-
 # game/script.rpy:176
 translate portuguese start_22381b93:
 
@@ -726,12 +672,6 @@ translate portuguese nuzzle_choice_cde0b58c:
     # a "Soooo..."
     a "Então..."
 
-# game/script.rpy:500
-translate portuguese nuzzle_choice_8e62688f:
-
-    # m "Just say already what you want, Artur!"
-    m "Fala logo o que você quer, Artur!"
-
 # game/script.rpy:502
 translate portuguese nuzzle_choice_58c13dc3:
 
@@ -1068,12 +1008,6 @@ translate portuguese nuzzle_choice_bb8e4b4e:
     # a "..."
     a "..."
 
-# game/script.rpy:632
-translate portuguese nuzzle_choice_87029bd5:
-
-    # a "Pretty cool i guess?"
-    a "Até que foi legal, eu acho?"
-
 # game/script.rpy:634
 translate portuguese nuzzle_choice_87ac109b_1:
 
@@ -1098,30 +1032,6 @@ translate portuguese nuzzle_choice_e03d172d:
     # a "Sure, seems a better idea!"
     a "Claro, parece uma ideia melhor!"
 
-# game/script.rpy:648
-translate portuguese nuzzle_choice_164f511d:
-
-    # k "And i was expelled due to a riot. I mean, antifacist riot but-"
-    k "E eu fui jubilada por causa de um protesto. Quer dizer, um protesto antifascista, mas—"
-
-# game/script.rpy:650
-translate portuguese nuzzle_choice_5ba5b023:
-
-    # l "HE WON?"
-    l "ELE VENCEU?"
-
-# game/script.rpy:652
-translate portuguese nuzzle_choice_6c5092cc:
-
-    # k "Not yet, its in two days. but things seem grim."
-    k "Ainda não, é daqui a dois dias. Mas as coisas parecem sombrias."
-
-# game/script.rpy:654
-translate portuguese nuzzle_choice_932b875c:
-
-    # l "I see. But, like-"
-    l "Entendi. Mas, tipo—"
-
 # game/script.rpy:656
 translate portuguese nuzzle_choice_8b6c7af8:
 
@@ -1140,23 +1050,11 @@ translate portuguese nuzzle_choice_0d05cebf:
     # k "And there he goes...."
     k "E lá se foi ele..."
 
-# game/script.rpy:662
-translate portuguese nuzzle_choice_b3a4fd46:
-
-    # "*some other people also grab mila*"
-    "*Algumas outras pessoas também agarram Mila*"
-
 # game/script.rpy:664
 translate portuguese nuzzle_choice_0d730294:
 
     # k "Seriously?"
     k "Sério?"
-
-# game/script.rpy:666
-translate portuguese nuzzle_choice_f5317b8f:
-
-    # "*Someone grabs Juju, and as you turn back... Lynx is already by someone arms. And you know you will be next.*"
-    "*Alguém agarra Juju e, quando você se vira... Lynx já está nos braços de alguém. E você sabe que será a próxima.*"
 
 # game/script.rpy:668
 translate portuguese nuzzle_choice_6f740c35:
@@ -2020,156 +1918,6 @@ translate portuguese whywedointhis3_4c0c658a:
     # a "I want to understand, actually. Why?"
     a "Na verdade, eu quero entender. Por quê?"
 
-# game/script.rpy:1050
-translate portuguese whywedointhis3_2db33fdd:
-
-    # k "Stand up and fight! Isn't this what you wished?"
-    k "Levante e lute! Não era isso que você queria?"
-
-# game/script.rpy:1052
-translate portuguese whywedointhis3_07bdde05:
-
-    # "....."
-    "....."
-
-# game/script.rpy:1054
-translate portuguese whywedointhis3_ae8a4abf:
-
-    # "I'm just another witness to this."
-    "Sou só mais uma testemunha disso."
-
-# game/script.rpy:1060
-translate portuguese whywedointhis3_dd779e05:
-
-    # v "Would you say i'm worthy of love?"
-    v "Você diria que sou digna de amor?"
-
-# game/script.rpy:1062
-translate portuguese whywedointhis3_9149c690:
-
-    # v "Give me a reason to believe!"
-    v "Me dê um motivo para acreditar!"
-
-# game/script.rpy:1064
-translate portuguese whywedointhis3_6a0a918c:
-
-    # v "Do i need to look at the heaven above..."
-    v "Será que preciso olhar para o céu..."
-
-# game/script.rpy:1066
-translate portuguese whywedointhis3_c0852bcf:
-
-    # v "...So that maybe all of this will suceed?"
-    v "...para que talvez tudo isso dê certo?"
-
-# game/script.rpy:1068
-translate portuguese whywedointhis3_82091822:
-
-    # k "..."
-    k "..."
-
-# game/script.rpy:1070
-translate portuguese whywedointhis3_632db495:
-
-    # v "Scattered hearts across the floor,"
-    v "Corações espalhados pelo chão,"
-
-# game/script.rpy:1072
-translate portuguese whywedointhis3_902614c1:
-
-    # v "I can't believe no more that maybe there's..."
-    v "Já não consigo acreditar que talvez exista..."
-
-# game/script.rpy:1074
-translate portuguese whywedointhis3_a5e4e313:
-
-    # v "...a reason, to believe and maybe a..."
-    v "...um motivo para acreditar e talvez uma..."
-
-# game/script.rpy:1076
-translate portuguese whywedointhis3_7e3d2828:
-
-    # v "Shot at heaven's love again!"
-    v "Chance de encontrar o amor do céu outra vez!"
-
-# game/script.rpy:1078
-translate portuguese whywedointhis3_d390a0fa:
-
-    # v_k "In aeternum in (Forever in a)"
-    v_k "In aeternum in (Para sempre em um)"
-
-# game/script.rpy:1080
-translate portuguese whywedointhis3_00f52e32:
-
-    # v_k "Somnio Amoeno (Lovely dream)"
-    v_k "Somnio Amoeno (Sonho adorável)"
-
-# game/script.rpy:1082
-translate portuguese whywedointhis3_918bfbaa:
-
-    # v_k "Vix exspecto ut (I can't wait to)"
-    v_k "Vix exspecto ut (Mal posso esperar para)"
-
-# game/script.rpy:1084
-translate portuguese whywedointhis3_72dfd7aa:
-
-    # v_k "Videam quomodo sentiatur (See how it feels to-)"
-    v_k "Videam quomodo sentiatur (Ver como é sentir—)"
-
-# game/script.rpy:1086
-translate portuguese whywedointhis3_338b0a45:
-
-    # k "Love me again at last!"
-    k "Ame-me de novo, enfim!"
-
-# game/script.rpy:1088
-translate portuguese whywedointhis3_f0ae0cb9:
-
-    # v "Shred the worries of my heart!"
-    v "Destrua as angústias do meu coração!"
-
-# game/script.rpy:1090
-translate portuguese whywedointhis3_27d4a753:
-
-    # k "Let all dreams bloom again!"
-    k "Deixe todos os sonhos florescerem outra vez!"
-
-# game/script.rpy:1092
-translate portuguese whywedointhis3_005bdc30:
-
-    # v "Don't let this tragedy be how it ends!"
-    v "Não deixe que esta tragédia seja o nosso fim!"
-
-# game/script.rpy:1094
-translate portuguese whywedointhis3_4004ca92:
-
-    # k "Wake me up from this evanescent memento-"
-    k "Desperte-me desta lembrança efêmera—"
-
-# game/script.rpy:1096
-translate portuguese whywedointhis3_439362b2:
-
-    # v "Why do you think you can save us from this lament-"
-    v "Por que pensa que pode nos salvar deste lamento—"
-
-# game/script.rpy:1098
-translate portuguese whywedointhis3_fcc82bbb:
-
-    # v_k "I am all i could ever be for you!"
-    v_k "Sou tudo o que eu poderia ser por você!"
-
-# game/script.rpy:1100
-translate portuguese whywedointhis3_c2983b85:
-
-    # v_k "I am all but a dying dream for you."
-    v_k "Sou apenas um sonho que morre para você."
-
-# game/script.rpy:1102
-translate portuguese whywedointhis3_6c89058d:
-
-    # "The flowers bloom once more."
-    "As flores florescem mais uma vez."
-
 translate portuguese strings:
 
     # game/script.rpy:154
@@ -2201,18 +1949,6 @@ translate portuguese strings:
     new "SubAto 1 - Dies Quo Viviana Rursus Amavit - Completo"
 
 # TODO: Translation updated at 2026-11-25 11:07
-
-# game/script.rpy:497
-translate portuguese nuzzle_choice_54eb3a99:
-
-    # "*Something walks by, breathing heavily*"
-    "*Alguém passa por perto, respirando com dificuldade*"
-
-# game/script.rpy:499
-translate portuguese nuzzle_choice_e5d03fe8:
-
-    # "Ah... i..."
-    "Ah... eu..."
 
 # game/script.rpy:744
 translate portuguese before_storm_f9519f94:
@@ -2646,12 +2382,6 @@ translate portuguese lynx_trigger_dfb449a4:
     # j "HEEEEEY It's me!"
     j "EIIII, sou eu!"
 
-# game/script.rpy:845
-translate portuguese lynx_trigger_da05f89b:
-
-    # "Act 3 is incomplete."
-    "O Ato 3 está incompleto."
-
 # game/script.rpy:848
 translate portuguese festival_8230bf41:
 
@@ -2695,4 +2425,866 @@ translate portuguese strings:
     # game/script.rpy:507
     old "Act 2 Coming Soon"
     new "Ato 2 Em Breve"
+
+# TODO: Translation updated at 2026-11-27 13:05
+
+# game/script.rpy:532
+translate portuguese nuzzle_choice_28a2eb8e:
+
+    # m "Just say already what you want, Artur."
+    m "Diz logo o que você quer, Artur."
+
+# game/script.rpy:664
+translate portuguese nuzzle_choice_c4873d3a:
+
+    # j "I ended causing up some uh, infraestructure damage? It was too costly to me to pay. And so, i was kicked."
+    j "Acabei causando, ah, danos à infraestrutura? Ficou caro demais para eu pagar. E aí fui expulsa."
+
+# game/script.rpy:668
+translate portuguese nuzzle_choice_1aba195f:
+
+    # a "That's pretty badass i guess."
+    a "Isso foi bem radical, eu acho."
+
+# game/script.rpy:684
+translate portuguese nuzzle_choice_9114f608:
+
+    # k "And i was expelled due to a riot. Like, art is meant to be liberating."
+    k "E eu fui expulsa por causa de um motim. Tipo, a arte deveria ser libertadora."
+
+# game/script.rpy:686
+translate portuguese nuzzle_choice_60c76424:
+
+    # l "I see. I heard of some... political protests happening. Was that your doing?"
+    l "Entendi. Ouvi falar de alguns... protestos políticos acontecendo. Foi você que organizou?"
+
+# game/script.rpy:688
+translate portuguese nuzzle_choice_e80e0d55:
+
+    # k "Yeah, why? Proud of it?"
+    k "É, por quê? Orgulhoso?"
+
+# game/script.rpy:690
+translate portuguese nuzzle_choice_bec4ac61:
+
+    # l "That's cool, but not my kinda thing, i like the peacefulness."
+    l "Legal, mas não é muito a minha praia. Gosto de tranquilidade."
+
+# game/script.rpy:692
+translate portuguese nuzzle_choice_44ec242c:
+
+    # v "Hey, it's me again. Whatchu guys talking about?"
+    v "Oi, sou eu de novo. Sobre o que vocês estão conversando?"
+
+# game/script.rpy:694
+translate portuguese nuzzle_choice_9d8445e7:
+
+    # m "How we got expelled. Or why. How was your way out, darling?"
+    m "Sobre como fomos expulsos. Ou por quê. E você, querida, como foi parar aqui?"
+
+# game/script.rpy:696
+translate portuguese nuzzle_choice_68320d48:
+
+    # v "Uh... what do you mean? I... don't call me that."
+    v "Ah... o que quer dizer? Eu... não me chama assim."
+
+# game/script.rpy:698
+translate portuguese nuzzle_choice_638d5412:
+
+    # m "Oh, little thing, you're cute, i will give you that."
+    m "Ah, coisinha, você é fofa, tenho que admitir."
+
+# game/script.rpy:706
+translate portuguese nuzzle_choice_8270bc5d:
+
+    # "*Some other people also grab Mila.*"
+    "*Outras pessoas também pegam Mila.*"
+
+# game/script.rpy:708
+translate portuguese nuzzle_choice_93334484:
+
+    # k "What?"
+    k "O quê?"
+
+# game/script.rpy:712
+translate portuguese nuzzle_choice_dd2a0c05:
+
+    # "*Someone grabs Juju, and as you turn back... Lynx is already at someone else arms. And you know you will be next.*"
+    "*Alguém pega Juju e, quando você olha para trás... Lynx já está nos braços de outra pessoa. E você sabe que será a próxima.*"
+
+# game/script.rpy:799
+translate portuguese lynx_trigger_83e34f6b:
+
+    # k "Alright, if you say so."
+    k "Tudo bem, se você diz."
+
+# game/script.rpy:871
+translate portuguese lynx_trigger_b6802d72:
+
+    # k "Of course it's her. Guess my sights still as good as ever."
+    k "É claro que é ela. Acho que minha visão ainda está ótima."
+
+# TODO: Translation updated at 2026-11-28 19:20
+
+# game/script.rpy:497
+translate portuguese nuzzle_choice_2e05137d:
+
+    # a "I wonder how many more people we can get here."
+    a "Quantas pessoas mais será que a gente consegue reunir por aqui?"
+
+# game/script.rpy:516
+translate portuguese nuzzle_choice_9126e6df:
+
+    # "*Something strolls by*"
+    "*Algo passa por perto*"
+
+# game/script.rpy:518
+translate portuguese nuzzle_choice_b0b02119:
+
+    # "Huh? Who are you?"
+    "Hã? Quem é você?"
+
+# game/script.rpy:520
+translate portuguese nuzzle_choice_f3fb1110:
+
+    # "I... I am Vivienne."
+    "Eu... eu sou Vivienne."
+
+# game/script.rpy:822
+translate portuguese lynx_trigger_e7aa4647:
+
+    # k "Why Juju?"
+    k "Por que a Juju?"
+
+# game/script.rpy:823
+translate portuguese lynx_trigger_f88c44ac:
+
+    # l "Why not Juju?"
+    l "Por que não a Juju?"
+
+# game/script.rpy:824
+translate portuguese lynx_trigger_78db3464:
+
+    # k "I don't know?"
+    k "Não sei?"
+
+# game/script.rpy:825
+translate portuguese lynx_trigger_af62bf1e:
+
+    # l "So do we go for her?"
+    l "Então, vamos atrás dela?"
+
+# game/script.rpy:826
+translate portuguese lynx_trigger_961a1428:
+
+    # k "I uh... This is all confusing. Yeah, let's go."
+    k "Eu... ah... isso tudo é confuso. É, vamos."
+
+# game/script.rpy:827
+translate portuguese lynx_trigger_b40a30da:
+
+    # v "Hey! Found you both."
+    v "Ei! Encontrei vocês dois."
+
+# game/script.rpy:828
+translate portuguese lynx_trigger_87a9b180:
+
+    # k "We are searching for the rest, did you find anyone on the way here?"
+    k "Estamos procurando os outros. Encontrou alguém pelo caminho?"
+
+# game/script.rpy:829
+translate portuguese lynx_trigger_de85ab90:
+
+    # v "Hm, let me think... No, i didn't."
+    v "Hum, deixa eu pensar... Não, não encontrei."
+
+# game/script.rpy:831
+translate portuguese lynx_trigger_aa58bd52:
+
+    # l "Hm...."
+    l "Hum..."
+
+# game/script.rpy:832
+translate portuguese lynx_trigger_5cafdfe7:
+
+    # "He seems to be remembering something. What, though?"
+    "Parece que ele está se lembrando de algo. Mas do quê?"
+
+# game/script.rpy:833
+translate portuguese lynx_trigger_20571bb7:
+
+    # l "You seem familiar. *Tries to smell something*"
+    l "Você me parece familiar. *Tenta sentir seu cheiro*"
+
+# game/script.rpy:834
+translate portuguese lynx_trigger_0e3a929a:
+
+    # v "Hm?"
+    v "Hum?"
+
+# game/script.rpy:835
+translate portuguese lynx_trigger_28453ae4:
+
+    # l "Oh, it's just.... Eh... This is strange now. *remembering a close memory*"
+    l "Ah, é que... Isso é estranho. *Lembrando-se de uma memória próxima*"
+
+# game/script.rpy:836
+translate portuguese lynx_trigger_c501d7d6:
+
+    # l "Weren't you a person just... hours ago?"
+    l "Você não era uma pessoa até... algumas horas atrás?"
+
+# game/script.rpy:837
+translate portuguese lynx_trigger_f4af4d31:
+
+    # v "I was, but, i don't know, i got... expelled? I just got a letter saying i was expelled, then minutes later i woke up and-"
+    v "Eu era, mas não sei, fui... expulsa? Recebi uma carta dizendo que tinha sido expulsa e, minutos depois, acordei e—"
+
+# game/script.rpy:838
+translate portuguese lynx_trigger_3448bc05:
+
+    # k "We get it, Vivi. Trust me, i get it too."
+    k "A gente entendeu, Vivi. Acredite, eu também entendo."
+
+# game/script.rpy:839
+translate portuguese lynx_trigger_046c83af:
+
+    # v "I see... That's less worse then, hopefully?"
+    v "Entendi... Então não é tão ruim, espero?"
+
+# game/script.rpy:840
+translate portuguese lynx_trigger_c3b40072:
+
+    # k "Yeah."
+    k "É."
+
+# game/script.rpy:841
+translate portuguese lynx_trigger_8756567f:
+
+    # v "I heard of some festival though. Maybe they are there?"
+    v "Ouvi falar de um festival, porém. Talvez eles estejam lá?"
+
+# game/script.rpy:842
+translate portuguese lynx_trigger_b43cf10c:
+
+    # l "Yeah, maybe. Do we check it?"
+    l "É, talvez. Vamos dar uma olhada?"
+
+# game/script.rpy:843
+translate portuguese lynx_trigger_745d0824:
+
+    # k "Sure!"
+    k "Claro!"
+
+# game/script.rpy:844
+translate portuguese lynx_trigger_988bf53f:
+
+    # k "How did you find us though?"
+    k "Mas como encontrou a gente?"
+
+# game/script.rpy:845
+translate portuguese lynx_trigger_b6f1fedd:
+
+    # v "I was strolling by. This is the RU, after all."
+    v "Eu estava passeando. Estamos na RU, afinal."
+
+# game/script.rpy:846
+translate portuguese lynx_trigger_6b9c1712:
+
+    # k "Fair enough. Let's keep walking, then."
+    k "Faz sentido. Vamos continuar andando, então."
+
+# game/script.rpy:865
+translate portuguese lynx_trigger_d76ec944:
+
+    # j "Like, i can swear he's always somewhere through here."
+    j "Tipo, eu juro que ele está sempre por aqui."
+
+# game/script.rpy:866
+translate portuguese lynx_trigger_ef39a38a:
+
+    # k "But he was taken away, no?"
+    k "Mas não levaram ele?"
+
+# game/script.rpy:867
+translate portuguese lynx_trigger_00e2d723:
+
+    # j "....Oh yeah, there's that."
+    j "Ah... é verdade."
+
+# game/script.rpy:868
+translate portuguese lynx_trigger_ec448c9f:
+
+    # j "I can run there, can you though?"
+    j "Eu consigo correr até lá. Mas você consegue?"
+
+# game/script.rpy:869
+translate portuguese lynx_trigger_e5f9771b:
+
+    # k "Uh... can we not get dispersed already?"
+    k "Ah... a gente pode parar de se separar?"
+
+# game/script.rpy:870
+translate portuguese lynx_trigger_9bffe280:
+
+    # j "Come on, it will be fun! Don't be lazy, Katie!"
+    j "Vamos, vai ser divertido! Não seja preguiçosa, Katie!"
+
+# game/script.rpy:871
+translate portuguese lynx_trigger_660b62e8:
+
+    # k "I'm not lazy, you're just energetic."
+    k "Eu não sou preguiçosa, você que é elétrica."
+
+# game/script.rpy:874
+translate portuguese lynx_trigger_4550029c:
+
+    # j "Thank you!"
+    j "Obrigada!"
+
+# game/script.rpy:875
+translate portuguese lynx_trigger_816b9da7:
+
+    # k "No worries. We should keep walking to be honest. I think if we just...."
+    k "Imagina. Acho melhor continuarmos andando, para falar a verdade. Acho que se a gente só..."
+
+# game/script.rpy:877
+translate portuguese lynx_trigger_b2527e0b:
+
+    # j "Woah, you're kinda quick. No match for me, though!"
+    j "Uau, você é bem rápida. Mas não tão rápida quanto eu!"
+
+# game/script.rpy:878
+translate portuguese lynx_trigger_563e2282:
+
+    # m "Uhhhh, are you two who i think?"
+    m "Ahhh, vocês são quem eu estou pensando?"
+
+# game/script.rpy:879
+translate portuguese lynx_trigger_40df10f0:
+
+    # m "Oh, sure it is."
+    m "Ah, sim, são vocês."
+
+# game/script.rpy:880
+translate portuguese lynx_trigger_6358a33f:
+
+    # j "Heyy Mila!"
+    j "Oii, Mila!"
+
+# game/script.rpy:881
+translate portuguese lynx_trigger_2f16edb2:
+
+    # k "Found one."
+    k "Encontrei uma."
+
+# game/script.rpy:882
+translate portuguese lynx_trigger_173e43d4:
+
+    # m "Oh, pleased to see me? Hehe."
+    m "Ah, estava com saudade? Hehe."
+
+# game/script.rpy:883
+translate portuguese lynx_trigger_5c87a407:
+
+    # k "We need to find the rest."
+    k "Precisamos encontrar os outros."
+
+# game/script.rpy:884
+translate portuguese lynx_trigger_56311567:
+
+    # m "I will be honest, i have no idea where they can be."
+    m "Sendo sincera, não faço ideia de onde eles estão."
+
+# game/script.rpy:885
+translate portuguese lynx_trigger_7a0348f4:
+
+    # k "I don't know no more too. I found you here by accident, and..."
+    k "Eu também já não sei. Encontrei você aqui por acaso, e..."
+
+# game/script.rpy:886
+translate portuguese lynx_trigger_f717469f:
+
+    # "*Some steps are heard*"
+    "*Ouvem-se alguns passos*"
+
+# game/script.rpy:887
+translate portuguese lynx_trigger_1612662b:
+
+    # l "I.... ugh. I found my way out."
+    l "Eu... ah. Consegui sair."
+
+# game/script.rpy:889
+translate portuguese lynx_trigger_553d4b03:
+
+    # l "Not that far to be honest."
+    l "Não foi tão longe, na verdade."
+
+# game/script.rpy:890
+translate portuguese lynx_trigger_25cdb901:
+
+    # k "Can we leave now? Or do we just wait for the rest to suddenly appear?"
+    k "Podemos ir embora? Ou vamos só esperar os outros aparecerem do nada?"
+
+# game/script.rpy:891
+translate portuguese lynx_trigger_6d907d8f:
+
+    # l "I have heard of a festival on the way here."
+    l "Ouvi falar de um festival pelo caminho."
+
+# game/script.rpy:892
+translate portuguese lynx_trigger_8b49c94b:
+
+    # l "We can go there."
+    l "Podemos ir até lá."
+
+# game/script.rpy:893
+translate portuguese lynx_trigger_d152fe00:
+
+    # l "Or no, i don't know."
+    l "Ou não... não sei."
+
+# game/script.rpy:894
+translate portuguese lynx_trigger_56031761:
+
+    # m "Festival of what?"
+    m "Festival de quê?"
+
+# game/script.rpy:895
+translate portuguese lynx_trigger_385c8bc0:
+
+    # l "Flowers?"
+    l "Flores?"
+
+# game/script.rpy:896
+translate portuguese lynx_trigger_24928549:
+
+    # m "You're gonna give one to someone? Maybe to Juju?"
+    m "Vai dar uma para alguém? Talvez para a Juju?"
+
+# game/script.rpy:897
+translate portuguese lynx_trigger_85c137ea:
+
+    # j "HEY-"
+    j "EI—"
+
+# game/script.rpy:898
+translate portuguese lynx_trigger_b021f023:
+
+    # l "I'M A CAT, I CANNOT-"
+    l "EU SOU UM GATO, NÃO POSSO—"
+
+# game/script.rpy:900
+translate portuguese lynx_trigger_9345a3c7:
+
+    # m "Hahahaha! Alright, Lyn, i get it."
+    m "Hahahaha! Tá bom, Lyn, entendi."
+
+# game/script.rpy:901
+translate portuguese lynx_trigger_526f5ff3:
+
+    # m "Let's get going, then!"
+    m "Vamos nessa, então!"
+
+# game/script.rpy:902
+translate portuguese lynx_trigger_cd88fbb2:
+
+    # j "Hey!"
+    j "Ei!"
+
+# game/script.rpy:903
+translate portuguese lynx_trigger_b729bab8:
+
+    # j "Let's..."
+    j "Vamos..."
+
+# game/script.rpy:904
+translate portuguese lynx_trigger_300f833d:
+
+    # m "Oh, i remember now. You used to be always round here. Running thru this place."
+    m "Ah, lembrei. Você vivia por aqui, correndo por todo canto."
+
+# game/script.rpy:905
+translate portuguese lynx_trigger_aa5b4741:
+
+    # m "You're still as quick as ever."
+    m "Você continua tão rápida quanto antes."
+
+# game/script.rpy:906
+translate portuguese lynx_trigger_4f139cf9:
+
+    # j "I... thanks?"
+    j "Eu... obrigada?"
+
+# game/script.rpy:907
+translate portuguese lynx_trigger_cf0f987a:
+
+    # k "She's hella quick, so please, DONT RUN I CANT-"
+    k "Ela é rápida demais, então, por favor, NÃO CORRA, EU NÃO CONSIGO—"
+
+# game/script.rpy:908
+translate portuguese lynx_trigger_80d13efe:
+
+    # j "Gotchu!! *dashes back and forth*"
+    j "Entendi!! *Sai correndo de um lado para o outro*"
+
+# game/script.rpy:909
+translate portuguese lynx_trigger_1b6a1f20:
+
+    # k "Aaaa- Okay, okay, calm down, let's walk. We will reach there either way."
+    k "Aaaa— Tudo bem, tudo bem, calma. Vamos andando. A gente chega de qualquer jeito."
+
+# game/script.rpy:937
+translate portuguese lynx_trigger_93a02c04:
+
+    # a "Yeah, but Juju is easy to see, it's unfair."
+    a "É, mas é fácil enxergar a Juju. Não vale!"
+
+# game/script.rpy:938
+translate portuguese lynx_trigger_f8be61a8:
+
+    # k "Woah, food. Was this always there?"
+    k "Uau, comida. Isso sempre esteve aqui?"
+
+# game/script.rpy:939
+translate portuguese lynx_trigger_ee0b20c9:
+
+    # "*Bites on some food*"
+    "*Morde um pouco da comida*"
+
+# game/script.rpy:941
+translate portuguese lynx_trigger_2bd4b194:
+
+    # j "Hey, leave some for me!"
+    j "Ei, deixa um pouco pra mim!"
+
+# game/script.rpy:942
+translate portuguese lynx_trigger_b2e814f8:
+
+    # k "*munch munch*"
+    k "*nhac, nhac*"
+
+# game/script.rpy:943
+translate portuguese lynx_trigger_db97cca3:
+
+    # j "*also eating*"
+    j "*também comendo*"
+
+# game/script.rpy:944
+translate portuguese lynx_trigger_021b089e:
+
+    # a "Hey... uhh.... you're all alright?"
+    a "Ei... ahm... vocês estão bem?"
+
+# game/script.rpy:945
+translate portuguese lynx_trigger_07cd193b:
+
+    # a "*Also starts eating*"
+    a "*Também começa a comer*"
+
+# game/script.rpy:946
+translate portuguese lynx_trigger_be98a506:
+
+    # k "I'm better now. Is everyone fine? Artur, are you better?"
+    k "Estou melhor. Todo mundo está bem? Artur, você está melhor?"
+
+# game/script.rpy:948
+translate portuguese lynx_trigger_aacaa3ae:
+
+    # a "Sure i am, hehe!"
+    a "Claro que estou, hehe!"
+
+# game/script.rpy:949
+translate portuguese lynx_trigger_4efa7e5d:
+
+    # k "Sooooo?"
+    k "E então?"
+
+# game/script.rpy:950
+translate portuguese lynx_trigger_eb1678cd:
+
+    # a "What? I am ready for whatever!"
+    a "O quê? Estou pronto para qualquer coisa!"
+
+# game/script.rpy:951
+translate portuguese lynx_trigger_2f94bafe:
+
+    # j "Yeahhh, let's find the rest!"
+    j "Ééé, vamos encontrar os outros!"
+
+# game/script.rpy:952
+translate portuguese lynx_trigger_e5599ca2:
+
+    # k "All those things happening, i can't understand."
+    k "Com tudo isso acontecendo, não consigo entender."
+
+# game/script.rpy:953
+translate portuguese lynx_trigger_6b669257:
+
+    # k "Why? \nOr how?"
+    k "Por quê? \nOu como?"
+
+# game/script.rpy:954
+translate portuguese lynx_trigger_74e178c9:
+
+    # k "I can only wonder about everything. All things happen so quickly, and.."
+    k "Só consigo me perguntar sobre tudo. As coisas acontecem tão rápido e..."
+
+# game/script.rpy:955
+translate portuguese lynx_trigger_785d116d:
+
+    # j "We are quicker, surely! Isn't it, Artur?"
+    j "A gente é mais rápida, não é, Artur?"
+
+# game/script.rpy:956
+translate portuguese lynx_trigger_3f350d08:
+
+    # a "Yeah!"
+    a "É!"
+
+# game/script.rpy:957
+translate portuguese lynx_trigger_e8323a0e:
+
+    # k "Thanks, guys. You're so fast sometimes i can barely keep up."
+    k "Obrigada, gente. Vocês são tão rápidos que mal consigo acompanhar."
+
+# game/script.rpy:958
+translate portuguese lynx_trigger_d42793b0:
+
+    # a "No worry! Now, can we get moving already!"
+    a "Não se preocupem! Agora, vamos logo!"
+
+# game/script.rpy:959
+translate portuguese lynx_trigger_002520f9:
+
+    # "*He walks away quickly on his feet.*"
+    "*Ele sai andando depressa*"
+
+# game/script.rpy:960
+translate portuguese lynx_trigger_907801f9:
+
+    # j "Hey, i think we should follow him."
+    j "Ei, acho que a gente devia ir atrás dele."
+
+# game/script.rpy:961
+translate portuguese lynx_trigger_47abe9df:
+
+    # j "ARTURRRR WERE ARE YOU GOING!?!?"
+    j "ARTURRRR, PRA ONDE VOCÊ VAI?!"
+
+# game/script.rpy:962
+translate portuguese lynx_trigger_13cd738f:
+
+    # a "*from a distance* THERES A FESTIVAL!"
+    a "*de longe* TEM UM FESTIVAL!"
+
+# game/script.rpy:963
+translate portuguese lynx_trigger_877714e3:
+
+    # k "STOP SCREAMING THE BOTH OF YOU!"
+    k "PAREM DE GRITAR, VOCÊS DOIS!"
+
+# game/script.rpy:964
+translate portuguese lynx_trigger_e631c89a:
+
+    # k "Thank you!"
+    k "Obrigada!"
+
+# game/script.rpy:965
+translate portuguese lynx_trigger_7529b4f3:
+
+    # j "You're welcome!!"
+    j "De nada!!"
+
+# game/script.rpy:966
+translate portuguese lynx_trigger_cbe27499:
+
+    # a "Ahhh can we just move already?"
+    a "Ahhh, podemos continuar logo?"
+
+# game/script.rpy:967
+translate portuguese lynx_trigger_64fe1c64:
+
+    # j "You're impatient, okay."
+    j "Você é impaciente, sabia?"
+
+# game/script.rpy:968
+translate portuguese lynx_trigger_2158409a:
+
+    # j "We are going now!"
+    j "Vamos logo!"
+
+# game/script.rpy:969
+translate portuguese lynx_trigger_adf7352b:
+
+    # a "I HOPE SOOOO-"
+    a "ESPERO QUE SIMMMM—"
+
+# game/script.rpy:970
+translate portuguese lynx_trigger_7ec6780c:
+
+    # k "CALM DOWN-"
+    k "CALMA—"
+
+# game/script.rpy:971
+translate portuguese lynx_trigger_83470d10:
+
+    # j "Eh... Never change, Artur. Never change."
+    j "Ah... Nunca mude, Artur. Nunca mude."
+
+# game/script.rpy:974
+translate portuguese festival_da05f89b:
+
+    # "Act 3 is incomplete."
+    "O Ato 3 está incompleto."
+
+# game/script.rpy:1235
+translate portuguese vivi_katie_2db33fdd:
+
+    # k "Stand up and fight! Isn't this what you wished?"
+    k "Levante-se e lute! Não era isso que você queria?"
+
+# game/script.rpy:1237
+translate portuguese vivi_katie_07bdde05:
+
+    # "....."
+    "....."
+
+# game/script.rpy:1239
+translate portuguese vivi_katie_ae8a4abf:
+
+    # "I'm just another witness to this."
+    "Sou só mais uma testemunha disso."
+
+# game/script.rpy:1245
+translate portuguese vivi_katie_dd779e05:
+
+    # v "Would you say i'm worthy of love?"
+    v "Você diria que sou digna de amor?"
+
+# game/script.rpy:1247
+translate portuguese vivi_katie_9149c690:
+
+    # v "Give me a reason to believe!"
+    v "Dê-me um motivo para acreditar!"
+
+# game/script.rpy:1249
+translate portuguese vivi_katie_6a0a918c:
+
+    # v "Do i need to look at the heaven above..."
+    v "Será que preciso olhar para o céu..."
+
+# game/script.rpy:1251
+translate portuguese vivi_katie_c0852bcf:
+
+    # v "...So that maybe all of this will suceed?"
+    v "...Para que talvez tudo isso dê certo?"
+
+# game/script.rpy:1253
+translate portuguese vivi_katie_82091822:
+
+    # k "..."
+    k "..."
+
+# game/script.rpy:1255
+translate portuguese vivi_katie_632db495:
+
+    # v "Scattered hearts across the floor,"
+    v "Corações espalhados pelo chão,"
+
+# game/script.rpy:1257
+translate portuguese vivi_katie_902614c1:
+
+    # v "I can't believe no more that maybe there's..."
+    v "Já não consigo acreditar que talvez exista..."
+
+# game/script.rpy:1259
+translate portuguese vivi_katie_a5e4e313:
+
+    # v "...a reason, to believe and maybe a..."
+    v "...um motivo para acreditar e talvez uma..."
+
+# game/script.rpy:1261
+translate portuguese vivi_katie_7e3d2828:
+
+    # v "Shot at heaven's love again!"
+    v "Chance de encontrar o amor do céu outra vez!"
+
+# game/script.rpy:1263
+translate portuguese vivi_katie_d390a0fa:
+
+    # v_k "In aeternum in (Forever in a)"
+    v_k "In aeternum in (Para sempre em um)"
+
+# game/script.rpy:1265
+translate portuguese vivi_katie_00f52e32:
+
+    # v_k "Somnio Amoeno (Lovely dream)"
+    v_k "Somnio Amoeno (Sonho encantador)"
+
+# game/script.rpy:1267
+translate portuguese vivi_katie_918bfbaa:
+
+    # v_k "Vix exspecto ut (I can't wait to)"
+    v_k "Vix exspecto ut (Mal posso esperar para)"
+
+# game/script.rpy:1269
+translate portuguese vivi_katie_72dfd7aa:
+
+    # v_k "Videam quomodo sentiatur (See how it feels to-)"
+    v_k "Videam quomodo sentiatur (Ver como é sentir—)"
+
+# game/script.rpy:1271
+translate portuguese vivi_katie_338b0a45:
+
+    # k "Love me again at last!"
+    k "Me ame outra vez, enfim!"
+
+# game/script.rpy:1273
+translate portuguese vivi_katie_f0ae0cb9:
+
+    # v "Shred the worries of my heart!"
+    v "Despedace as preocupações do meu coração!"
+
+# game/script.rpy:1275
+translate portuguese vivi_katie_27d4a753:
+
+    # k "Let all dreams bloom again!"
+    k "Deixe todos os sonhos florescerem outra vez!"
+
+# game/script.rpy:1277
+translate portuguese vivi_katie_005bdc30:
+
+    # v "Don't let this tragedy be how it ends!"
+    v "Não deixe que essa tragédia seja o nosso fim!"
+
+# game/script.rpy:1279
+translate portuguese vivi_katie_4004ca92:
+
+    # k "Wake me up from this evanescent memento-"
+    k "Acorde-me deste momento fugaz—"
+
+# game/script.rpy:1281
+translate portuguese vivi_katie_439362b2:
+
+    # v "Why do you think you can save us from this lament-"
+    v "Por que você acha que pode nos salvar deste lamento—"
+
+# game/script.rpy:1283
+translate portuguese vivi_katie_fcc82bbb:
+
+    # v_k "I am all i could ever be for you!"
+    v_k "Sou tudo que eu poderia ser por você!"
+
+# game/script.rpy:1285
+translate portuguese vivi_katie_c2983b85:
+
+    # v_k "I am all but a dying dream for you."
+    v_k "Sou apenas um sonho que morre para você."
+
+# game/script.rpy:1287
+translate portuguese vivi_katie_6c89058d:
+
+    # "The flowers bloom once more."
+    "As flores florescem mais uma vez."
 
