@@ -23,7 +23,7 @@ define gui.show_name = True
 
 ## The version of the game.
 
-define config.version = "0.4"
+define config.version = "0.5"
 
 
 ## Text that is placed on the game's about screen. Place the text between the
@@ -33,7 +33,7 @@ define gui.about = _p("""
 A game created during the Digital Games course.\n
 Made originally as a board game, turned digital as a VN.\n
 Special thanks to Izaquiel, for giving me the final push to start making this game.\n
-And also for playtesting this.... Right?\n
+And also for playtesting this, Enrico, Joel, Hudson, and Pedro.... Thanks! Right?\n
 Now featuring Discord RPC and some extras.\n
 OST soon when i stop procrastinating for once.
 """)
