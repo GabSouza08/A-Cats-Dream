@@ -4,285 +4,285 @@
 translate portuguese achievement_examples_d8711bec:
 
     # "Here are some examples of granting achievements during the game."
-    ""
+    "Aqui estão alguns exemplos de como conceder conquistas durante o jogo."
 
 # game/achievements.rpy:286
 translate portuguese achievement_examples_f4dbad3f:
 
     # "First up: the sample achievement."
-    ""
+    "Primeiro, a conquista de exemplo."
 
 # game/achievements.rpy:287
 translate portuguese achievement_examples_61389930:
 
     # "Next, a progress achievement. This one needs [progress_achievement.stat_max] steps to complete. You have [progress_achievement.stat_progress] steps completed."
-    ""
+    "Agora, uma conquista com progresso. Ela exige [progress_achievement.stat_max] etapas para ser concluída. Você já concluiu [progress_achievement.stat_progress] etapas."
 
 # game/achievements.rpy:292
 translate portuguese achievement_example_add_progress_b42a4323:
 
     # "Added 1 step. You now have [progress_achievement.stat_progress] steps completed."
-    ""
+    "Foi adicionada 1 etapa. Agora você concluiu [progress_achievement.stat_progress] etapas."
 
 # game/achievements.rpy:296
 translate portuguese achievement_example_add_progress_11bc50e0:
 
     # "Added 4 steps. You now have [progress_achievement.stat_progress] steps completed."
-    ""
+    "Foram adicionadas 4 etapas. Agora você concluiu [progress_achievement.stat_progress] etapas."
 
 # game/achievements.rpy:300
 translate portuguese achievement_example_add_progress_19fe54cb:
 
     # "Set progress to 5. You now have [progress_achievement.stat_progress] steps completed. Note that you can't reverse progress - if your progress is higher than 5, it won't be reduced to 5."
-    ""
+    "Progresso definido como 5. Agora você concluiu [progress_achievement.stat_progress] etapas. Não é possível diminuir o progresso: se ele já for maior que 5, não será reduzido."
 
 # game/achievements.rpy:304
 translate portuguese achievement_example_add_progress_633580b3:
 
     # "Reset progress. You now have [progress_achievement.stat_progress] steps completed."
-    ""
+    "Progresso reiniciado. Agora você concluiu [progress_achievement.stat_progress] etapas."
 
 # game/achievements.rpy:308
 translate portuguese achievement_example_add_progress_a988c050:
 
     # "Note that the progress you add is {i}not{/i} rollback or repeat-safe! If you roll back, you can add more progress. You will also add more progress picking the same option multiple times."
-    ""
+    "O progresso adicionado {i}não{/i} é protegido contra retrocesso ou repetição! Se você voltar a um ponto anterior, poderá adicionar progresso novamente. Escolher a mesma opção várias vezes também adicionará mais progresso."
 
 # game/achievements.rpy:309
 translate portuguese achievement_example_add_progress_7afdfc90:
 
     # "We can fix that with the next type of progress progression: using sets."
-    ""
+    "Podemos resolver isso usando o próximo tipo de acompanhamento de progresso: conjuntos."
 
 # game/achievements.rpy:310
 translate portuguese achievement_example_add_progress_2dfde24f:
 
     # "This achievement uses a set to track unique progress towards the achievement."
-    ""
+    "Esta conquista usa um conjunto para registrar progresso único."
 
 # game/achievements.rpy:311
 translate portuguese achievement_example_add_progress_bfcc7dba:
 
     # "You don't have to do anything special to use it; just set a stat_max and use the add_set_progress method."
-    ""
+    "Não é preciso fazer nada especial: basta definir stat_max e usar o método add_set_progress."
 
 # game/achievements.rpy:316
 translate portuguese achievement_example_set_progress_df857bfe:
 
     # "You saw the good end! You now have [set_progress_achievement.stat_progress] unique steps completed."
-    ""
+    "Você viu o final bom! Agora tem [set_progress_achievement.stat_progress] etapas únicas concluídas."
 
 # game/achievements.rpy:320
 translate portuguese achievement_example_set_progress_1d8592eb:
 
     # "You saw the bad end! You now have [set_progress_achievement.stat_progress] unique steps completed."
-    ""
+    "Você viu o final ruim! Agora tem [set_progress_achievement.stat_progress] etapas únicas concluídas."
 
 # game/achievements.rpy:324
 translate portuguese achievement_example_set_progress_3966b5e8:
 
     # "You saw the neutral end! You now have [set_progress_achievement.stat_progress] unique steps completed."
-    ""
+    "Você viu o final neutro! Agora tem [set_progress_achievement.stat_progress] etapas únicas concluídas."
 
 # game/achievements.rpy:328
 translate portuguese achievement_example_set_progress_029f8d42:
 
     # "You saw the second bad end! You now have [set_progress_achievement.stat_progress] unique steps completed."
-    ""
+    "Você viu o segundo final ruim! Agora tem [set_progress_achievement.stat_progress] etapas únicas concluídas."
 
 # game/achievements.rpy:334
 translate portuguese achievement_example_set_progress_a0a97bcf:
 
     # "This set progress {i}is{/i} rollback safe. If you roll back or choose the same ending over and over, it will not count towards the achievement's completion multiple times."
-    ""
+    "Este progresso por conjunto {i}é{/i} protegido contra retrocesso. Voltar a um ponto anterior ou escolher o mesmo final repetidamente não contará várias vezes para a conquista."
 
 # game/achievements.rpy:335
 translate portuguese achievement_example_set_progress_c7039a8a:
 
     # "Note also that there are 4 possible values that can be added to the set, but the achievement only requires 3 of them to be added to unlock."
-    ""
+    "Observe também que há 4 valores possíveis para adicionar ao conjunto, mas basta adicionar 3 deles para desbloquear a conquista."
 
 # game/achievements.rpy:336
 translate portuguese achievement_example_set_progress_238d4031:
 
     # "The rest of the achievements are fairly straightforward to achieve."
-    ""
+    "As outras conquistas são relativamente simples de obter."
 
 # game/achievements.rpy:340
 translate portuguese get_remaining_achievements_4c1376b4:
 
     # "You unlocked the hidden achievement!"
-    ""
+    "Você desbloqueou a conquista oculta!"
 
 # game/achievements.rpy:344
 translate portuguese get_remaining_achievements_da4da7ac:
 
     # "You unlocked the hidden description achievement!"
-    ""
+    "Você desbloqueou a conquista com descrição oculta!"
 
 # game/achievements.rpy:348
 translate portuguese get_remaining_achievements_f0e1f101:
 
     # "You unlocked the hidden name only achievement!"
-    ""
+    "Você desbloqueou a conquista com nome oculto!"
 
 # game/achievements.rpy:352
 translate portuguese get_remaining_achievements_5164bc6e:
 
     # "All achievements have been reset. You can now start over and earn them again."
-    ""
+    "Todas as conquistas foram reiniciadas. Agora você pode começar de novo e conquistá-las outra vez."
 
 # game/achievements.rpy:355
 translate portuguese get_remaining_achievements_37eab8f8:
 
     # "I hope this helped you understand how to use achievements in Ren'Py!"
-    ""
+    "Espero que isso tenha ajudado você a entender como usar conquistas no Ren'Py!"
 
 translate portuguese strings:
 
     # game/achievements.rpy:112
     old "Sample Achievement"
-    new ""
+    new "Conquista de exemplo"
 
     # game/achievements.rpy:112
     old "This is a sample achievement."
-    new ""
+    new "Esta é uma conquista de exemplo."
 
     # game/achievements.rpy:138
     old "Progress Achievement"
-    new ""
+    new "Conquista de progresso"
 
     # game/achievements.rpy:138
     old "This is an achievement with a progress bar."
-    new ""
+    new "Esta conquista tem uma barra de progresso."
 
     # game/achievements.rpy:185
     old "Set Progress Achievement"
-    new ""
+    new "Conquista de progresso por conjunto"
 
     # game/achievements.rpy:185
     old "This is an achievement with progress but no bar."
-    new ""
+    new "Esta conquista acompanha o progresso, mas não exibe uma barra."
 
     # game/achievements.rpy:219
     old "Hidden Achievement"
-    new ""
+    new "Conquista oculta"
 
     # game/achievements.rpy:219
     old "This hidden achievement hides both the name and description."
-    new ""
+    new "Esta conquista oculta esconde tanto o nome quanto a descrição."
 
     # game/achievements.rpy:229
     old "Hidden Description"
-    new ""
+    new "Descrição oculta"
 
     # game/achievements.rpy:229
     old "This hidden achievement hides only the description."
-    new ""
+    new "Esta conquista oculta esconde apenas a descrição."
 
     # game/achievements.rpy:241
     old "You found it"
-    new ""
+    new "Você encontrou"
 
     # game/achievements.rpy:241
     old "This achievement unlocks automatically when the other two hidden achievements are unlocked."
-    new ""
+    new "Esta conquista é desbloqueada automaticamente quando as outras duas conquistas ocultas são desbloqueadas."
 
     # game/achievements.rpy:241
     old "Try unlocking the other two hidden achievements before this one."
-    new ""
+    new "Tente desbloquear as outras duas conquistas ocultas antes desta."
 
     # game/achievements.rpy:256
     old "Hidden Name"
-    new ""
+    new "Nome oculto"
 
     # game/achievements.rpy:256
     old "This achievement hides only the name."
-    new ""
+    new "Esta conquista esconde apenas o nome."
 
     # game/achievements.rpy:256
     old "Secret Achievement"
-    new ""
+    new "Conquista secreta"
 
     # game/achievements.rpy:270
     old "Platinum Achievement"
-    new ""
+    new "Conquista de platina"
 
     # game/achievements.rpy:270
     old "Congrats! You unlocked every achievement!"
-    new ""
+    new "Parabéns! Você desbloqueou todas as conquistas!"
 
     # game/achievements.rpy:270
     old "Get all other achievements."
-    new ""
+    new "Obtenha todas as outras conquistas."
 
     # game/achievements.rpy:288
     old "You currently have [progress_achievement.stat_progress] steps completed."
-    new ""
+    new "Você concluiu [progress_achievement.stat_progress] etapas até agora."
 
     # game/achievements.rpy:290
     old "Add 1 step"
-    new ""
+    new "Adicionar 1 etapa"
 
     # game/achievements.rpy:294
     old "Add 4 steps"
-    new ""
+    new "Adicionar 4 etapas"
 
     # game/achievements.rpy:298
     old "Set progress to 5"
-    new ""
+    new "Definir progresso como 5"
 
     # game/achievements.rpy:302
     old "Reset this achievement's progress"
-    new ""
+    new "Reiniciar o progresso desta conquista"
 
     # game/achievements.rpy:306
     old "Done adding progress"
-    new ""
+    new "Terminei de adicionar progresso"
 
     # game/achievements.rpy:312
     old "You currently have [set_progress_achievement.stat_progress] unique steps completed."
-    new ""
+    new "Você concluiu [set_progress_achievement.stat_progress] etapas únicas até agora."
 
     # game/achievements.rpy:314
     old "See the Good End"
-    new ""
+    new "Ver o final bom"
 
     # game/achievements.rpy:318
     old "See the Bad End"
-    new ""
+    new "Ver o final ruim"
 
     # game/achievements.rpy:322
     old "See the Neutral End"
-    new ""
+    new "Ver o final neutro"
 
     # game/achievements.rpy:326
     old "See the second Bad End"
-    new ""
+    new "Ver o segundo final ruim"
 
     # game/achievements.rpy:332
     old "Done adding set progress"
-    new ""
+    new "Terminei de adicionar progresso ao conjunto"
 
     # game/achievements.rpy:338
     old "Unlock the hidden achievement"
-    new ""
+    new "Desbloquear a conquista oculta"
 
     # game/achievements.rpy:342
     old "Unlock the hidden description achievement"
-    new ""
+    new "Desbloquear a conquista com descrição oculta"
 
     # game/achievements.rpy:346
     old "Unlock the hidden name only achievement"
-    new ""
+    new "Desbloquear a conquista com nome oculto"
 
     # game/achievements.rpy:350
     old "Start over and reset achievement progress."
-    new ""
+    new "Começar de novo e reiniciar o progresso das conquistas."
 
     # game/achievements.rpy:354
     old "I'm done with achievements"
-    new ""
+    new "Terminei com as conquistas"
 
     # game/achievements.rpy:527
     old "Achievements: "

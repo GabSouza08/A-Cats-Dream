@@ -33,7 +33,7 @@ define gui.about = _p("""
 A game created during the Digital Games course.\n
 Made originally as a board game, turned digital as a VN.\n
 Special thanks to Izaquiel, for giving me the final push to start making this game.\n
-Thanks to Enrico, Joel, and Hudson for creative feedback, playtesting, and supporting this silly idea.\n
+Thanks to Enrico, Joel, Hudson and Pedro for creative feedback, playtesting, and supporting this silly idea.\n
 And of course, thanks to Mikael and Luiza for the original board prototype plus refining College Kittens.\n
 While I'd love to have more people here, I think it's so fun this chaos already lol.\n
 
@@ -59,7 +59,7 @@ define build.name = "ACatsDream"
 ## appropriate mixer.
 
 define config.has_sound = False
-define config.has_music = True
+define config.has_music = False
 define config.has_voice = False
 
 

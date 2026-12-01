@@ -403,11 +403,11 @@ translate portuguese strings:
 
     # game/screens.rpy:433
     old "Vivienne: [vivienne_rl_lynx]"
-    new ""
+    new "Vivienne: [vivienne_rl_lynx]"
 
     # game/screens.rpy:439
     old "Vivienne: [vivienne_rl]"
-    new ""
+    new "Vivienne: [vivienne_rl]"
 
 # TODO: Translation updated at 2026-11-30 20:55
 

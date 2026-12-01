@@ -916,71 +916,71 @@ translate portuguese test_particles_rain_a4d4d264:
 translate portuguese test_particles_rain_b939dcee:
 
     # "If you make the particle longer instead, it looks like it's motion blurred from how fast it's falling."
-    ""
+    "Se você alongar a partícula, ela parecerá borrada pelo movimento por causa da velocidade da queda."
 
 translate portuguese strings:
 
     # game/particle_examples.rpy:66
     old "Walkthroughs"
-    new ""
+    new "Tutoriais"
 
     # game/particle_examples.rpy:69
     old "Image, amount, and particle_size"
-    new ""
+    new "Imagem, quantidade e particle_size"
 
     # game/particle_examples.rpy:72
     old "Speed, velocity, and acceleration"
-    new ""
+    new "Velocidade, rapidez e aceleração"
 
     # game/particle_examples.rpy:75
     old "Slow start, fast, and delay"
-    new ""
+    new "Início lento, rápido e atraso"
 
     # game/particle_examples.rpy:78
     old "Distribution functions"
-    new ""
+    new "Funções de distribuição"
 
     # game/particle_examples.rpy:81
     old "Start positions"
-    new ""
+    new "Posições iniciais"
 
     # game/particle_examples.rpy:84
     old "Masks and static images"
-    new ""
+    new "Máscaras e imagens estáticas"
 
     # game/particle_examples.rpy:87
     old "Flutter Particles"
-    new ""
+    new "Partículas flutuantes"
 
     # game/particle_examples.rpy:90
     old "Perspective Particles"
-    new ""
+    new "Partículas em perspectiva"
 
     # game/particle_examples.rpy:93
     old "-> Particle Examples"
-    new ""
+    new "-> Exemplos de partículas"
 
     # game/particle_examples.rpy:100
     old "Falling snow"
-    new ""
+    new "Neve caindo"
 
     # game/particle_examples.rpy:102
     old "Campfire smoke and sparks"
-    new ""
+    new "Fumaça e faíscas de uma fogueira"
 
     # game/particle_examples.rpy:104
     old "Falling leaves"
-    new ""
+    new "Folhas caindo"
 
     # game/particle_examples.rpy:106
     old "Fireflies"
-    new ""
+    new "Vaga-lumes"
 
     # game/particle_examples.rpy:108
     old "Rain"
-    new ""
+    new "Chuva"
 
     # game/particle_examples.rpy:110
     old "-> Back to walkthroughs"
-    new ""
+    new "-> Voltar aos tutoriais"
 

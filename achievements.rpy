@@ -73,7 +73,7 @@ define myconfig.DEFAULT_TIMESTAMP_FORMAT = _("%b %d, %Y @ %I:%M %p{#achievement_
 ## is granted. It is called with one argument, the achievement which
 ## was granted. It is only called if the achievement has not previously
 ## been earned. See the README for more information.
-define myconfig.ACHIEVEMENT_CALLBACK = []
+# define myconfig.ACHIEVEMENT_CALLBACK = []
 
 ## This is a built-in configuration value. It will set the position of
 ## the Steam popup. You can change this to any of the following:

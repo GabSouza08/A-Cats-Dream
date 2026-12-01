@@ -100,7 +100,8 @@ screen say(who, what):
     $ say_theme = "scribbler" if 0 < current_act < 3 else ("elegant" if current_act >= 3 else None)
 
     if say_theme == "scribbler":
-        add "gui/themes/scribbler/textbox.png"
+        $ scribbler_dialogue_style = "scribbler_mobile_say_dialogue" if renpy.variant("small") else "scribbler_say_dialogue"
+        add "gui/themes/scribbler/textbox.png" xalign 0.5 yalign 1.0
         window:
             id "window"
             style "scribbler_say_window"
@@ -110,27 +111,39 @@ screen say(who, what):
                 window:
                     id "namebox"
                     style "scribbler_say_namebox"
+                    xpos (400 if renpy.variant("small") else 600)
                     text who id "who" style "scribbler_say_label"
 
-            text what id "what" style "scribbler_say_dialogue" color "#000000"
+            text what id "what":
+                style scribbler_dialogue_style
+                xpos (420 if renpy.variant("small") else 650)
+                xsize (1080 if renpy.variant("small") else 1116)
+                ypos (65 if renpy.variant("small") else 50)
+                color "#000000"
 
     elif say_theme == "elegant":
-        add "gui/themes/elegant/textbox.png" yalign 1.0
+        add "gui/themes/elegant/textbox.png" xalign 0.5 yalign 1.0
         window:
             id "window"
             style "elegant_say_window"
             background Solid("#00000000")
-            text what id "what" style "elegant_say_dialogue"
+            text what id "what":
+                style "elegant_say_dialogue"
+                xalign 0.5
+                yalign 0.5
+                xsize (1100 if renpy.variant("small") else 1200)
 
-        if who is not None:
-            window:
-                id "namebox"
-                style "elegant_say_namebox"
-                vbox:
-                    xfill True
-                    spacing 4
-                    text who id "who" style "elegant_say_label" xalign 0.5
-                    add "gui/themes/elegant/namebox.png" xalign 0.5
+            if who is not None:
+                window:
+                    id "namebox"
+                    style "elegant_say_namebox"
+                    xpos 0.14
+                    ypos -35
+                    vbox:
+                        xfill True
+                        spacing 4
+                        text who id "who" style "elegant_say_label" xalign 0.5
+                        add "gui/themes/elegant/namebox.png" xalign 0.5
 
     else:
         window:
@@ -196,11 +209,10 @@ style say_dialogue:
     adjust_spacing False
 
 style scribbler_say_window is default:
-    xalign 0.0
+    xalign 0.5
     yalign 1.0
-    xsize 999
+    xfill True
     ysize 277
-    xfill False
     background Solid("#00000000")
     padding (40, 10, 40, 40)
 
@@ -228,6 +240,22 @@ style scribbler_say_dialogue is say_dialogue:
     line_leading 0
     line_spacing 13
 
+style say_dialogue:
+    variant "small"
+    xpos 100
+    xsize 1720
+    ypos 55
+    size 30
+
+style scribbler_mobile_say_dialogue is default:
+    xalign 0.5
+    xsize 980
+    ypos 55
+    font "gui/themes/scribbler/MonaspaceNeon-Regular.otf"
+    size 26
+    color "#000000"
+    line_spacing 6
+
 style elegant_say_window is default:
     xalign 0.5
     xfill True
@@ -236,8 +264,8 @@ style elegant_say_window is default:
     background Solid("#00000000")
 
 style elegant_say_namebox is namebox:
-    xpos 130
-    ypos 832
+    xpos 0.14
+    ypos -35
     xanchor 0.0
     xsize 300
     background None
@@ -262,6 +290,11 @@ style elegant_say_dialogue is default:
     color "#ffffff"
     outlines [(absolute(2), "#000000", 0, 0)]
     line_spacing 8
+
+style elegant_say_dialogue:
+    variant "small"
+    size 26
+    line_spacing 4
 
 ## Input screen ################################################################
 ##
@@ -367,6 +400,20 @@ style elegant_choice_button_text:
     size 36
     color "#ffffff"
     hover_color "#f5a986"
+
+style scribbler_status_text:
+    variant "small"
+    size 28
+
+style elegant_status_text:
+    variant "small"
+    size 28
+
+style status_default_text is default
+
+style status_default_text:
+    variant "small"
+    size 30
     xalign 0.5
 
 
@@ -418,35 +465,63 @@ screen status_screen():
         yalign 0.5
         padding status_padding
 
-        vbox:
-            spacing 12
+        if renpy.variant("small"):
+            xsize min(config.screen_width - 40, 900)
+            ysize config.screen_height - 80
 
-            text _("Status") size 36 style status_heading_style
-            use status_relationship(
-                "gui/caticons/lynx.png" if lynx_pov else "gui/caticons/katie.png",
-                _("Hunger: [hunger_lv]"))
-            null height 8
-            text _("Relationships") size 28 style status_heading_style
-            if lynx_pov:
-                use status_relationship("gui/caticons/mila.png", _("Mila: [mila_rl_lynx]"))
-                use status_relationship("gui/caticons/artur.png", _("Artur: [artur_rl_lynx]"))
-                use status_relationship("gui/caticons/juju.png", _("Juju: [juju_rl_lynx]"))
-                use status_relationship("gui/caticons/katie.png", _("Katie: [katie_rl_lynx]"))
-                use status_relationship("gui/caticons/vivienne.png", _("Vivienne: [vivienne_rl_lynx]"))
-            else:
-                use status_relationship("gui/caticons/mila.png", _("Mila: [mila_rl]"))
-                use status_relationship("gui/caticons/artur.png", _("Artur: [artur_rl]"))
-                use status_relationship("gui/caticons/juju.png", _("Juju: [juju_rl]"))
-                use status_relationship("gui/caticons/lynx.png", _("Lynx: [lynx_rl]"))
-                use status_relationship("gui/caticons/vivienne.png", _("Vivienne: [vivienne_rl]"))
-            textbutton _("Close"):
-                style status_button_style
-                action Hide("status_screen")
-                xalign 1.0
+            vbox:
+                xfill True
+                yfill True
+                spacing 8
+                viewport:
+                    xfill True
+                    yfill True
+                    scrollbars "vertical"
+                    mousewheel True
+                    draggable True
+                    pagekeys True
+                    use status_information(status_heading_style)
+
+                textbutton _("Close"):
+                    style status_button_style
+                    action Hide("status_screen")
+                    xalign 1.0
+        else:
+            vbox:
+                spacing 12
+                use status_information(status_heading_style)
+                textbutton _("Close"):
+                    style status_button_style
+                    action Hide("status_screen")
+                    xalign 1.0
+
+
+screen status_information(status_heading_style):
+    vbox:
+        spacing 12
+
+        text _("Status") size 36 style status_heading_style
+        use status_relationship(
+            "gui/caticons/lynx.png" if lynx_pov else "gui/caticons/katie.png",
+            _("Hunger: [hunger_lv]"))
+        null height 8
+        text _("Relationships") size 28 style status_heading_style
+        if lynx_pov:
+            use status_relationship("gui/caticons/mila.png", _("Mila: [mila_rl_lynx]"))
+            use status_relationship("gui/caticons/artur.png", _("Artur: [artur_rl_lynx]"))
+            use status_relationship("gui/caticons/juju.png", _("Juju: [juju_rl_lynx]"))
+            use status_relationship("gui/caticons/katie.png", _("Katie: [katie_rl_lynx]"))
+            use status_relationship("gui/caticons/vivienne.png", _("Vivienne: [vivienne_rl_lynx]"))
+        else:
+            use status_relationship("gui/caticons/mila.png", _("Mila: [mila_rl]"))
+            use status_relationship("gui/caticons/artur.png", _("Artur: [artur_rl]"))
+            use status_relationship("gui/caticons/juju.png", _("Juju: [juju_rl]"))
+            use status_relationship("gui/caticons/lynx.png", _("Lynx: [lynx_rl]"))
+            use status_relationship("gui/caticons/vivienne.png", _("Vivienne: [vivienne_rl]"))
 
 
 screen status_relationship(icon, relationship_text):
-    $ status_text_style = "default" if current_act == 0 else ("scribbler_status_text" if current_act < 3 else "elegant_status_text")
+    $ status_text_style = "status_default_text" if current_act == 0 else ("scribbler_status_text" if current_act < 3 else "elegant_status_text")
 
     hbox:
         spacing 8
