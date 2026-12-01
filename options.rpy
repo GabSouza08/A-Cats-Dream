@@ -23,7 +23,7 @@ define gui.show_name = True
 
 ## The version of the game.
 
-define config.version = "0.5"
+define config.version = "0.6"
 
 
 ## Text that is placed on the game's about screen. Place the text between the
@@ -33,9 +33,15 @@ define gui.about = _p("""
 A game created during the Digital Games course.\n
 Made originally as a board game, turned digital as a VN.\n
 Special thanks to Izaquiel, for giving me the final push to start making this game.\n
-And also for playtesting this, Enrico, Joel, Hudson, and Pedro.... Thanks! Right?\n
-Now featuring Discord RPC and some extras.\n
-OST soon when i stop procrastinating for once.
+Thanks to Enrico, Joel, and Hudson for creative feedback, playtesting, and supporting this silly idea.\n
+And of course, thanks to Mikael and Luiza for the original board prototype plus refining College Kittens.\n
+While I'd love to have more people here, I think it's so fun this chaos already lol.\n
+
+Discord Rich Presence: Jan "Lezalith" Masek (LezCave.com)\n
+Achievements and Immersive Particles Systems: Feniks\n
+Leaf artwork: npckc (https://npckc.itch.io/), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\n
+Act 1–2 UI: Scribbler UI Kit by timepatches (GUI base code by Feniks)\n
+Act 3–4 UI: Elegant Ren'Py GUI by Tenshi Yoru (Chiara Colucci)
 """)
 
 

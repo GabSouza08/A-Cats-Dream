@@ -97,24 +97,58 @@ style frame:
 
 screen say(who, what):
 
-    window:
-        id "window"
+    $ say_theme = "scribbler" if 0 < current_act < 3 else ("elegant" if current_act >= 3 else None)
+
+    if say_theme == "scribbler":
+        add "gui/themes/scribbler/textbox.png"
+        window:
+            id "window"
+            style "scribbler_say_window"
+            background Solid("#00000000")
+
+            if who is not None:
+                window:
+                    id "namebox"
+                    style "scribbler_say_namebox"
+                    text who id "who" style "scribbler_say_label"
+
+            text what id "what" style "scribbler_say_dialogue" color "#000000"
+
+    elif say_theme == "elegant":
+        add "gui/themes/elegant/textbox.png" yalign 1.0
+        window:
+            id "window"
+            style "elegant_say_window"
+            background Solid("#00000000")
+            text what id "what" style "elegant_say_dialogue"
 
         if who is not None:
-
             window:
                 id "namebox"
-                style "namebox"
-                text who id "who"
+                style "elegant_say_namebox"
+                vbox:
+                    xfill True
+                    spacing 4
+                    text who id "who" style "elegant_say_label" xalign 0.5
+                    add "gui/themes/elegant/namebox.png" xalign 0.5
 
-        text what id "what"
+    else:
+        window:
+            id "window"
+
+            if who is not None:
+                window:
+                    id "namebox"
+                    style "namebox"
+                    text who id "who"
+
+            text what id "what"
 
 
     ## If there's a side image, display it above the text. Do not display on the
     ## phone variant - there's no room.
     if not renpy.variant("small"):
         add SideImage() xalign 0.0 yalign 1.0
-
 
 ## Make the namebox available for styling through the Character object.
 init python:
@@ -161,6 +195,74 @@ style say_dialogue:
 
     adjust_spacing False
 
+style scribbler_say_window is default:
+    xalign 0.0
+    yalign 1.0
+    xsize 999
+    ysize 277
+    xfill False
+    background Solid("#00000000")
+    padding (40, 10, 40, 40)
+
+style scribbler_say_namebox is namebox:
+    xpos 600
+    yoffset -20
+    background Frame("gui/themes/scribbler/namebox.png", 5, 5, 5, 5, tile=False, xalign=0.0)
+    padding (25, 5, 50, 10)
+
+style scribbler_say_label is say_label:
+    xalign 0.0
+    yalign 0.5
+    font "gui/themes/scribbler/RandoTexta.ttf"
+    size 52
+    color "#008DBF"
+
+style scribbler_say_dialogue is say_dialogue:
+    xpos 650
+    xsize 1116
+    ypos 50
+    font "gui/themes/scribbler/MonaspaceNeon-Regular.otf"
+    size 32
+    color "#000000"
+    outlines []
+    line_leading 0
+    line_spacing 13
+
+style elegant_say_window is default:
+    xalign 0.5
+    xfill True
+    yalign 0.98
+    ysize 307
+    background Solid("#00000000")
+
+style elegant_say_namebox is namebox:
+    xpos 130
+    ypos 832
+    xanchor 0.0
+    xsize 300
+    background None
+    padding (0, 0, 0, 0)
+
+style elegant_say_label is say_label:
+    xalign 0.5
+    text_align 0.5
+    yoffset 0
+    font "gui/themes/elegant/fonts/MagnisaSans.otf"
+    size 45
+    color "#ffffff"
+    outlines [(absolute(2), "#000000", 0, 0)]
+
+style elegant_say_dialogue is default:
+    properties gui.text_properties("dialogue")
+    xsize 1200
+    xalign 0.5
+    yalign 0.5
+    font "gui/themes/elegant/fonts/MagnisaSans.otf"
+    size 33
+    color "#ffffff"
+    outlines [(absolute(2), "#000000", 0, 0)]
+    line_spacing 8
+
 ## Input screen ################################################################
 ##
 ## This screen is used to display renpy.input. The prompt parameter is used to
@@ -205,9 +307,11 @@ style input:
 ## https://www.renpy.org/doc/html/screen_special.html#choice
 
 screen choice(items):
-    style_prefix "choice"
+    $ choice_style_prefix = "scribbler_choice" if 0 < current_act < 3 else ("elegant_choice" if current_act >= 3 else "choice")
 
     vbox:
+        style_prefix choice_style_prefix
+
         for i in items:
             textbutton i.caption action i.action
 
@@ -229,6 +333,42 @@ style choice_button is default:
 style choice_button_text is default:
     properties gui.text_properties("choice_button")
 
+style scribbler_choice_vbox is choice_vbox
+style scribbler_choice_button is choice_button
+style scribbler_choice_button_text is choice_button_text
+
+style scribbler_choice_button:
+    background Frame("gui/themes/scribbler/button/choice_idle_background.png", 24, 12, 24, 12)
+    hover_background Frame("gui/themes/scribbler/button/choice_hover_background.png", 24, 12, 24, 12)
+    xsize 928
+    ysize 55
+    padding (24, 8)
+
+style scribbler_choice_button_text:
+    font "gui/themes/scribbler/RandoTexta.ttf"
+    size 30
+    color "#4c2b21"
+    hover_color "#008DBF"
+    xalign 0.5
+
+style elegant_choice_vbox is choice_vbox
+style elegant_choice_button is choice_button
+style elegant_choice_button_text is choice_button_text
+
+style elegant_choice_button:
+    background Frame("gui/themes/elegant/button/choice_idle_background.png", 30, 45, 30, 8)
+    hover_background Frame("gui/themes/elegant/button/choice_hover_background.png", 30, 45, 30, 8)
+    xsize 1328
+    ysize 124
+    padding (40, 20)
+
+style elegant_choice_button_text:
+    font "gui/themes/elegant/fonts/MagnisaSans.otf"
+    size 36
+    color "#ffffff"
+    hover_color "#f5a986"
+    xalign 0.5
+
 
 ## Quick Menu screen ###########################################################
 ##
@@ -242,9 +382,12 @@ screen quick_menu():
 
     if quick_menu:
 
+        $ qm_style = "elegant_quick_menu" if current_act >= 3 else "quick_menu"
+        $ qm_prefix = "elegant_quick" if current_act >= 3 else "quick"
+
         hbox:
-            style_prefix "quick"
-            style "quick_menu"
+            style_prefix qm_prefix
+            style qm_style
 
             textbutton _("Back") action Rollback()
             textbutton _("History") action ShowMenu('history')
@@ -263,29 +406,104 @@ screen status_screen():
 
     key "game_menu" action Hide("status_screen")
 
+    $ status_theme = "scribbler" if 0 < current_act < 3 else ("elegant" if current_act >= 3 else None)
+    $ status_frame_style = "frame" if status_theme is None else status_theme + "_status_frame"
+    $ status_padding = (32, 24) if status_theme is None else ((60, 42) if status_theme == "scribbler" else (54, 42))
+    $ status_heading_style = "default" if status_theme is None else status_theme + "_status_heading"
+    $ status_button_style = "button" if status_theme is None else status_theme + "_status_button"
+
     frame:
+        style status_frame_style
         xalign 0.5
         yalign 0.5
-        padding (32, 24)
+        padding status_padding
 
         vbox:
             spacing 12
 
-            text _("Status") size 36
-            text _("Hunger: [hunger_lv]")
+            text _("Status") size 36 style status_heading_style
+            use status_relationship(
+                "gui/caticons/lynx.png" if lynx_pov else "gui/caticons/katie.png",
+                _("Hunger: [hunger_lv]"))
             null height 8
-            text _("Relationships") size 28
+            text _("Relationships") size 28 style status_heading_style
             if lynx_pov:
-                text _("Mila: [mila_rl_lynx]")
-                text _("Artur: [artur_rl_lynx]")
-                text _("Juju: [juju_rl_lynx]")
-                text _("Katie: [katie_rl_lynx]")
+                use status_relationship("gui/caticons/mila.png", _("Mila: [mila_rl_lynx]"))
+                use status_relationship("gui/caticons/artur.png", _("Artur: [artur_rl_lynx]"))
+                use status_relationship("gui/caticons/juju.png", _("Juju: [juju_rl_lynx]"))
+                use status_relationship("gui/caticons/katie.png", _("Katie: [katie_rl_lynx]"))
+                use status_relationship("gui/caticons/vivienne.png", _("Vivienne: [vivienne_rl_lynx]"))
             else:
-                text _("Mila: [mila_rl]")
-                text _("Artur: [artur_rl]")
-                text _("Juju: [juju_rl]")
-                text _("Lynx: [lynx_rl]")
-            textbutton _("Close") action Hide("status_screen") xalign 1.0
+                use status_relationship("gui/caticons/mila.png", _("Mila: [mila_rl]"))
+                use status_relationship("gui/caticons/artur.png", _("Artur: [artur_rl]"))
+                use status_relationship("gui/caticons/juju.png", _("Juju: [juju_rl]"))
+                use status_relationship("gui/caticons/lynx.png", _("Lynx: [lynx_rl]"))
+                use status_relationship("gui/caticons/vivienne.png", _("Vivienne: [vivienne_rl]"))
+            textbutton _("Close"):
+                style status_button_style
+                action Hide("status_screen")
+                xalign 1.0
+
+
+screen status_relationship(icon, relationship_text):
+    $ status_text_style = "default" if current_act == 0 else ("scribbler_status_text" if current_act < 3 else "elegant_status_text")
+
+    hbox:
+        spacing 8
+        ysize 32
+
+        add icon:
+            xysize (32, 32)
+            yalign 0.5
+
+        text relationship_text yalign 0.5 style status_text_style
+
+
+style scribbler_status_frame is frame:
+    xsize 936
+    background Frame("gui/themes/scribbler/frame.png", 45, 45, 45, 20)
+
+style scribbler_status_heading is default:
+    font "gui/themes/scribbler/RandoWB.ttf"
+    color "#D26143"
+
+style scribbler_status_text is default:
+    font "gui/themes/scribbler/MonaspaceNeon-Regular.otf"
+    size 24
+    color "#302a27"
+
+style scribbler_status_button is button:
+    background None
+    hover_background None
+
+style scribbler_status_button_text is button_text:
+    font "gui/themes/scribbler/RandoTexta.ttf"
+    size 30
+    color "#D26143"
+    hover_color "#008DBF"
+
+style elegant_status_frame is frame:
+    xsize 605
+    background Frame("gui/themes/elegant/frame.png", 40, 40, 40, 40)
+
+style elegant_status_heading is default:
+    font "gui/themes/elegant/fonts/QueenSerif.otf"
+    color "#f16423"
+
+style elegant_status_text is default:
+    font "gui/themes/elegant/fonts/MagnisaSans.otf"
+    size 26
+    color "#ffffff"
+
+style elegant_status_button is button:
+    background None
+    hover_background None
+
+style elegant_status_button_text is button_text:
+    font "gui/themes/elegant/fonts/MagnisaSans.otf"
+    size 28
+    color "#ffffff"
+    hover_color "#f5a986"
 
 
 ## This code ensures that the quick_menu screen is displayed in-game, whenever
@@ -309,6 +527,17 @@ style quick_button:
 style quick_button_text:
     properties gui.text_properties("quick_button")
 
+style elegant_quick_menu is quick_menu:
+    xalign 0.5
+    yalign 0.940
+
+style elegant_quick_button is quick_button
+
+style elegant_quick_button_text is quick_button_text:
+    font "gui/themes/elegant/fonts/MagnisaSans.otf"
+    color "#e0e0e0"
+    hover_color "#f5a986"
+    outlines [(absolute(2), "#000000cc", 0, 0)]
 
 ################################################################################
 ## Main and Game Menu Screens
@@ -321,8 +550,10 @@ style quick_button_text:
 
 screen navigation():
 
+    $ navigation_style = "elegant_navigation" if current_act >= 3 else "navigation"
+
     vbox:
-        style_prefix "navigation"
+        style_prefix navigation_style
 
         xpos (0.5 if main_menu else gui.navigation_xpos)
         xanchor (0.5 if main_menu else 0.0)
@@ -341,6 +572,8 @@ screen navigation():
             textbutton _("Save") action ShowMenu("save") at main_menu_button_hover
 
         textbutton _("Load") action ShowMenu("load") at main_menu_button_hover
+
+        textbutton _("Achievements") action ShowMenu("achievement_gallery") at main_menu_button_hover
 
         textbutton _("Preferences") action ShowMenu("preferences") at main_menu_button_hover
 
@@ -376,6 +609,21 @@ style navigation_button:
 style navigation_button_text:
     properties gui.text_properties("navigation_button")
 
+style elegant_navigation_button is navigation_button
+style elegant_navigation_button_text is navigation_button_text
+
+style elegant_navigation_button:
+    background None
+    hover_background None
+    xminimum 180
+
+style elegant_navigation_button_text:
+    font "gui/themes/elegant/fonts/QueenSerif.otf"
+    size 32
+    color "#ffffff"
+    hover_color "#f3a268"
+    selected_color "#f3a268"
+
 
 ## Main Menu screen ############################################################
 ##
@@ -393,10 +641,17 @@ screen main_menu():
 
     add menu_background at main_menu_background_motion
 
-    ## This empty frame darkens the main menu.
-    frame:
-        at main_menu_fade_in
-        style "main_menu_frame"
+    if menu_background == "gui/seriousmenu.jpg":
+        add "main_menu_leaf_effect"
+
+    if current_act >= 3:
+        add "gui/themes/elegant/frame.png" at main_menu_fade_in:
+            xalign 0.5
+            yalign 0.5
+    else:
+        frame:
+            at main_menu_fade_in
+            style "main_menu_frame"
 
     ## The use statement includes another screen inside this one. The actual
     ## contents of the main menu are in the navigation screen.
@@ -408,15 +663,42 @@ screen main_menu():
 
     if gui.show_name:
 
-        vbox:
-            style "main_menu_vbox"
-            at main_menu_title_motion
+        if current_act >= 3:
+            vbox:
+                style "elegant_main_menu_vbox"
+                at main_menu_title_motion
 
-            text "[config.name!t]":
-                style "main_menu_title"
+                text "[config.name!t]":
+                    style "elegant_main_menu_title"
 
-            text "[config.version]":
-                style "main_menu_version"
+                text "[config.version]":
+                    style "elegant_main_menu_version"
+        else:
+            vbox:
+                style "main_menu_vbox"
+                at main_menu_title_motion
+
+                text "[config.name!t]":
+                    style "main_menu_title"
+
+                text "[config.version]":
+                    style "main_menu_version"
+
+
+image main_menu_leaf_effect = ImmersiveParticles(
+    image=[
+        Transform("npckc_leaf_birch_1", xsize=28, fit="contain", alpha=0.65),
+        Transform("npckc_leaf_birch_2", xsize=28, fit="contain", alpha=0.65),
+        Transform("npckc_leaf_birch_3", xsize=28, fit="contain", alpha=0.65),
+    ],
+    amount=12,
+    particle_size=30,
+    xspeed=(-18, 18),
+    yspeed=(25, 55),
+    xysize=(config.screen_width, config.screen_height),
+    fast=False,
+    animation=True,
+)
 
 
 transform main_menu_background_motion:
@@ -483,6 +765,19 @@ style main_menu_version:
     xalign 0.5
     color "#ffffff"
 
+style elegant_main_menu_vbox is main_menu_vbox
+style elegant_main_menu_title is main_menu_title
+style elegant_main_menu_version is main_menu_version
+
+style elegant_main_menu_title:
+    font "gui/themes/elegant/fonts/QueenSerif.otf"
+    size 44
+    color "#ffffff"
+
+style elegant_main_menu_version:
+    font "gui/themes/elegant/fonts/MagnisaSans.otf"
+    size 16
+
 
 ## Game Menu screen ############################################################
 ##
@@ -496,6 +791,7 @@ style main_menu_version:
 screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
 
     style_prefix "game_menu"
+    $ game_menu_outer_style = "elegant_game_menu_outer_frame" if current_act >= 3 else "game_menu_outer_frame"
 
     if main_menu:
         add gui.main_menu_background
@@ -503,7 +799,7 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
         add gui.game_menu_background
 
     frame:
-        style "game_menu_outer_frame"
+        style game_menu_outer_style
 
         hbox:
 
@@ -554,18 +850,27 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
     if not main_menu:
         use navigation
 
-    textbutton _("Return"):
-        style "return_button"
+    if current_act >= 3:
+        textbutton _("Return"):
+            style "elegant_return_button"
+            action Return()
+    else:
+        textbutton _("Return"):
+            style "return_button"
+            action Return()
 
-        action Return()
-
-    label title
+    if current_act >= 3:
+        text title:
+            style "elegant_game_menu_title"
+    else:
+        label title
 
     if main_menu:
         key "game_menu" action ShowMenu("main_menu")
 
 
 style game_menu_outer_frame is empty
+style elegant_game_menu_outer_frame is game_menu_outer_frame
 style game_menu_navigation_frame is empty
 style game_menu_content_frame is empty
 style game_menu_viewport is gui_viewport
@@ -577,6 +882,20 @@ style game_menu_label_text is gui_label_text
 
 style return_button is navigation_button
 style return_button_text is navigation_button_text
+style elegant_return_button is return_button
+style elegant_return_button_text is return_button_text
+
+style elegant_return_button:
+    xpos gui.navigation_xpos
+    yalign 1.0
+    yoffset -45
+    background None
+    hover_background None
+
+style elegant_return_button_text:
+    font "gui/themes/elegant/fonts/QueenSerif.otf"
+    color "#ffffff"
+    hover_color "#f3a268"
 
 style game_menu_outer_frame:
     bottom_padding 45
@@ -610,6 +929,17 @@ style game_menu_label_text:
     size 75
     color gui.accent_color
     yalign 0.5
+
+style elegant_game_menu_outer_frame:
+    background Solid("#0d0d12cc")
+
+style elegant_game_menu_title is gui_label_text:
+    xpos 75
+    ypos 55
+    xsize 1200
+    font "gui/themes/elegant/fonts/QueenSerif.otf"
+    size 64
+    color "#ffffff"
 
 style return_button:
     xpos gui.navigation_xpos
@@ -812,6 +1142,10 @@ style slot_button_text:
 screen preferences():
 
     tag menu
+    $ radio_style_prefix = "elegant_radio" if current_act >= 3 else "radio"
+    $ check_style_prefix = "elegant_check" if current_act >= 3 else "check"
+    $ slider_style_prefix = "elegant_slider" if current_act >= 3 else "slider"
+    $ mute_all_style = "elegant_mute_all_button" if current_act >= 3 else "mute_all_button"
 
     use game_menu(_("Preferences"), scroll="viewport"):
 
@@ -823,13 +1157,13 @@ screen preferences():
                 if renpy.variant("pc") or renpy.variant("web"):
 
                     vbox:
-                        style_prefix "radio"
+                        style_prefix radio_style_prefix
                         label _("Display")
                         textbutton _("Window") action Preference("display", "window")
                         textbutton _("Fullscreen") action Preference("display", "fullscreen")
 
                 vbox:
-                    style_prefix "check"
+                    style_prefix check_style_prefix
                     label _("Skip")
                     textbutton _("Unseen Text") action Preference("skip", "toggle")
                     textbutton _("After Choices") action Preference("after choices", "toggle")
@@ -841,7 +1175,7 @@ screen preferences():
             null height (4 * gui.pref_spacing)
 
             hbox:
-                style_prefix "slider"
+                style_prefix slider_style_prefix
                 box_wrap True
 
                 vbox:
@@ -887,7 +1221,7 @@ screen preferences():
 
                         textbutton _("Mute All"):
                             action Preference("all mute", "toggle")
-                            style "mute_all_button"
+                            style mute_all_style
 
 
 style pref_label is gui_label
@@ -959,6 +1293,67 @@ style slider_button_text:
 
 style slider_vbox:
     xsize 675
+
+style elegant_radio_label is radio_label
+style elegant_radio_label_text is radio_label_text
+style elegant_radio_button is radio_button
+style elegant_radio_button_text is radio_button_text
+style elegant_radio_vbox is radio_vbox
+
+style elegant_check_label is check_label
+style elegant_check_label_text is check_label_text
+style elegant_check_button is check_button
+style elegant_check_button_text is check_button_text
+style elegant_check_vbox is check_vbox
+
+style elegant_slider_label is slider_label
+style elegant_slider_label_text is slider_label_text
+style elegant_slider_slider is slider_slider
+style elegant_slider_button is slider_button
+style elegant_slider_button_text is slider_button_text
+style elegant_slider_pref_vbox is slider_pref_vbox
+
+style elegant_mute_all_button is elegant_check_button
+style elegant_mute_all_button_text is elegant_check_button_text
+
+style elegant_radio_label_text:
+    font "gui/themes/elegant/fonts/MagnisaSans.otf"
+    color "#f16423"
+
+style elegant_check_label_text:
+    font "gui/themes/elegant/fonts/MagnisaSans.otf"
+    color "#f16423"
+
+style elegant_slider_label_text:
+    font "gui/themes/elegant/fonts/MagnisaSans.otf"
+    color "#f16423"
+
+style elegant_radio_button:
+    foreground "gui/themes/elegant/button/radio_[prefix_]foreground.png"
+
+style elegant_radio_button_text:
+    font "gui/themes/elegant/fonts/MagnisaSans.otf"
+    idle_color "#ffffff"
+    hover_color "#f5a986"
+    selected_color "#f16423"
+
+style elegant_check_button:
+    foreground "gui/themes/elegant/button/check_[prefix_]foreground.png"
+
+style elegant_check_button_text:
+    font "gui/themes/elegant/fonts/MagnisaSans.otf"
+    idle_color "#ffffff"
+    hover_color "#f5a986"
+    selected_color "#f16423"
+
+style elegant_slider_slider:
+    base_bar Frame("gui/themes/elegant/slider/horizontal_idle_bar.png", gui.slider_borders, tile=gui.slider_tile)
+    thumb "gui/themes/elegant/slider/horizontal_[prefix_]thumb.png"
+
+style elegant_slider_button_text:
+    font "gui/themes/elegant/fonts/MagnisaSans.otf"
+    idle_color "#ffffff"
+    hover_color "#f5a986"
 
 
 ## History screen ##############################################################

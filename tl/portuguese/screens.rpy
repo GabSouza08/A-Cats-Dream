@@ -397,3 +397,23 @@ translate portuguese strings:
     old "Katie: [katie_rl_lynx]"
     new "Katie: [katie_rl_lynx]"
 
+# TODO: Translation updated at 2026-11-30 18:39
+
+translate portuguese strings:
+
+    # game/screens.rpy:433
+    old "Vivienne: [vivienne_rl_lynx]"
+    new ""
+
+    # game/screens.rpy:439
+    old "Vivienne: [vivienne_rl]"
+    new ""
+
+# TODO: Translation updated at 2026-11-30 20:55
+
+translate portuguese strings:
+
+    # game/screens.rpy:576
+    old "Achievements"
+    new "Conquistas"
+

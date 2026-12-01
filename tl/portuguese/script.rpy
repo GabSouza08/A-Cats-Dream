@@ -3288,3 +3288,193 @@ translate portuguese vivi_katie_6c89058d:
     # "The flowers bloom once more."
     "As flores florescem mais uma vez."
 
+# TODO: Translation updated at 2026-11-30 18:39
+
+# game/script.rpy:229
+translate portuguese beginnings_ea9beb2e:
+
+    # "Well, it's certainly better to just find the pros, no?"
+    ""
+
+# game/script.rpy:231
+translate portuguese beginnings_24af0da7:
+
+    # "I feel like there's no reason to do so."
+    ""
+
+# game/script.rpy:305
+translate portuguese freepointsiguess_6c0bfae5:
+
+    # m "Don't get too cozy, though, or i will keep asking for more."
+    m ""
+
+# game/script.rpy:310
+translate portuguese freepointsiguess_e8d15f6a:
+
+    # a "You certainly have other cool things to do too, with me!"
+    a ""
+
+# game/script.rpy:315
+translate portuguese freepointsiguess_eca91855:
+
+    # l ""
+    l ""
+
+# game/script.rpy:320
+translate portuguese freepointsiguess_68c9c967:
+
+    # j "You can always count on me for more"
+    j ""
+
+# game/script.rpy:495
+translate portuguese nuzzle_choice_1110451a:
+
+    # a "HEY, DONT SAY THAT! IT BRINGS BAD OMEN!!"
+    a ""
+
+# game/script.rpy:530
+translate portuguese nuzzle_choice_d2c489f6:
+
+    # m "Oh, pretty."
+    m ""
+
+# game/script.rpy:532
+translate portuguese nuzzle_choice_4bd07176:
+
+    # v "Thank you, maybe?"
+    v ""
+
+# game/script.rpy:534
+translate portuguese nuzzle_choice_4e0d1d1a:
+
+    # k "Yeah, pretty name, pretty cat."
+    k ""
+
+# game/script.rpy:538
+translate portuguese nuzzle_choice_76774afe:
+
+    # v "I found food also, near here. *drags a little bag*"
+    v ""
+
+# game/script.rpy:540
+translate portuguese nuzzle_choice_826212f8:
+
+    # k "You're pretty strong, huh?"
+    k ""
+
+# game/script.rpy:542
+translate portuguese nuzzle_choice_dc5f7408:
+
+    # v "Thank you...?"
+    v ""
+
+# game/script.rpy:545
+translate portuguese nuzzle_choice_be346076:
+
+    # m "I think we all gotta eat again. For safety, you know?"
+    m ""
+
+# game/script.rpy:547
+translate portuguese nuzzle_choice_ff27378c:
+
+    # l "Yes, safety. Just say you're hungry, we won't bite you."
+    l ""
+
+# game/script.rpy:549
+translate portuguese nuzzle_choice_7222f1a2:
+
+    # "*Lynx munches into the food. Juju follows him*"
+    ""
+
+# game/script.rpy:551
+translate portuguese nuzzle_choice_2bf585c9:
+
+    # k "You know what? We always have space for one more."
+    k ""
+
+# game/script.rpy:553
+translate portuguese nuzzle_choice_fdf623bc:
+
+    # "*You ate some cat food.*"
+    ""
+
+# game/script.rpy:556
+translate portuguese nuzzle_choice_473e3dba:
+
+    # m "This place brings me bad memories..."
+    m ""
+
+# game/script.rpy:558
+translate portuguese nuzzle_choice_395b00b4:
+
+    # v "Oh, you want me to leave?"
+    v ""
+
+# game/script.rpy:582
+translate portuguese nuzzle_choice_da7e8356:
+
+    # v "*also listening eagerly*"
+    v ""
+
+# game/script.rpy:699
+translate portuguese nuzzle_choice_8a0fd37e:
+
+    # k "Hey, Artur, do the thing!"
+    k ""
+
+# game/script.rpy:701
+translate portuguese nuzzle_choice_742388a9:
+
+    # k "It is, trust me."
+    k ""
+
+# game/script.rpy:702
+translate portuguese nuzzle_choice_ebabdd38:
+
+    # "Artur nuzzled on Juju."
+    ""
+
+# game/script.rpy:741
+translate portuguese nuzzle_choice_d64d5e68:
+
+    # k "Vivienne, are you with-"
+    k ""
+
+# game/script.rpy:743
+translate portuguese nuzzle_choice_55feea30:
+
+    # "Vivienne is also already taken away. Ugh."
+    ""
+
+# TODO: Translation updated at 2026-11-30 20:55
+
+# game/script.rpy:320
+translate portuguese freepointsiguess_e4a29e1e:
+
+    # j "You can always count on me for more!"
+    j ""
+
+# game/script.rpy:365
+translate portuguese who_is_right_b1f4a34c:
+
+    # "And i could just say things here..."
+    ""
+
+# game/script.rpy:369
+translate portuguese who_is_right_3620ebf9:
+
+    # "And i could talk so much..."
+    ""
+
+# game/script.rpy:371
+translate portuguese who_is_right_db470461:
+
+    # k "...but both have your own opinions, so lets just eat. I am hungry!"
+    k ""
+
+# game/script.rpy:997
+translate portuguese lynx_trigger_79377d1a:
+
+    # k "I can only w onder about everything. All things happen so quickly, and.."
+    k ""
+

@@ -11,12 +11,17 @@ default artur_rl = 0
 default lynx_rl = 0
 default mila_rl = 0
 default juju_rl = 0
+default vivienne_rl = 0
+default met_vivienne = False
 default mila_rl_lynx = 0
 default artur_rl_lynx = 0
 default juju_rl_lynx = 0
 default katie_rl_lynx = 0
+default vivienne_rl_lynx = 0
 default hunger_lv = 0
+default comforted_mila = False
 default lynx_pov = False
+default current_act = 0
 default pairing_m_l = False
 default pairing_a_j = False
 default pairing_k_v = False
@@ -47,7 +52,7 @@ define a = Character("Artur", color="FFAE00")
 define l = Character("Lynx", color="525252")
 define m_a = Character("Mila & Artur", color="FFFFFF")
 define evr = Character(_("Everyone"))
-define v = Character("Vivienne")
+define v = Character("Vivienne", color="#6E8B74")
 define v_k = Character("Vivienne & Katie")
 
 define text_pool = [
@@ -109,7 +114,6 @@ define text_pool_pt = [
 # get some cat pics/assets
 # find EVEN MORE pics of things at university
 # more ao3 poems because yeah
-# turn a cats dream into an ao3 fandom
 # finish act 3
 # add per cat relationship level
 # consider whether to save or let the game to die.
@@ -175,6 +179,8 @@ label splashscreen:
 
 label start:
 
+    $ current_act = 1
+
     scene black with dissolve
     with Pause(1)
 
@@ -222,9 +228,11 @@ label start:
     menu beginnings:
         k "Do i, or do i not?"
         "To be honest, i should. It's easier.":
-            pass
+            "Well, it's certainly better to just find the pros, no?"
         "Why would i do that, now that i come think of it?":
+            "I feel like there's no reason to do so."
             $ a_free_soul = True
+            $ freedom_or_loneliness.grant()
 
     scene black with dissolve
     with Pause(1)
@@ -297,18 +305,22 @@ label start:
                 $ mila_rl += 1
                 $ nuzzle = "Mila"
                 m "Oh, darling. That's... You're cute, i will give you that."
+                m "Don't get too cozy, though, or i will keep asking for more."
             "Nuzzle by Artur's side":
                 $ artur_rl += 1
                 $ nuzzle = "Artur"
                 a "Mmhmmmm... Okay okay, i got it, you're clingy, now lets go!"
+                a "You certainly have other cool things to do too, with me!"
             "Nuzzle by Lynx's side":
                 $ lynx_rl += 1
                 $ nuzzle = "Lynx"
                 l "....I... what? Why? Uh, i guess... if you need it..."
+                l ""
             "Nuzzle by Juju's side":
                 $ juju_rl += 1
                 $ nuzzle = "Juju"
                 j "Oh, this is nice.. I knew you would love this!"
+                j "You can always count on me for more!"
             "Do nothing":
                 $ nuzzle = ""
     
@@ -353,11 +365,13 @@ label start:
             menu who_is_right:
                 "Well, calm down both, after all..."
                 "...Lynx is right about you, Artur.":
+                    "And i could just say things here..."
                     $ lynx_rl += 1
                 "...Artur is right about you, Lynx.":
                     $ artur_rl += 1
+                    "And i could talk so much..."
             
-            k "But both have your own opinions, so lets just eat. I am hungry!"
+            k "...but both have your own opinions, so lets just eat. I am hungry!"
             "*You munch into the cat food. You feel no more hunger, for now.*"
             $ hunger_lv = 0
             
@@ -366,6 +380,7 @@ label start:
             $ hunger_lv = 0
 
     k "Anyways, I feel better now, thank you."
+    $ first_meal_of_many.grant()
 
     menu next_action:
         "Nuzzle on someone?":
@@ -410,6 +425,10 @@ label start:
         "Stretch and walk a little?":
             "*You walk a little, as they keep eating.*"
     
+    if nuzzle != "" and nuzzle == nuzzlev2:
+        $ no_favorites.grant()
+    $ check_rl_achievements()
+
     scene black with dissolve
 
     show text _("Some hours later...")
@@ -483,19 +502,23 @@ label start:
 
     j "Don't mind him, Katie! He's like a moth to the moon. No way of him to change until his love burns him down-"
 
-    a "HEY, DONT SAY THAT!"
+    $ here_comes_the_angels.grant()
+
+    a "HEY, DONT SAY THAT! IT BRINGS BAD OMEN!!"
 
     j "Wow. I mean, this is chaos, but hey."
 
-    k "What's her name?"
+#    k "What's her name?"
 
-    l "Not saying it."
+#    l "Not saying it."
 
     m "Anyways... let us talk about something nicer, okay?"
 
     a "I wonder how many more people we can get here."
 
     scene black with dissolve
+
+    $ check_rl_achievements()   
 
     show text _("Act 1 Finished.") with dissolve
     with Pause(3)
@@ -517,15 +540,39 @@ label start:
     "Huh? Who are you?"
 
     "I... I am Vivienne."
+    if not met_vivienne:
+        $ met_vivienne = True
+        $ a_new_face.grant()
 
+    m "Oh, pretty."
 
-    m "Just say already what you want, Artur."
+    v "Thank you, maybe?"
 
-    j "Huh? Mila? Are you alright?"
-
-    m "This place brings me bad memories. I..."
+    k "Yeah, pretty name, pretty cat."
 
     "I see."
+
+    v "I found food also, near here. *drags a little bag*"
+
+    k "You're pretty strong, huh?"
+
+    v "Thank you...?"
+    $ vivienne_rl += 1
+
+    m "I think we all gotta eat again. For safety, you know?"
+
+    l "Yes, safety. Just say you're hungry, we won't bite you."
+
+    "*Lynx munches into the food. Juju follows him*"
+
+    k "You know what? We always have space for one more."
+
+    "*You ate some cat food.*"
+    $ hunger_lv = 0
+
+    m "This place brings me bad memories..."
+
+    v "Oh, you want me to leave?"
 
     m "Ugh. it's not your fault anyways."
 
@@ -549,6 +596,8 @@ label start:
 
     l "*listening eagerly*"
 
+    v "*also listening eagerly*"
+
     m "They blamed ME for it. \nAnd i had no reason to do it. But they didnt believe. And... and..."
 
     menu:
@@ -558,6 +607,7 @@ label start:
             k "You know her more."
             "*Lynx nuzzles on her gently.*"
             l "It will be all be fine."
+            $ to_each_their_needs.grant()
             $ pairing_m_l = True
             $ lynx_rl += 1
             $ discord.update(state=_("Being a winglady to Lynx"), details=_("Act 2/4 - Ruptures Across Memories"))
@@ -566,15 +616,16 @@ label start:
             $ mila_rl += 1
             "*You nuzzle on her gently*"
             m "Thanks, Katie."
+            $ comforted_mila = True
             
         "Wait":
             pass
         
     m "It was strange, though. I wanted to prove it was a lie."
 
-    m "'Excuse me sir, there must be someone you confused me for!'"
+#    m "'Excuse me sir, there must be someone you confused me for!'"
 
-    m "If i could only see someone who knew me or someone who cared for..."
+#    m "If i could only see someone who knew me or someone who cared for..."
 
     m "But, its better that way."
 
@@ -664,8 +715,11 @@ label start:
     menu:
         k "Hm.."
         "*pssst* Artur, nudge on her!":
+            k "Hey, Artur, do the thing!"
             a "Sure, seems a better idea!"
-            $ pairing_a_j = True
+            k "It is, trust me."
+            "Artur nuzzled on Juju."
+            $ partners_in_chaos.grant() 
             $ discord.update(state=_("Being a winglady to Artur"), details=_("Act 2/4 - Ruptures Across Memories"))
         "Wait...":
             pass
@@ -703,13 +757,24 @@ label start:
 
     k "Oh damn it. Ugh, those pesky people. I will find you."
 
+    k "Vivienne, are you with-"
+
+    "Vivienne is also already taken away. Ugh."
+
     $ hunger_lv += 1
+
+    if not pairing_m_l and not pairing_a_j and not comforted_mila:
+        $ solitary_heart.grant()
+    $ act2_again.grant()
+    $ check_rl_achievements()
 
     scene black with dissolve
 
     show text _("Act 2 Finished.") with dissolve
     with Pause(3)
     hide text
+
+    $ current_act = 3
 
     show text _("Act 3 - Across Our Lovely Reverie") with dissolve
     with Pause(3)
@@ -776,6 +841,7 @@ label start:
                         $ hunger_lv = 0
                         $ lynx_event = True
                         "Your heartbeat quickens once more. But it's possibly just hunger"
+                        $ curtaincall_closer.grant()
                     "Wait for someone.":
                         k "Okay, can we? I'm going."
                         m "Sure, missus."
@@ -787,7 +853,8 @@ label start:
                 k "But it needs to be really now? I just ate..."
                 j "Come on, it will be fun!"
                 k "Alright, if you say so."
-
+                $ ever_gracious.grant()
+                $ check_rl_achievements()
             "Lynx":
                 $ hunger_lv += 1
                 $ discord.update(state=_("Chasing a hopeful soul..."), details=_("Act 3/4 - Across Our Lovely Reverie"))
@@ -842,7 +909,8 @@ label start:
                 k "How did you find us though?"
                 v "I was strolling by. This is the RU, after all."
                 k "Fair enough. Let's keep walking, then."
-
+                $ beyond_shadows.grant()
+                $ check_rl_achievements()
             "Juju":
                 $ hunger_lv += 1
                 $ discord.update(state=_("Chasing a lovely dream..."), details=_("Act 3/4 - Across Our Lovely Reverie"))
@@ -905,7 +973,8 @@ label start:
                 k "She's hella quick, so please, DONT RUN I CANT-"
                 j "Gotchu!! *dashes back and forth*"
                 k "Aaaa- Okay, okay, calm down, let's walk. We will reach there either way."
-
+                $ run_away_again.grant()
+                $ check_rl_achievements()
             "Artur":
                 $ hunger_lv += 1
                 $ discord.update(state=_("Chasing a chaotic memory..."), details=_("Act 3/4 - Across Our Lovely Reverie"))
@@ -949,7 +1018,7 @@ label start:
                 j "Yeahhh, let's find the rest!"
                 k "All those things happening, i can't understand."
                 k "Why? \nOr how?"
-                k "I can only wonder about everything. All things happen so quickly, and.."
+                k "I can only w onder about everything. All things happen so quickly, and.."
                 j "We are quicker, surely! Isn't it, Artur?"
                 a "Yeah!"
                 k "Thanks, guys. You're so fast sometimes i can barely keep up."
@@ -967,6 +1036,8 @@ label start:
                 a "I HOPE SOOOO-"
                 k "CALM DOWN-"
                 j "Eh... Never change, Artur. Never change."
+                $ chaos_lives_on.grant()
+                $ check_rl_achievements()
 
 label festival:
     "Act 3 is incomplete."
