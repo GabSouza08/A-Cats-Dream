@@ -32,6 +32,7 @@ default ending = ""
 # mila is a fluffy white cat (white ragdoll)
 # juju is a tricolor cat, cool af (calico american shorthair)
 # katie is a grey cat btw (grey nebelung)
+# vivienne is a white with black spots cat (bicolor maine coon)
 
 #ReCasted mod could also change chars names but idk
 #We also use the internal "Project Lumikka" Codename for ReCasted mod
@@ -83,24 +84,24 @@ define text_pool = [
 ]
 
 define text_pool_pt = [
-    "Lute pelo que você acredita, tudo bem?",
+    "Lute pelo que você acredita, certo?",
     "E nós achávamos que poderíamos mudar o destino.",
-    "Escárnio contra o céu; foi isso que nos tornamos?",
-    "Então, não restou ninguém.",
+    "Uma piada contra o céu; foi isso que nos tornamos?",
+    "E então, não restou ninguém.",
     "Então, já encontrou uma razão para lutar?",
     "Somos todos escravos da história. Mesmo depois de tudo...",
     "Todo sonho que tivemos jamais poderia salvar você.",
     "Katie, Katie, consegue ouvir meu apelo?",
     "Artur é mais rápido que Juju. - Artur",
     "All the things she said, running through my head...",
-    "Me perdoe, Mila, por eu ter sonhado.",
+    "Me perdoe, Mila, pois eu tinha um sonho.",
     "Bleh.",
     "Vae victis fortunarum!",
     "O luna, audi preces meas...",
     "Este jogo é bom demais; perdemos quatro gatos e uma garota por causa dele.",
-    "Não se esqueça: estou com você no escuro.",
+    "Don't forget, i'm with you in the dark.",
     "A gente já não sabe mais aaaaa...?",
-    "Sem começo nem fim, o mundo gira no infinito.",
+    "Sem começo nem fim, o mundo gira perante o infinito.",
     "I have never hurt a fly, but i have got walls to climb!",
     "Testado no Linux, numa Google TV e num Hackintosh. Esses gatos estão mesmo perdidos, hein?",
     "Quo vadis pater?",
@@ -112,12 +113,8 @@ define text_pool_pt = [
 
 # TODO
 # get some cat pics/assets
-# find EVEN MORE pics of things at university
-# more ao3 poems because yeah
 # finish act 3
 # add per cat relationship level
-# consider whether to save or let the game to die.
-#TODO: Decide whether to keep the analogy or no, plus decide whether use the pics or no.
 
 
 label splashscreen:
@@ -228,9 +225,9 @@ label start:
     menu beginnings:
         k "Do i, or do i not?"
         "To be honest, i should. It's easier.":
-            "Well, it's certainly better to just find the pros, no?"
+            k "Well, it's certainly better to just find the pros, no?"
         "Why would i do that, now that i come think of it?":
-            "I feel like there's no reason to do so."
+            k "I feel like there's no reason to do so."
             $ a_free_soul = True
             $ freedom_or_loneliness.grant()
 
@@ -315,7 +312,7 @@ label start:
                 $ lynx_rl += 1
                 $ nuzzle = "Lynx"
                 l "....I... what? Why? Uh, i guess... if you need it..."
-                l ""
+                l "...maybe it's for the best, then."
             "Nuzzle by Juju's side":
                 $ juju_rl += 1
                 $ nuzzle = "Juju"
@@ -502,8 +499,6 @@ label start:
 
     j "Don't mind him, Katie! He's like a moth to the moon. No way of him to change until his love burns him down-"
 
-    $ here_comes_the_angels.grant()
-
     a "HEY, DONT SAY THAT! IT BRINGS BAD OMEN!!"
 
     j "Wow. I mean, this is chaos, but hey."
@@ -517,7 +512,8 @@ label start:
     a "I wonder how many more people we can get here."
 
     scene black with dissolve
-
+    
+    $ here_comes_the_angels.grant()
     $ check_rl_achievements()   
 
     show text _("Act 1 Finished.") with dissolve
@@ -640,9 +636,9 @@ label start:
 
     j "Why are you looking at me??"
 
-    a "Nothing! It's not like i should look at someone in the center of the chaos!"
+#    a "Nothing! It's not like i should look at someone in the center of the chaos!"
 
-    j "Then come on and run from it!"
+#    j "Then come on and run from it!"
 
     "*She dashes away. Artur quickly follows*"
 
@@ -719,6 +715,7 @@ label start:
             a "Sure, seems a better idea!"
             k "It is, trust me."
             "Artur nuzzled on Juju."
+            $ pairing_a_j = True
             $ partners_in_chaos.grant() 
             $ discord.update(state=_("Being a winglady to Artur"), details=_("Act 2/4 - Ruptures Across Memories"))
         "Wait...":
@@ -727,7 +724,7 @@ label start:
     
     k "And i was expelled due to a riot. Like, art is meant to be liberating."
 
-    l "I see. I heard of some... political protests happening. Was that your doing?"
+    l "I see. I heard of some... happenings. Was that your doing?"
 
     k "Yeah, why? Proud of it?"
 
@@ -823,6 +820,7 @@ label start:
                 j "Heeey, long time no see!"
                 j "Finally i found someone cool again!"
                 k "Yeah. I'm happier now."
+                $ juju_rl += 1
                 j "Also, you don't know who i found in the way here!"
                 m "Who?"
                 a "MEEEE!"
@@ -830,6 +828,7 @@ label start:
                 a "Hey, a little chaos never did bad to anyone!"
                 k "Sure, coming from you i don't trust it."
                 m "Well, maybe this what we need, Katie. Just chill for a moment."
+                $ mila_rl += 1
                 j "Alright... yeah. I could take a nap, you know?"
                 a "Already?? We barely..."
                 "*you hear some rustling far away..*"
@@ -867,6 +866,7 @@ label start:
                     l "Mila is more fluffy!"
                     k "Oh, the king can't spend a moment without talking about the queen."
                     l "*blushes, or would if his cat form allowed him* \nI... COME ON KATIE! \n*Sighs, though shaking his head*"
+                    $ lynx_rl += 1
                 k "So, any idea of how to get rid of... *looks at the student holding him*"
                 l "No, i dont."
                 "*A minute or two later, a bus passes, and the student leaves him to go on the bus*"
@@ -890,6 +890,7 @@ label start:
                 l "So do we go for her?"
                 k "I uh... This is all confusing. Yeah, let's go."
                 v "Hey! Found you both."
+                $ lynx_rl += 1
                 k "We are searching for the rest, did you find anyone on the way here?"
                 v "Hm, let me think... No, i didn't."
                 if pairing_m_l == False and lynx_rl < 3:
@@ -898,9 +899,11 @@ label start:
                     l "You seem familiar. *Tries to smell something*"
                     v "Hm?"
                     l "Oh, it's just.... Eh... This is strange now. *remembering a close memory*"
+                    $ lynx_rl += 1
                     l "Weren't you a person just... hours ago?"
                     v "I was, but, i don't know, i got... expelled? I just got a letter saying i was expelled, then minutes later i woke up and-"
                     k "We get it, Vivi. Trust me, i get it too."
+                    $ vivienne_rl += 1
                     v "I see... That's less worse then, hopefully?"
                     k "Yeah."
                 v "I heard of some festival though. Maybe they are there?"
@@ -909,6 +912,7 @@ label start:
                 k "How did you find us though?"
                 v "I was strolling by. This is the RU, after all."
                 k "Fair enough. Let's keep walking, then."
+                $ vivienne_rl += 1
                 $ beyond_shadows.grant()
                 $ check_rl_achievements()
             "Juju":
@@ -945,6 +949,7 @@ label start:
                 m "Oh, sure it is."
                 j "Heyy Mila!"
                 k "Found one."
+                $ mila_rl += 1
                 m "Oh, pleased to see me? Hehe."
                 k "We need to find the rest."
                 m "I will be honest, i have no idea where they can be."
@@ -971,6 +976,7 @@ label start:
                 m "You're still as quick as ever."
                 j "I... thanks?"
                 k "She's hella quick, so please, DONT RUN I CANT-"
+                $ juju_rl += 1
                 j "Gotchu!! *dashes back and forth*"
                 k "Aaaa- Okay, okay, calm down, let's walk. We will reach there either way."
                 $ run_away_again.grant()
@@ -1022,6 +1028,8 @@ label start:
                 j "We are quicker, surely! Isn't it, Artur?"
                 a "Yeah!"
                 k "Thanks, guys. You're so fast sometimes i can barely keep up."
+                $ artur_rl += 1
+                $ juju_rl += 1
                 a "No worry! Now, can we get moving already!"
                 "*He walks away quickly on his feet.*"
                 j "Hey, i think we should follow him."
@@ -1100,7 +1108,7 @@ label a_dreamy_requiem:
     m "{cps=16}But it's ironic, isn't it?{/cps}"
     $ mila_rl_lynx = 8
 
-    m "{cps=14}On the end... I am just... #my. Just another...{/cps}"
+    m "{cps=14}In the end... I am just... #my. Just another...{/cps}"
     $ mila_rl_lynx = 10
 
     l "Stop! You're... Come on, "

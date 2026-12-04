@@ -10,13 +10,13 @@ translate portuguese start_22381b93:
 translate portuguese start_ec49bb0b:
 
     # "A dizzying sensation storms your heart."
-    "Uma sensação vertiginosa toma conta do seu coração."
+    "Uma sensação de tontura toma conta do seu coração."
 
 # game/script.rpy:192
 translate portuguese start_60eeedb3:
 
     # k "Ugh.. why do i feel.."
-    k "Ugh... por que estou me sentindo..."
+    k "Ah... por que estou me sentindo..."
 
 # game/script.rpy:194
 translate portuguese start_9207e44b:
@@ -46,7 +46,7 @@ translate portuguese start_652938c2:
 translate portuguese start_d1f1bba0:
 
     # k "Ugh, i am hungry. I heard some cats hijacked the RU, maybe i could join them or something."
-    k "Ugh, estou com fome. Ouvi dizer que uns gatos invadiram o RU. Talvez eu possa me juntar a eles ou algo assim."
+    k "Tsc, estou com fome. Ouvi dizer que uns gatos invadiram o RU. Talvez eu possa me juntar a eles ou algo assim."
 
 # game/script.rpy:212
 translate portuguese beginnings_269b6dbc:
@@ -166,13 +166,13 @@ translate portuguese beginnings_be0186ce:
 translate portuguese beginnings_e7cdbdb4:
 
     # k "Yeah. So, food? How can i?"
-    k "É. Então, comida? Como eu faço?"
+    k "É. Então, comida? Como eu consigo"
 
 # game/script.rpy:274
 translate portuguese beginnings_42d41ba7:
 
     # "Juju nuzzles by your side, as you try to get cozy in a cat's body"
-    "Juju se aconchega ao seu lado enquanto você tenta se acostumar ao corpo de gata"
+    "Juju se afaga em você enquanto você tenta se acostumar ao corpo de gata"
 
 # game/script.rpy:276
 translate portuguese beginnings_4a607d7d:
@@ -532,7 +532,7 @@ translate portuguese nuzzle_choice_d7a1b1fa:
 translate portuguese nuzzle_choice_78db9bfe:
 
     # "From here i can see him nuzzling into her incessantly. But why?"
-    "Daqui, consigo vê-lo se aconchegando nela sem parar. Mas por quê?"
+    "Daqui, consigo vê-lo se afaganem você parar. Mas por quê?"
 
 # game/script.rpy:438
 translate portuguese nuzzle_choice_946b7f40:
@@ -778,7 +778,7 @@ translate portuguese nuzzle_choice_51bfbfe9:
 translate portuguese nuzzle_choice_71ed795a:
 
     # "*Lynx nuzzles on her gently.*"
-    "*Lynx se aconchega nela com carinho.*"
+    "*Lynx se afaga emlvocêrinho.*"
 
 # game/script.rpy:538
 translate portuguese nuzzle_choice_e1e9dd9d:
@@ -790,7 +790,7 @@ translate portuguese nuzzle_choice_e1e9dd9d:
 translate portuguese nuzzle_choice_db99e962:
 
     # "*You nuzzle on her gently*"
-    "*Você se aconchega nela com carinho*"
+    "*Você se afaga emlvocêrinho*"
 
 # game/script.rpy:546
 translate portuguese nuzzle_choice_53018736:
@@ -1360,7 +1360,7 @@ translate portuguese a_dreamy_requiem_90d3c271:
 translate portuguese a_dreamy_requiem_e59764e6:
 
     # "You nuzzle into her. Desperately."
-    "Você se aconchega nela. Desesperadamente."
+    "Você se afaga emlvocêperadamente."
 
 # game/script.rpy:926
 translate portuguese a_dreamy_requiem_f6a4cff4:
@@ -1504,19 +1504,19 @@ translate portuguese strings:
 
     # game/script.rpy:285
     old "Nuzzle by Mila's side"
-    new "Aconchegar-se ao lado da Mila"
+    new "afagaremevocê da Mila"
 
     # game/script.rpy:289
     old "Nuzzle by Artur's side"
-    new "Aconchegar-se ao lado do Artur"
+    new "afagaremevocê do Artur"
 
     # game/script.rpy:293
     old "Nuzzle by Lynx's side"
-    new "Aconchegar-se ao lado do Lynx"
+    new "afagaremevocê do Lynx"
 
     # game/script.rpy:297
     old "Nuzzle by Juju's side"
-    new "Aconchegar-se ao lado da Juju"
+    new "afagaremevocê da Juju"
 
     # game/script.rpy:301
     old "Do nothing"
@@ -1544,7 +1544,7 @@ translate portuguese strings:
 
     # game/script.rpy:359
     old "Nuzzle on someone?"
-    new "Aconchegar-se com alguém?"
+    new "afagaremevocêuém?"
 
     # game/script.rpy:395
     old "Sleep?"
@@ -3294,25 +3294,25 @@ translate portuguese vivi_katie_6c89058d:
 translate portuguese beginnings_ea9beb2e:
 
     # "Well, it's certainly better to just find the pros, no?"
-    ""
+    "Bom, com certeza é melhor apenas encontrar os profissionais, né?"
 
 # game/script.rpy:231
 translate portuguese beginnings_24af0da7:
 
     # "I feel like there's no reason to do so."
-    ""
+    "Sinto que não há motivo para fazer isso."
 
 # game/script.rpy:305
 translate portuguese freepointsiguess_6c0bfae5:
 
     # m "Don't get too cozy, though, or i will keep asking for more."
-    m ""
+    m "Não fique confortável demais, senão vou continuar pedindo mais."
 
 # game/script.rpy:310
 translate portuguese freepointsiguess_e8d15f6a:
 
     # a "You certainly have other cool things to do too, with me!"
-    a ""
+    a "Você certamente tem outras coisas legais para fazer também, comigo!"
 
 # game/script.rpy:315
 translate portuguese freepointsiguess_eca91855:
@@ -3324,127 +3324,125 @@ translate portuguese freepointsiguess_eca91855:
 translate portuguese freepointsiguess_68c9c967:
 
     # j "You can always count on me for more"
-    j ""
+    j "Pode sempre contar comigo para mais."
 
 # game/script.rpy:495
 translate portuguese nuzzle_choice_1110451a:
 
     # a "HEY, DONT SAY THAT! IT BRINGS BAD OMEN!!"
-    a ""
+    a "EI, NÃO DIGA ISSO! ISSO ATRAI MAU AGOURO!!"
 
 # game/script.rpy:530
 translate portuguese nuzzle_choice_d2c489f6:
 
     # m "Oh, pretty."
-    m ""
+    m "Ah, que bonita."
 
 # game/script.rpy:532
 translate portuguese nuzzle_choice_4bd07176:
 
     # v "Thank you, maybe?"
-    v ""
+    v "Obrigada, talvez?"
 
 # game/script.rpy:534
 translate portuguese nuzzle_choice_4e0d1d1a:
 
     # k "Yeah, pretty name, pretty cat."
-    k ""
+    k "É, nome bonito, gata bonita."
 
 # game/script.rpy:538
 translate portuguese nuzzle_choice_76774afe:
 
     # v "I found food also, near here. *drags a little bag*"
-    v ""
+    v "Também encontrei comida aqui perto. *arrasta uma pequena sacola*"
 
 # game/script.rpy:540
 translate portuguese nuzzle_choice_826212f8:
 
     # k "You're pretty strong, huh?"
-    k ""
+    k "Você é bem forte, hein?"
 
 # game/script.rpy:542
 translate portuguese nuzzle_choice_dc5f7408:
 
     # v "Thank you...?"
-    v ""
+    v "Obrigada...?"
 
 # game/script.rpy:545
 translate portuguese nuzzle_choice_be346076:
 
     # m "I think we all gotta eat again. For safety, you know?"
-    m ""
+    m "Acho que todos precisamos comer de novo. Por segurança, sabe?"
 
 # game/script.rpy:547
 translate portuguese nuzzle_choice_ff27378c:
 
     # l "Yes, safety. Just say you're hungry, we won't bite you."
-    l ""
+    l "Sim, por segurança. É só dizer que está com fome, não vamos morder você."
 
 # game/script.rpy:549
 translate portuguese nuzzle_choice_7222f1a2:
 
     # "*Lynx munches into the food. Juju follows him*"
-    ""
+    "*Lynx devora a comida. Juju vai atrás dele*"
 
 # game/script.rpy:551
 translate portuguese nuzzle_choice_2bf585c9:
 
     # k "You know what? We always have space for one more."
-    k ""
+    k "Sabe de uma coisa? Sempre temos lugar para mais uma."
 
 # game/script.rpy:553
 translate portuguese nuzzle_choice_fdf623bc:
 
     # "*You ate some cat food.*"
-    ""
+    "*Você comeu um pouco de ração.*"
 
 # game/script.rpy:556
 translate portuguese nuzzle_choice_473e3dba:
 
     # m "This place brings me bad memories..."
-    m ""
+    m "Este lugar me traz lembranças ruins..."
 
 # game/script.rpy:558
 translate portuguese nuzzle_choice_395b00b4:
 
     # v "Oh, you want me to leave?"
-    v ""
+    v "Ah, você quer que eu vá embora?"
 
 # game/script.rpy:582
 translate portuguese nuzzle_choice_da7e8356:
 
     # v "*also listening eagerly*"
-    v ""
+    v "*também escuta atentamente*"
 
 # game/script.rpy:699
 translate portuguese nuzzle_choice_8a0fd37e:
 
     # k "Hey, Artur, do the thing!"
-    k ""
+    k "Ei, Artur, faz aí!"
 
 # game/script.rpy:701
 translate portuguese nuzzle_choice_742388a9:
 
     # k "It is, trust me."
-    k ""
+    k "É sério, confia em mim."
 
 # game/script.rpy:702
 translate portuguese nuzzle_choice_ebabdd38:
 
     # "Artur nuzzled on Juju."
-    ""
-
-# game/script.rpy:741
+    "Artur se afaga em você# game/script.rpy:741
 translate portuguese nuzzle_choice_d64d5e68:
 
     # k "Vivienne, are you with-"
-    k ""
+    k "Vivienne, você está com—"
 
 # game/script.rpy:743
 translate portuguese nuzzle_choice_55feea30:
 
     # "Vivienne is also already taken away. Ugh."
-    ""
+    "Vivienne também já foi levada embora. Aff."
 
 # TODO: Translation updated at 2026-11-30 20:55
 
@@ -3452,29 +3450,43 @@ translate portuguese nuzzle_choice_55feea30:
 translate portuguese freepointsiguess_e4a29e1e:
 
     # j "You can always count on me for more!"
-    j ""
+    j "Pode sempre contar comigo para mais!"
 
 # game/script.rpy:365
 translate portuguese who_is_right_b1f4a34c:
 
     # "And i could just say things here..."
-    ""
+    "E eu poderia apenas dizer coisas aqui..."
 
 # game/script.rpy:369
 translate portuguese who_is_right_3620ebf9:
 
     # "And i could talk so much..."
-    ""
+    "E eu poderia falar tanto..."
 
 # game/script.rpy:371
 translate portuguese who_is_right_db470461:
 
     # k "...but both have your own opinions, so lets just eat. I am hungry!"
-    k ""
+    k "...mas vocês têm opiniões diferentes, então vamos comer. Estou com fome!"
 
 # game/script.rpy:997
 translate portuguese lynx_trigger_79377d1a:
 
     # k "I can only w onder about everything. All things happen so quickly, and.."
-    k ""
+    k "Só consigo me perguntar sobre tudo. As coisas acontecem tão rápido, e..."
+
+# TODO: Translation updated at 2026-12-01 12:08
+
+# game/script.rpy:231
+translate portuguese beginnings_e68abd17:
+
+    # k "Well, it's certainly better to just find the pros, no?"
+    k "Bom, com certeza é melhor apenas olhar os pontos positivos, né?"
+
+# game/script.rpy:233
+translate portuguese beginnings_082be802:
+
+    # k "I feel like there's no reason to do so."
+    k "Sinto que não há motivo para fazer isso."
 

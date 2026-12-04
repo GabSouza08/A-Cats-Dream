@@ -116,8 +116,8 @@ screen say(who, what):
 
             text what id "what":
                 style scribbler_dialogue_style
-                xpos (420 if renpy.variant("small") else 650)
-                xsize (1080 if renpy.variant("small") else 1116)
+                xpos (420 if renpy.variant("small") else 460)
+                xsize (1080 if renpy.variant("small") else 1020)
                 ypos (65 if renpy.variant("small") else 50)
                 color "#000000"
 
@@ -252,7 +252,7 @@ style scribbler_mobile_say_dialogue is default:
     xsize 980
     ypos 55
     font "gui/themes/scribbler/MonaspaceNeon-Regular.otf"
-    size 26
+    size 28
     color "#000000"
     line_spacing 6
 
@@ -293,7 +293,7 @@ style elegant_say_dialogue is default:
 
 style elegant_say_dialogue:
     variant "small"
-    size 26
+    size 28
     line_spacing 4
 
 ## Input screen ################################################################
