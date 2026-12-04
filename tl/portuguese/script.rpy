@@ -358,7 +358,7 @@ translate portuguese nuzzle_choice_f51cd705:
 translate portuguese nuzzle_choice_62cd70da:
 
     # j "Don't you, though?"
-    j "Mas não gosta?"
+    j "Mas você não gosta?"
 
 # game/script.rpy:366
 translate portuguese nuzzle_choice_61ad1bd4:
@@ -376,13 +376,13 @@ translate portuguese nuzzle_choice_7dec6891:
 translate portuguese nuzzle_choice_c3cc765d:
 
     # a "Heh, i knew you would quickly fall for the warmth of the cat army!"
-    a "Heh, sabia que você logo ia se render ao calor do exército de gatos!"
+    a "Heh, sabia que você logo ia se render ao calor do exército dos gatos!"
 
 # game/script.rpy:373
 translate portuguese nuzzle_choice_03a091c6:
 
     # l "Theres no cat army!"
-    l "Não existe exército de gatos!"
+    l "Não existe exército dos gatos!"
 
 # game/script.rpy:374
 translate portuguese nuzzle_choice_e5dc39f1:
@@ -532,7 +532,7 @@ translate portuguese nuzzle_choice_d7a1b1fa:
 translate portuguese nuzzle_choice_78db9bfe:
 
     # "From here i can see him nuzzling into her incessantly. But why?"
-    "Daqui, consigo vê-lo se afaganem você parar. Mas por quê?"
+    "Daqui, consigo vê-lo se afagar nela sem parar. Mas por quê?"
 
 # game/script.rpy:438
 translate portuguese nuzzle_choice_946b7f40:
@@ -724,7 +724,7 @@ translate portuguese nuzzle_choice_3c2575ca:
 translate portuguese nuzzle_choice_079cc466:
 
     # j "OOOH IT WAS YOU?" with vpunch
-    j "OOOH, FOI VOCÊ?" with vpunch
+    j "AHHH, FOI VOCÊ?" with vpunch
 
 # game/script.rpy:520
 translate portuguese nuzzle_choice_814dba06:
@@ -778,7 +778,7 @@ translate portuguese nuzzle_choice_51bfbfe9:
 translate portuguese nuzzle_choice_71ed795a:
 
     # "*Lynx nuzzles on her gently.*"
-    "*Lynx se afaga emlvocêrinho.*"
+    "*Lynx se afaga nela gentilmente.*"
 
 # game/script.rpy:538
 translate portuguese nuzzle_choice_e1e9dd9d:
@@ -790,7 +790,7 @@ translate portuguese nuzzle_choice_e1e9dd9d:
 translate portuguese nuzzle_choice_db99e962:
 
     # "*You nuzzle on her gently*"
-    "*Você se afaga emlvocêrinho*"
+    "*Você se afaga nela gentilmente*"
 
 # game/script.rpy:546
 translate portuguese nuzzle_choice_53018736:
@@ -1192,7 +1192,7 @@ translate portuguese before_storm_481a03f3:
 translate portuguese at_worlds_end_cfa37e11:
 
     # l "Artur, Mate. Eh, my heart fails to comprehend... Ah, my time is ticking down."
-    l "Artur, mate. Ah, meu coração não consegue compreender... Ah, meu tempo está acabando."
+    l "Artur, 'amigo'. Meu coração não consegue compreender... Ah, meu tempo está acabando."
 
 # game/script.rpy:787
 translate portuguese at_worlds_end_dc75f0f0:
@@ -1342,7 +1342,7 @@ translate portuguese a_dreamy_requiem_fc4efb98:
 translate portuguese a_dreamy_requiem_e564f03b:
 
     # m "{cps=14}On the end... I am just... #my. Just another...{/cps}"
-    m "{cps=14}No fim... eu sou só... #my. Só mais uma...{/cps}"
+    m "{cps=14}No fim... eu sou só... ###. Só mais uma...{/cps}"
 
 # game/script.rpy:918
 translate portuguese a_dreamy_requiem_a3b1fe7d:
@@ -1360,7 +1360,7 @@ translate portuguese a_dreamy_requiem_90d3c271:
 translate portuguese a_dreamy_requiem_e59764e6:
 
     # "You nuzzle into her. Desperately."
-    "Você se afaga emlvocêperadamente."
+    "Você se afaga nela desesperadamente."
 
 # game/script.rpy:926
 translate portuguese a_dreamy_requiem_f6a4cff4:
@@ -1420,7 +1420,7 @@ translate portuguese a_dreamy_requiem_6c4c964e:
 translate portuguese a_dreamy_requiem_ef595d8d:
 
     # l "May I Love Again? MILA?"
-    l "Posso Amar de Novo? MILA?"
+    l "Posso amar de novo? MILA??"
 
 # game/script.rpy:956
 translate portuguese a_dreamy_requiem_57334188:
@@ -1504,19 +1504,19 @@ translate portuguese strings:
 
     # game/script.rpy:285
     old "Nuzzle by Mila's side"
-    new "afagaremevocê da Mila"
+    new "Afagar na Mila"
 
     # game/script.rpy:289
     old "Nuzzle by Artur's side"
-    new "afagaremevocê do Artur"
+    new "Afagar no Artur"
 
     # game/script.rpy:293
     old "Nuzzle by Lynx's side"
-    new "afagaremevocê do Lynx"
+    new "Afagar no Lynx"
 
     # game/script.rpy:297
     old "Nuzzle by Juju's side"
-    new "afagaremevocê da Juju"
+    new "Afagar na Juju"
 
     # game/script.rpy:301
     old "Do nothing"
@@ -1544,7 +1544,7 @@ translate portuguese strings:
 
     # game/script.rpy:359
     old "Nuzzle on someone?"
-    new "afagaremevocêuém?"
+    new "Afagar em alguém?"
 
     # game/script.rpy:395
     old "Sleep?"
@@ -1675,7 +1675,7 @@ translate portuguese strings:
 
     # game/script.rpy:383
     old "Feeling loved with Lynx"
-    new "Sentindo-se amado por Lynx"
+    new "Sentindo-se amada com o Lynx"
 
     # game/script.rpy:390
     old "Embracing the chaos of Juju"
@@ -2014,7 +2014,7 @@ translate portuguese before_storm_4d2ad908:
 translate portuguese before_storm_c4cf73f2:
 
     # "*you hear some rustling far away..*"
-    "*Você ouve um farfalhar ao longe...*"
+    "*Você ouve um barulho ao longe...*"
 
 # game/script.rpy:755
 translate portuguese before_storm_013c1587:
@@ -2062,7 +2062,7 @@ translate portuguese lynx_trigger_6f3c77d5:
 translate portuguese lynx_trigger_2c9f0274:
 
     # a "Some sorta flower festival. Wanna check it?"
-    a "Algum tipo de festival das flores. Quer dar uma olhada?"
+    a "Algum tipo de festival de flores. Quer dar uma olhada?"
 
 # game/script.rpy:770
 translate portuguese lynx_trigger_f3c650ff:
@@ -2092,7 +2092,7 @@ translate portuguese lynx_trigger_7324c599:
 translate portuguese lynx_trigger_5aab4ae2:
 
     # l "I swear people used to say black cats are a bad omen. So why did they also pick me!"
-    l "Juro que as pessoas diziam que gatos pretos davam azar. Então por que também me escolheram?"
+    l "Juro que as pessoas diziam que gatos pretos davam azar. Então por que também me pegaram?"
 
 # game/script.rpy:779
 translate portuguese lynx_trigger_699a6d5c:
@@ -2468,7 +2468,7 @@ translate portuguese nuzzle_choice_e80e0d55:
 translate portuguese nuzzle_choice_bec4ac61:
 
     # l "That's cool, but not my kinda thing, i like the peacefulness."
-    l "Legal, mas não é muito a minha praia. Gosto de tranquilidade."
+    l "Legal, mas não é muito a minha praia. Prefiro a tranquilidade."
 
 # game/script.rpy:692
 translate portuguese nuzzle_choice_44ec242c:
@@ -2548,7 +2548,7 @@ translate portuguese nuzzle_choice_b0b02119:
 translate portuguese nuzzle_choice_f3fb1110:
 
     # "I... I am Vivienne."
-    "Eu... eu sou Vivienne."
+    "Eu... eu sou a Vivienne."
 
 # game/script.rpy:822
 translate portuguese lynx_trigger_e7aa4647:
@@ -2614,7 +2614,7 @@ translate portuguese lynx_trigger_5cafdfe7:
 translate portuguese lynx_trigger_20571bb7:
 
     # l "You seem familiar. *Tries to smell something*"
-    l "Você me parece familiar. *Tenta sentir seu cheiro*"
+    l "Você me parece familiar. *Tenta sentir o cheiro dela*"
 
 # game/script.rpy:834
 translate portuguese lynx_trigger_0e3a929a:
@@ -3432,7 +3432,9 @@ translate portuguese nuzzle_choice_742388a9:
 translate portuguese nuzzle_choice_ebabdd38:
 
     # "Artur nuzzled on Juju."
-    "Artur se afaga em você# game/script.rpy:741
+    "Artur se afaga na Juju"
+    
+# game/script.rpy:741
 translate portuguese nuzzle_choice_d64d5e68:
 
     # k "Vivienne, are you with-"

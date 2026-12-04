@@ -801,6 +801,7 @@ label start:
                 m "Meh!"
                 k "Hey, now we can find the rest!"
                 m "Yeah. They also spoke something about a flower festival, so i'm sure we are gonna see many people coming."
+                $ mila_rl += 1
                 k "So let's just go with it."
                 k "Any ideas of where anyone may be?"
                 m "Hm... No, actually."
