@@ -1,4 +1,4 @@
-﻿default lily = False
+﻿#idk
 default lynx_event = False
 default mila_event = False
 default juju_event = False
@@ -7,25 +7,45 @@ default let_her_go = False
 default a_free_soul = False
 default nuzzle = ""
 default nuzzlev2 = ""
+
+#rl or whatever
 default artur_rl = 0
 default lynx_rl = 0
 default mila_rl = 0
 default juju_rl = 0
 default vivienne_rl = 0
 default met_vivienne = False
-default mila_rl_lynx = 0
-default artur_rl_lynx = 0
-default juju_rl_lynx = 0
-default katie_rl_lynx = 0
-default vivienne_rl_lynx = 0
+default mila_rl_lynx = 2
+default artur_rl_lynx = 2
+default juju_rl_lynx = 2
+default katie_rl_lynx = 2
+default vivienne_rl_lynx = 1
 default hunger_lv = 0
 default comforted_mila = False
 default lynx_pov = False
+default lynx_lily_drawn = False
+
+#not so funny tragedies
+default lynx_dead = False
+default mila_dead = False
+default artur_dead = False
+default juju_dead = False
+default katie_dead = False
+default vivienne_dead = False
 default current_act = 0
+
+#peak shipping
 default pairing_m_l = False
 default pairing_a_j = False
 default pairing_k_v = False
-default ending = ""
+
+#alt/good ending:
+default pairing_m_a = False
+default pairing_k_j = False
+default pairing_l_v = False
+default juju_rescued = False
+default mila_rescued = False
+default artur_rescued = False
 
 # lynx is a black cat (black york chocolate)
 # artur is pure orange energy and we all know it (orange domestic shorthair)
@@ -34,16 +54,38 @@ default ending = ""
 # katie is a grey cat btw (grey nebelung)
 # vivienne is a white with black spots cat (bicolor maine coon)
 
-#ReCasted mod could also change chars names but idk
-#We also use the internal "Project Lumikka" Codename for ReCasted mod
 #for normal game, Project Golden Lily shall do
 
 #we are all witnesses to a tragedy.
-#todo: write the act 3/4, and the endings. if bad = mila dies by a decorative lily, lynx follows her and eats the lily himself to join her,
-#Artur loses it and sets lotta flowers on fire and accepts it, and Juju sees it and runs into the fire joining him, while Katie becomes a witness
-#At last, Katie gets her expulsion revoked, thus waking up the other day as a normal person, but with all the memories of the chaos.
-#also if its on the good ending, she immediately goes and gets the necessary things to contest the others expulsions, and they get revoked too.
 #act 1 = yay food, act 2 is lore dumping, act 3 is separation and act 4 is finale or tragedy.
+
+#better plot: everyone is in coma and in bodies of cats
+#idk why. also:
+
+#artur sets fire and begins a massive catastrophe (worse ending, only katie survives)
+#dance against death roulette ending (lynx and vivienne dies)
+#the death of grace ending starting in a domino effect and fight (mila, lynx and artur dies)
+
+#the partners in death ending (vivienne and lynx survives independent of the rest)
+#requiem for love (juju/artur/mila disappears or are taken away while kvl gets out of coma)
+
+#and the good ending (everyone lives)
+
+
+#so is best to do in act 3
+#definitely juju route (everyone there in festival as artur is easy to sight) (The Dream Realized)
+#followed by mila detour (vivienne may or not grab lynx back into the group) (Lovers of The Reverie)
+#then lynx route (with enough rl and reflexes you can save everyone) (Savior of The Broken)
+#or maybe artur route (since as long as you have enough rl you can save everyone) (A Busy Kittie Cat)
+#and mila outcast (mostly doomed but i guess if you can keep vivilyn alive..) (The Words Now Unsaid)
+
+#but if skill issue the best to worst are:
+#definitely juju route (still good ending) (The Dream Realized)
+#followed by mila detour (theyre alive at least ig, even if pairings are different) (Our Final Elegy)
+#then lynx route (hey, at least theyre alive. just taken away.) (For The Lost And The Loved)
+#and mila outcast (either lynx/vivi dies outright or on the end with a bang) (For A World Of Our Own)
+#and worst case, artur route (domino effect that kills everyone basically) (Graveyard of Dreamers)
+
 
 define cm = Character(_("Classmate"))
 define k = Character("Katie", color="5D6161")
@@ -53,7 +95,7 @@ define a = Character("Artur", color="FFAE00")
 define l = Character("Lynx", color="525252")
 define m_a = Character("Mila & Artur", color="FFFFFF")
 define evr = Character(_("Everyone"))
-define v = Character("Vivienne", color="#6E8B74")
+define v = Character("Vivienne", color="2D3834")
 define v_k = Character("Vivienne & Katie")
 
 define text_pool = [
@@ -111,12 +153,6 @@ define text_pool_pt = [
 ]
 
 
-# TODO
-# get some cat pics/assets
-# finish act 3
-# add per cat relationship level
-
-
 label splashscreen:
 
     scene black with dissolve
@@ -135,16 +171,16 @@ label splashscreen:
         "Choose a language / Escolha o idioma."
         "English":
             $ renpy.change_language(None)
-            $ content_warning = "CONTENT WARNING: \nsocial rejection, isolation, and emotional distress; \ndeath and suicidal themes; \nanimals in danger; and sudden lights."
+            $ content_warning = "CONTENT WARNING: \nsocial rejection, isolation, implied abuse and emotional distress; \ndeath and suicidal themes; \nanimals in danger; and sudden lights."
             $ lc_text = renpy.random.choice(text_pool)
         "Português":
             $ renpy.change_language("portuguese")
-            $ content_warning = "AVISO DE CONTEÚDO: \nRejeição social, isolamento e sofrimento emocional; \nmorte e temas de suicídio; \nanimais em perigo; e luzes repentinas."
+            $ content_warning = "AVISO DE CONTEÚDO: \nRejeição social, isolamento, implicações de abuso e sofrimento emocional; \nmorte e temas de suicídio; \nanimais em perigo; e luzes repentinas."
             $ lc_text = renpy.random.choice(text_pool_pt)
 
-    # show text "[content_warning]" with dissolve
-    # with Pause(10)
-    # hide text
+    show text "[content_warning]" with dissolve
+    with Pause(10)
+    hide text
 
     show text "[lc_text]" with dissolve
     with Pause(3)
@@ -175,7 +211,8 @@ label splashscreen:
 
 
 label start:
-
+    #$ current_act = 3
+    #jump outcast
     $ current_act = 1
 
     scene black with dissolve
@@ -309,6 +346,7 @@ label start:
                 a "Mmhmmmm... Okay okay, i got it, you're clingy, now lets go!"
                 a "You certainly have other cool things to do too, with me!"
             "Nuzzle by Lynx's side":
+                $ katie_rl_lynx += 1
                 $ lynx_rl += 1
                 $ nuzzle = "Lynx"
                 l "....I... what? Why? Uh, i guess... if you need it..."
@@ -363,6 +401,7 @@ label start:
                 "Well, calm down both, after all..."
                 "...Lynx is right about you, Artur.":
                     "And i could just say things here..."
+                    $ katie_rl_lynx += 1
                     $ lynx_rl += 1
                 "...Artur is right about you, Lynx.":
                     $ artur_rl += 1
@@ -399,6 +438,7 @@ label start:
                     l "Fair."
                     $ discord.update(state=_("Rejoicing with Artur"), details=_("Act 1/4 - Scattered Angels"))
                 "Nuzzle by Lynx's side":
+                    $ katie_rl_lynx += 1
                     $ lynx_rl += 1
                     $ nuzzlev2 = "Lynx"
                     l "I love this, i cant lie. I crave the warmth of-"
@@ -558,6 +598,7 @@ label start:
     m "I think we all gotta eat again. For safety, you know?"
 
     l "Yes, safety. Just say you're hungry, we won't bite you."
+    $ mila_rl_lynx += 1
 
     "*Lynx munches into the food. Juju follows him*"
 
@@ -603,6 +644,7 @@ label start:
             k "You know her more."
             "*Lynx nuzzles on her gently.*"
             l "It will be all be fine."
+            $ mila_rl_lynx += 1
             $ to_each_their_needs.grant()
             $ pairing_m_l = True
             $ lynx_rl += 1
@@ -678,6 +720,7 @@ label start:
     j "Did we really deserve that? One mistake erasing all good we ever did?"
 
     j "It's surely an hypocrisy."
+    $ juju_rl_lynx += 1
 
     a "Yeah. Were we all good at what we did?"
 
@@ -855,6 +898,10 @@ label start:
                 k "Alright, if you say so."
                 $ ever_gracious.grant()
                 $ check_rl_achievements()
+                if lynx_event == True:
+                    jump outcast
+                else:
+                    jump festwalk
             "Lynx":
                 $ hunger_lv += 1
                 $ discord.update(state=_("Chasing a hopeful soul..."), details=_("Act 3/4 - Across Our Lovely Reverie"))
@@ -880,6 +927,8 @@ label start:
                 l "Why? Does the fact we became something other than what he set us as makes us a instant sin meant to be erased?"
                 k "I didn't become a cat just to be still reflecting on religious things, please!"
                 l "And now that i think, it's not only about cats that this applies to."
+                l "I wished to change, to not be simply walking in a place not meant for me."
+                l "And i guess, while this is not what i wanted, at least as this i'm free of whatever i was expected to be."
                 k "What matters is not what form you have been given, only the form you see yourself as, the one you truly are."
                 $ lynx_rl += 1
                 l "Thanks...?"
@@ -900,11 +949,13 @@ label start:
                     l "You seem familiar. *Tries to smell something*"
                     v "Hm?"
                     l "Oh, it's just.... Eh... This is strange now. *remembering a close memory*"
+                    $ vivienne_rl_lynx += 2
                     $ lynx_rl += 1
                     l "Weren't you a person just... hours ago?"
                     v "I was, but, i don't know, i got... expelled? I just got a letter saying i was expelled, then minutes later i woke up and-"
                     k "We get it, Vivi. Trust me, i get it too."
                     $ vivienne_rl += 1
+                    $ vivienne_rl_lynx += 2
                     v "I see... That's less worse then, hopefully?"
                     k "Yeah."
                 v "I heard of some festival though. Maybe they are there?"
@@ -916,6 +967,7 @@ label start:
                 $ vivienne_rl += 1
                 $ beyond_shadows.grant()
                 $ check_rl_achievements()
+                jump detourpt1
             "Juju":
                 $ hunger_lv += 1
                 $ discord.update(state=_("Chasing a lovely dream..."), details=_("Act 3/4 - Across Our Lovely Reverie"))
@@ -982,6 +1034,7 @@ label start:
                 k "Aaaa- Okay, okay, calm down, let's walk. We will reach there either way."
                 $ run_away_again.grant()
                 $ check_rl_achievements()
+                jump festival_side_a
             "Artur":
                 $ hunger_lv += 1
                 $ discord.update(state=_("Chasing a chaotic memory..."), details=_("Act 3/4 - Across Our Lovely Reverie"))
@@ -1025,7 +1078,7 @@ label start:
                 j "Yeahhh, let's find the rest!"
                 k "All those things happening, i can't understand."
                 k "Why? \nOr how?"
-                k "I can only w onder about everything. All things happen so quickly, and.."
+                k "I can only wonder about everything. All things happen so quickly, and.."
                 j "We are quicker, surely! Isn't it, Artur?"
                 a "Yeah!"
                 k "Thanks, guys. You're so fast sometimes i can barely keep up."
@@ -1047,17 +1100,710 @@ label start:
                 j "Eh... Never change, Artur. Never change."
                 $ chaos_lives_on.grant()
                 $ check_rl_achievements()
+                jump festival_side_b
 
-label festival:
-    "Act 3 is incomplete."
+label detourpt1:
 
-    "This is still in progress. See you soon!"
+    $ discord.update(state=_("Finding a way into the festival"), details=_("Act 3/4 - Across Our Lovely Reverie"))
+
+    k "Hm."
+
+    k "What are we missing?"
+
+    a "That kiddo."
+
+    j "Lynx? He's... Where's him?"
+
+    m "..."
+
+    v "Are you looking for this one?"
+
+    "*She comes, dragging Lynx in, while visibly both are shy to enter.*"
+
+    k "That was quick."
+
+    m "They do a good pair."
+
+    k "You and Artur too, Mila."
+
+    a "You and Juju as well. Everyone gets a pair!"
+
+    l "*rethinking life choices*"
+
+    v "*looking away*"
+
+    m "Uh...."
+
+    a "*grinning*"
+
+    j "*frozen*"
+
+    k "I.. okay."
+
+    menu optional_name:
+        "ViviLynx is the best pair":
+            $ pairing_l_v = True
+            $ unbiased_shipper.grant()
+        "MilArtur could give us some fun":
+            $ pairing_m_a = True
+            $ chaotic_match.grant()
+        "JujuKat is definitely the best":
+            $ pairing_k_j = True
+            $ inseparable_duo.grant()
+        
+    k "I guess we should just talk about something else."
+
+    k "I mean...."
+
+    k "I don't mind, but..."
+
+    l "I'm meant to be the matchmaker, you know?"
+
+    l "Am i fired from my job now?"
+
+    k "What job?"
+
+    l "Matchmaker?"
+
+    k "Is that even a real job...."
+
+    l "I lead people into treasures i cannot possess, and i do it perfectl-"
+
+    k "Your biggest treasure is by your side, now stop yapping!"
+    $ vivienne_rl += 1
+
+    v "I.. i am?"
+    $ vivienne_rl += 1
+
+    l "The concept of perfection only belonging to a god is flawed solely due to your existence. *nuzzles on vivienne*"
+    $ vivienne_rl_lynx += 1
+
+    v "WHA- OKAY I GET IT AAAAAAH-"
+    $ vivienne_rl_lynx += 1
+
+    v "*melts into the nuzzles*"
+    $ vivienne_rl_lynx += 1
+
+    k "And you, Artur?"
+
+    a "*nuzzling into Mila fluffy fur*"
+
+    m "I like it."
+
+    "Before you speak, you see Juju nuzzling on your fur."
+
+    k "Aah... this is nice."
+
+    j "I know..."
+
+    j "Can we all rest now?"
+
+    k "Yeah, we can... *melting into the affection*"
+
+    jump headcount
+
+
+label festwalk:
+
+    $ discord.update(state=_("Walking with the shy kids"), details=_("Act 3/4 - Across Our Lovely Reverie"))
+
+    k "So, Vivienne."
+
+    k "...."
+
+    k "Actually, no idea of what to say or ask."
+
+    l "*listening*"
+
+    k "Don't fall back, Lynx. I know when you're feeling off by now."
+    $ lynx_rl += 1
+
+    v "At this rate you're gonna be our therapist, Katie. Knowing what every person feels or thinks..."
+    $ vivienne_rl += 1
+
+    k "You too, Vivi. Lynx is a little like you, but he's more quiet, whereas you're more openly shy."
+
+    l "What? I... I just try to keep myself grounded..."
+
+    v "You didn't say she lied."
+
+    l "....hey!"
+
+    k "You two..."
+
+    k "I know you two will be good friends. I know it."
+
+    v "I hope so. I need some now that i am... a cat."
+
+    l "I still don't understand how we became this. But, hey, for once, no homeworks or jobs, just meow meow."
+
+    k "Are we close to the festival?"
+
+    v "A little closer."
+
+    k "Eh. This is such a interesting thing to pass the time."
+
+    l "Yeah."
+
+    l "Do you know where are the others?"
+
+    k "By the logic, possibly going there too."
+
+    l "...Do we really still believe in logic?"
+
+    l "But, i guess that we must try. Anyone has a better idea?"
+
+    v "No, i guess."
+
+    l "Me neither."
+
+    if pairing_m_l == False:
+        k "Can you two not have the same thoughts every minute?"
+        k "It looks like telepathy but useless."
+        $ vivienne_rl_lynx += 1
+        v "Hey, i'm not having the same thoughts as him!"
+        $ vivienne_rl += 1
+        $ lynx_rl += 1
+        l "*meows loudly*"
+        v "*meows louder*"
+        k "Love is in the air..."
+        l "AAAAAAAAAAAA-"
+        $ vivienne_rl_lynx += 1
+        "*Lynx nuzzles into Vivienne anyways.*"
+        k "Too early to say i have a favorite du-"
+        $ vivienne_rl += 1
+        l "For once my efforts are not too little, too late."
+        v "Uhhhhh i don't know."
+    else:
+        k "Hey, you two have the same thought-"
+        "*Lynx bumps Vivienne into you*"
+        k "EH-"
+        v "LYNX!"
+        $ vivienne_rl += 1
+        l "You two match."
+        v "TOO EARLY TO PLAY MATCHMAKER-"
+        $ vivienne_rl += 1
+        l "IT'S NEVER TOO EARLY FOR LOVE!"
+        k "AAAAAAAAAA-"
+        k "Hey, she's cute at least."
+        $ lynx_rl += 1
+        $ vivienne_rl += 1
+        l "See? No matter where, no matter how, no matter when, i will be a professional cupid."
+        v "Uhhhhh i don't know."
+        $ pairing_k_v = True
+        $ professional_cupid.grant()
+
+    k "Anyways, uh...."
+
+    k "Let's search the res-"
+
+    k "IS THAT JUJU BEING TAKEN AWAY??"
+
+    call act3_rescue_sequence
+
+    if juju_rescued and mila_rescued and artur_rescued:
+        $ nobody_left_behind.grant()
+    elif not juju_rescued and not mila_rescued and not artur_rescued:
+        $ too_slow.grant()
+    $ check_rl_achievements()
+
+    k "Alright EVERYBODY SQUARE UP, WE NEED TO RECOUNT!!"
+
+    jump headcount
+
+label act3_rescue_sequence:
+    $ juju_rescued = False
+    $ mila_rescued = False
+    $ artur_rescued = False
+
+    menu (time=3.0, timeout="act3_juju_rescue_timeout"):
+        "Reach for Juju!":
+            $ juju_rescued = True
+        "Keep moving!":
+            pass
+
+    k "Alright, you're safe."
+    "Lynx is meowing loudly at someone. You can tell he's ready to go on someone's neck"
+    j "Thanks guys. They were going to take me home."
+    k "Lynx, take care of her..."
+    k "Oh. Is that who i think it is?"
+    k "VIVIENNE, GET EM!"
+    jump act3_rescue_mila
+
+label act3_rescue_mila:
+    menu (time=3.0, timeout="act3_mila_rescue_timeout"):
+        "Reach for Mila!":
+            $ mila_rescued = True
+        "Keep moving!":
+            pass
+
+    k "I think we got her. Vivienne?"
+    v "She's safe. *distracted whoever was taking Mila.*"
+    v "Why is everyone going in the same direction?"
+    m "They were mostly same family. Artur is around there..."
+    m "There he is!"
+    k "Vivienne, take care of her. I will get him."
+    jump act3_rescue_artur
+
+label act3_rescue_artur:
+    menu (time=3.0, timeout="act3_artur_rescue_timeout"):
+        "Reach for Artur!":
+            $ artur_rescued = True
+        "Keep moving!":
+            pass
 
     return
+
+label act3_juju_rescue_timeout:
+    $ juju_rescued = False
+    k "Ugh. Juju, i will find you."
+    l "I can find where they are taking her. I don't know for how long."
+    k "Do it. Follow them, scare them out, whatever, just get Juju back."
+    k "And there is Mila. I just need to focus and take her..."
+    jump act3_rescue_mila
+
+label act3_mila_rescue_timeout:
+    k "Agh, I WILL GET YOU!"
+    v "Focus on Artur, Katie. I am ready to get her."
+    k "I can't focus..."
+    k "...But i must. Artur, here i come!"
+    $ mila_rescued = False
+    jump act3_rescue_artur
+
+label act3_artur_rescue_timeout:
+    $ artur_rescued = False
+    k "........"
+    k "Come on."
+    k "....I... why?"
+    k "I gotta keep on trying."
+    k "I need a recount."
     
+    return
+
+label outcast:
+
+    $ discord.update(state=_("Left Behind (As Lynx)"), details=_("Act 3/4 - Across Our Lovely Reverie"))
+
+    scene cchla_end_corridor with Fade(0.5, 1.0, 1.0, color="#fff")
+    with Pause(3)
+
+    $ lynx_pov = True
+
+    l "I..."
+
+    l "Why didn't..."
+
+    l "Ugh."
+
+    l "As always."
+
+    l "As i expected."
+
+    l "They are no heros, after all."
+
+    l "If i close my eyes, maybe i will leave this."
+
+    "*You start roaming aimlessly.*"
+
+    scene black with dissolve
+    with Pause(2)
+
+    show text _("???? time later, somewhere else...")
+    with Pause(3)
+    
+    hide text with fade
+
+    scene ccen_side with fade
+
+    l "The roses are pretty. I wonder if i could ever have gifted this to someone."
+
+    menu aaaa:
+        "But to whom?"
+        "Mila":
+            $ discord.update(state=_("Playing Rose Roulette"), details=_("Act 3/4 - Across Our Lovely Reverie"))
+            l "Despite everything, i wanted just to..."
+            l "...understand why i was said i was loved..."
+            l "...and only received violence instead."
+            l "Maybe this is the only love im worthy of."
+            l "But can i say anything at all when i was insanely devoted.."
+            l "Blindly worshipping an stupid attempt at love?"
+            "*You see seven rose petals and one lily petal, hidden among eight covered places.*"
+            "Lynx mixes them until even he cannot tell which is which."
+            $ roulette_petals = ["rose"] * 7 + ["lily"]
+            $ renpy.random.shuffle(roulette_petals)
+            $ lynx_lily_drawn = False
+            $ safe_petals_eaten = 0
+            $ roulette_saturation = 1.0
+            show expression Transform("ccen_side", matrixcolor=SaturationMatrix(roulette_saturation)) as roulette_background
+            while safe_petals_eaten < 4 and not lynx_lily_drawn:
+                l "Pick one."
+                $ petal_index = renpy.display_menu([(str(i + 1), i) for i in range(len(roulette_petals))])
+                $ chosen_petal = roulette_petals.pop(petal_index)
+                if chosen_petal == "lily":
+                    $ lynx_lily_drawn = True
+                    $ roulette_saturation = 0.08
+                    show expression Transform("ccen_side", matrixcolor=SaturationMatrix(roulette_saturation)) as roulette_background with dissolve
+                    "*A lily petal.*"
+                    l "..."
+                    $ a_petal_too_far.grant()
+                    show sunset_petal_effect
+                    l "The sunset looks pretty today."
+                    l "I guess, finally everyone can be happy."
+                    l "And so can i be free, at last."
+                    "The sunset settles over the flowers. Lynx watches it fade without a word."
+                    l "So if anyone said the words i ever longed for.."
+                    l "It wouldn't matter now, i guess."
+                    l "But this sunset is pretty, so I will keep watching it."
+                    jump festival_side_c
+                else:
+                    $ safe_petals_eaten += 1
+                    $ roulette_saturation = max(0.28, 1.0 - safe_petals_eaten * 0.18)
+                    show expression Transform("ccen_side", matrixcolor=SaturationMatrix(roulette_saturation)) as roulette_background with dissolve
+                    "*A rose petal.*"
+                    "Choose another covered place to discard. Its petal stays hidden."
+                    $ discard_index = renpy.display_menu([(str(i + 1), i) for i in range(len(roulette_petals))])
+                    $ discarded_petal = roulette_petals.pop(discard_index)
+                    if safe_petals_eaten < 4:
+                        $ renpy.random.shuffle(roulette_petals)
+            if safe_petals_eaten == 4:
+                "Four rose petals. Only now do you know that you made it through."
+                $ defying_fate.grant()
+                show sunset_petal_effect
+                "The sunset settles over the flowers. Lynx watches it fade."
+                $ discord.update(state=_("Won Against Death (As Lynx)"), details=_("Act 3/4 - Across Our Lovely Reverie"))
+            hide sunset_petal_effect
+            hide roulette_background with dissolve
+            jump poor_fix
+        "Vivienne":
+            l "If she is who i think she is, i would love to hand her this."
+            l "Maybe in another life."
+            l "But why do i bother to-"
+            "*psssst*"
+            menu poor_fix:
+                "*You hear some rustling behind you.*"
+                "Who are you??":
+                    "It's me!"
+                "Huh?":
+                    "Found you!"
+            $ discord.update(state=_("Falling in Love Once More (As Lynx)"), details=_("Act 3/4 - Across Our Lovely Reverie"))
+            l "EH-"
+            v "Sorry! It's me!"
+            v "So, uh..."
+            l "This was... unexpected...?"
+            v "....*blushing*"
+            l "What...? *blushes too*"
+            $ vivienne_rl_lynx += 1
+            l "Uh, let's... walk?"
+            v "Y-yeah..."
+            $ vivienne_rl_lynx += 1
+            l "Why didn't you follow them too?"
+            v "...They are so well tight, it's... strange to try to barge in."
+            v "Plus, i thought you actually be with them."
+            l "I wanted, but..."
+            v "I see. Don't worry, i can stay with you, if.. if you want."
+            menu last_stand:
+                "I..."
+                "I want, yeah.":
+                    $ vivienne_rl_lynx += 1
+                "I NEED it, desperately.":
+                    $ vivienne_rl_lynx += 2
+                    v "Woah."
+            v "Sure, i can give it...? I guess."
+            l "You're cute. I like this."
+            $ vivienne_rl_lynx += 1
+            v "...I..."
+            "*You nuzzle gently on Vivienne.*"
+            $ vivienne_rl_lynx += 1
+            v "You're warm... and clingy..."
+            v "But i like it."
+            "*You rest a little by her side*"
+            $ vivienne_rl_lynx += 1
+            l "Can i rest for a moment? I.."
+            v "Sure.. I get it."
+            "*She curls up on you.*"
+            $ vivienne_rl_lynx += 1
+            menu:
+                "Why me, Vivienne?":
+                    $ vivienne_rl_lynx += 1
+                    v "..."
+                "*Stay silent.*":
+                    pass
+            v "You think so low of yourself."
+            menu:
+                "And so does you.":
+                    $ vivienne_rl_lynx += 1
+                "Yeah, i know.":
+                    pass
+            v "You always have the answers on your tongue."
+            l "I... okay, thank you, maybe. I'm tired, so..."
+            l "*yawns and cuddles onto her.*"
+            $ vivienne_rl_lynx += 1
+            "*And thus, you take a nap, exhausted mentally and physically.*"
+            $ love_at_last.grant()
+    return
+
+label festival_side_a:
+
+    #this route has everyone alive
+
+    scene cg1 with fade
+
+    $ discord.update(state=_("In The Flower Festival"), details=_("Act 3/4 - Across Our Lovely Reverie"))
+
+    k "Heeey."
+
+    j "Heyyyyy."
+
+    l "Heyyyyyyyyy."
+
+    m "Heyyyyyyyyyyyyy."
+
+    a "*From a distance* HEEEEEEEEEEEEEEEEEY-"
+
+    v "SOMEONE STOP THIS RUNAWAY CAT-"
+
+    v "Wow-"
+
+    v "He's quick! And he nearly started a fire!"
+
+    m "Found him."
+
+    k "What the cat doin?"
+
+    j "It's time to shine-"
+
+    k "PLEASE NO-"
+
+    l "PLEASE YES-"
+
+    k "HEY WHY YOU WANT CHAOS-"
+
+    l "I WANT BECAUSE I WANT-"
+
+    a "REEEEEEEEEEEEEEEEE" with vpunch
+
+    k "AH-"
+
+    k "Okay, now everyone is here?"
+
+    j "I can assure it is. Headcount time!"
+
+    j "Katie, Juju, Lynx, Mila, Artur, Vivienne, yeah, everyone here!"
+
+    j "Let's play for a minute or two, then we see what to do!"
+
+    l "A nice way to distract, surely."
+
+    scene black
+
+    show text _("Some minutes later..")
+    with Pause(3)
+    
+    hide text with fade
+    
+    a "And now, let's all begin to have some food and rest!"
+
+    jump headcount
+
+label festival_side_b:
+
+    #this route has mila, vivienne and lynx dead
+
+    $ discord.update(state=_("In The Flower Festival"), details=_("Act 3/4 - Across Our Lovely Reverie"))
+
+    scene cg1 with fade
+
+    k "Hey! We are here."
+
+    k "Finally. This walk is tiring. You two are pretty energetic, huh."
+
+    a "Yeah, whatever. We did it!"
+
+    if mila_rl <= 3:
+        $ mila_dead = True
+
+    k "Question is, what we do now? Is there food?"
+
+    j "Most possibly yeah! It's a banquet!"
+
+    k "Okay, i got it."
+
+    "*You feel a weird feeling, like a knot in your neck.*"
+
+    k "I need water."
+
+    "*Artur quickly finds some water. Pretty agile!*"
+
+    if lynx_rl <= 3:
+        $ lynx_dead = True
+
+    k "Thanks! *sipping on some water pot he found*"
+
+    j "So, any ideas? Food?"
+
+    k "Uhhh, food seems nice i guess."
+
+    j "Hmmmmmm."
+
+    k "Any ideas of what to do now?"
+
+    if vivienne_rl <= 3:
+        $ vivienne_dead = True
+
+    a "Hm.... they won't take us again, no?"
+
+    "*Someone caresses Katie, but quickly looks at some flowers*"
+
+    k "I'd say we are safe."
+
+    k "Anyways, any idea of what to do?"
+
+    k "No. *Looking at some flowers*"
+
+    j "Hm. They're pretty."
+
+    a "I need to take one to..."
+
+    j "Juju!"
+
+    if pairing_a_j == True:
+        a "Okay calm down!!!"
+        j "I am calm!!"
+        a "I'm going to give a flower to you!"
+        j "I knew you would take the courage."
+        a "HEEEEEEEEEEY-"
+
+    a "I..."
+
+    j "Wait..."
+
+    a "Wait a minute..."
+
+    if mila_dead or lynx_dead or vivienne_dead:
+        a "Now that you mention..."
+        a "This feels empty."
+        a "I am missing something."
+        a "I'm surely missing something."
+        a "But what?"
+        j "WHERE ARE THEY???" with vpunch
+        k "Oh."
+    else:
+        a "Oh, thanks, the stragglers finally caught up!"
+
+    k "We need a headcount, quick."
+
+    a "Okay..."
+
+    "After some seconds, and thoughts..."
+
+    jump headcount
+
+label festival_side_c:
+
+    #this route has lynx/vivi dead
+
+    $ discord.update(state=_("In The Flower Festival"), details=_("Act 3/4 - Across Our Lovely Reverie"))
+
+    scene cg1 with fade
+
+    $ lynx_pov = False
+
+    k "Hey Ju!"
+
+    a "HEEEY-"
+
+    j "Alright alright, I'm here first."
+
+    m "Guess we know who's the quicker cat now."
+
+    a "Not funny!"
+
+    $ lynx_dead = True
+
+    m "I think it is."
+
+    j "Wooo, what can you do now? Lose another race?"
+
+    "*She looks around*"
+
+    m "So much food. I will taste everything."
+
+    k "Ain't this a flower festival? Why so many food?"
+
+    m "Silly, food is better than flowers."
+
+    m "They use food as a bait, and the flowers so they stay."
+
+    k "Makes sense... Makes sense..."
+
+    m "Did they even put food from us?"
+
+    m "Possibly. Some of them care about us."
+
+    $ vivienne_dead = True
+
+    a "Yeah. *already munching on food*"
+
+    a "Very high quality, that i can tell."
+
+    j "Okay okay, check this what i found!"
+
+    j "A bunch of cat food!"
+
+    k "Okay, now this is fun."
+
+    a "Oh boy, eat what you can buffet?"
+
+    a "And i just got started."
+
+    m "Calm down Artur. It's fine."
+
+    k "I... Yeah. i had a weird feeling, but i guess i can just eat and..."
+
+    k "..."
+
+    "You start munching into the food."
+
+    m "...You fine Kat? You look weird."
+
+    k "I'm hungry, don't worry, i am better now. *eating*"
+
+    jump headcount
+
+
+label headcount:
+
+    $ check_rl_achievements()
+
+    k "Ugh."
+
+    k "Tomorrow will be a long day."
+
+    k "I can't... *you fall asleep, tired.*"
+
+    scene black with dissolve
+
+    show text _("Act 3 Finished.") with dissolve
+    with Pause(3)
+    hide text
+
+    show text _("Act 4 - In Our Final Elegy") with dissolve
+    with Pause(3)
+
+    return
+
+
+# ACT 4 PROTOTYPES BELOW. Leave them alone while finishing Act 3.
+# Next: achievements and discord rpc updates for act 3.
+
+
 label a_dreamy_requiem:
 
+    $ lynx_pov = True
+
     scene black with fade
+
+    $ mila_event = True
 
     "You feel a weird feeling."
 
@@ -1065,7 +1811,7 @@ label a_dreamy_requiem:
 
     "Is that a lily?"
 
-    scene cg1
+    scene expression Transform("cg1", matrixcolor=SaturationMatrix(1.0) * BrightnessMatrix(0.0)) as requiem_bg
 
     l "Mila, NO!"
 
@@ -1083,8 +1829,6 @@ label a_dreamy_requiem:
 
     l "I dont think anyone can hear us."
 
-    $ mila_event = True
-
     m "I want to believe this is...."
 
     l "Keep believing, then! Why didnt you heed my warning!"
@@ -1097,18 +1841,21 @@ label a_dreamy_requiem:
     m "{cps=24}It just... just seemed nice. And pretty.{/cps}"
     $ mila_rl_lynx = 1
 
+    show expression Transform("cg1", matrixcolor=SaturationMatrix(0.75) * BrightnessMatrix(0.0)) as requiem_bg with dissolve
     m "{cps=22}I was walking and some student put it on my head..{/cps}"
     $ mila_rl_lynx = 2
 
     m "{cps=20}And gosh, i looked pretty.{/cps}"
     $ mila_rl_lynx = 4
 
+    show expression Transform("cg1", matrixcolor=SaturationMatrix(0.5) * BrightnessMatrix(0.0)) as requiem_bg with dissolve
     m "{cps=18}For once... i understand why did you say i made you feel alive.{/cps}"
     $ mila_rl_lynx = 6
 
     m "{cps=16}But it's ironic, isn't it?{/cps}"
     $ mila_rl_lynx = 8
 
+    show expression Transform("cg1", matrixcolor=SaturationMatrix(0.25) * BrightnessMatrix(0.0)) as requiem_bg with dissolve
     m "{cps=14}In the end... I am just... #my. Just another...{/cps}"
     $ mila_rl_lynx = 10
 
@@ -1126,6 +1873,7 @@ label a_dreamy_requiem:
     m "{cps=9}Despite everything, you still remain here. You're so stubborn, Lynx. Hehe. I always loved this about you.{/cps}"
     $ mila_rl_lynx = 50
     
+    show expression Transform("cg1", matrixcolor=SaturationMatrix(0.0) * BrightnessMatrix(0.0)) as requiem_bg with dissolve
     m "{cps=8}I didn't realize who it was at first...{/cps}"
     $ mila_rl_lynx = 60
 
@@ -1138,37 +1886,49 @@ label a_dreamy_requiem:
     m "{cps=5}You'd always find me.{/cps}"
     $ mila_rl_lynx = 100
 
+    show expression Transform("cg1", matrixcolor=SaturationMatrix(0.0) * BrightnessMatrix(-0.05)) as requiem_bg with Dissolve(1.0)
     "You are tearing your mind apart, as you keep on trying to ground yourself in her."
     $ mila_rl_lynx = 200
 
+    show expression Transform("cg1", matrixcolor=SaturationMatrix(0.0) * BrightnessMatrix(-0.1)) as requiem_bg with Dissolve(1.0)
     "You don't care about your omission, her errors, on the end..."
     $ mila_rl_lynx = 300
 
+    show expression Transform("cg1", matrixcolor=SaturationMatrix(0.0) * BrightnessMatrix(-0.15)) as requiem_bg with Dissolve(1.0)
     "You just have a single question."
     $ mila_rl_lynx = 400
 
+    show expression Transform("cg1", matrixcolor=SaturationMatrix(0.0) * BrightnessMatrix(-0.2)) as requiem_bg with Dissolve(1.0)
     l "May I Love Again? MILA?"
     $ mila_rl_lynx = 500
 
+    show expression Transform("cg1", matrixcolor=SaturationMatrix(0.0) * BrightnessMatrix(-0.25)) as requiem_bg with Dissolve(1.0)
     m "{cps=4}So... stubborn...{/cps}"
     $ mila_rl_lynx = 1000
 
+    show expression Transform("cg1", matrixcolor=SaturationMatrix(0.0) * BrightnessMatrix(-0.3)) as requiem_bg with Dissolve(1.0)
     m "{cps=3}But...{/cps}"
     $ mila_rl_lynx = 2000
 
+    show expression Transform("cg1", matrixcolor=SaturationMatrix(0.0) * BrightnessMatrix(-0.35)) as requiem_bg with Dissolve(1.0)
     m "{cps=2}Just like they said..{/cps}"
     $ mila_rl_lynx = 3000
 
+    show expression Transform("cg1", matrixcolor=SaturationMatrix(0.0) * BrightnessMatrix(-0.4)) as requiem_bg with Dissolve(1.0)
     m "{cps=1}I..{/cps}"
     $ mila_rl_lynx = 4000
 
+    show expression Transform("cg1", matrixcolor=SaturationMatrix(0.0) * BrightnessMatrix(-0.45)) as requiem_bg with Dissolve(1.0)
     m "{cps=1}...love...{/cps}"
     $ mila_rl_lynx = 5000
 
+    show expression Transform("cg1", matrixcolor=SaturationMatrix(0.0) * BrightnessMatrix(-0.5)) as requiem_bg with Dissolve(1.0)
     m "{cps=1}...you.{/cps}"
     $ mila_rl_lynx = 9999
 
     "And then, there was none."
+
+    $ mila_dead = True
 
     menu musa_mortua:
         "You see the lily by her side."
@@ -1185,7 +1945,7 @@ label a_dreamy_requiem:
         "Eat the lily.":
             jump heaven
         "Abandon her":
-            pass
+            $ not_my_burden.grant()
 
     l "I... i.... aaaah!"
 
@@ -1204,7 +1964,7 @@ label at_worlds_end:
     with Pause(3)
     hide text
 
-    l "Artur, Mate. Eh, my heart fails to comprehend... Ah, my time is ticking down."
+    # l "Artur, Mate. Eh, my heart fails to comprehend... Ah, my time is ticking down."
 
     l "A hope like ours won't help me now."
 
@@ -1228,7 +1988,6 @@ label at_worlds_end:
     a "What are you doing, 'Lynx'? Just me, and you, for what?"
 
     menu whywedointhis:
-        ""
         "Fight":
             pass
 
@@ -1239,7 +1998,6 @@ label at_worlds_end:
     a "You hide in the shadows of your sins... You... You know #### doesn't care, right?"
 
     menu whywedointhis1:
-        ""
         "Fight":
             pass
 
@@ -1252,7 +2010,6 @@ label at_worlds_end:
     l "Come and find me, Mila. Put me out of this suffering and let your love tear me apart."
 
     menu whywedointhis2:
-        ""
         "Fight":
             pass
         
@@ -1262,14 +2019,58 @@ label at_worlds_end:
 
     l "We could have been friends, but instead, you overlooked me like everyone."
 
+    l "And i thought you'd be a saviour..."
+
     menu whywedointhis3:
-        ""
         "Fight":
             pass
 
     a "I want to understand, actually. Why?"
 
-    "*The wind rustles once more.*"
+    a "WHY?"
+
+    l "These sweet insticts ruined my life..."
+
+    menu whywedointhis4:
+        "Fight":
+            pass
+    
+    a "I still remember when you found us. You looked like a lost child."
+
+    a "You wanted to love, but..."
+
+    l "..."
+
+    a "Don't back off now, coward! That's why you never got what you wanted!"
+
+    menu whywedointhis5:
+        "Fight":
+            pass
+
+    a "I wonder. How things have fallen out of what we expected."
+
+    a "We had a dream..."
+
+    m "*Fight for me, Lynx!*"
+
+    menu whywedointhis6:
+        "Fight":
+            pass
+
+    call screen confirm(_("Give up? You cannot keep fighting forever."), Return(True), Return(False), no_enabled=False)
+
+    $ angel_at_worlds_edge.grant()
+    
+    "*The wind rustles once more, as someone finally falls.*"
+
+    a "You... were harder than i though. But... not hard enough."
+
+    a "You deserve this rest, Lynx. Sleep... well."
+    
+    $ lynx_dead = True
+
+    #credits maybe
+
 
 label heaven:
 
@@ -1289,82 +2090,46 @@ label heaven:
     hide text with dissolve
     $ discord.update(state=_("Dead."), details=_("???????"))
 
+    $ golden_lily.grant()
+
     show text _("Act ???? - a!Ç^)_.")
     $ renpy.force_autosave()
+
     with Pause(3)
     hide text with dissolve
+
+    #credits? then this.
 
     jump love
 
 label love:
+    ",,,,,,,,,,,,,,,,,,,,,,,,,"
+
+    ",,,,,,,,,,,,,,,,,,,,,,"
+
+    ",,,,,,,,,,,,,,,,,,,"
+
+    ",,,,,,,,,,,,,,"
+
+    ",,,,,,,,,,"
+
+    ",,,,,,,"
+
+    $ runtime_error.grant()
+
     python:
-        raise RuntimeError("Something bad happened, sorry for the inconvenience!")
+        raise RuntimeError("Lynx")
+
+    call screen faux_error_preview("Lynx")
+
+    call screen faux_error_preview("Mila")
+
+    call screen faux_error_preview("Vivienne")
+
+    call screen faux_error_preview("Artur")
+
+    call screen faux_error_preview("Juju")
+
+    call screen faux_error_preview("Katie")
+
     return
-
-label vivi_katie:
-
-    scene black with dissolve 
-    with Pause(2)
-    
-    show text _("Somewhere in this broken dream.")
-    with Pause(3)
-    hide text with dissolve
-
-    k "Stand up and fight! Isn't this what you wished?"
-
-    "....."
-
-    "I'm just another witness to this."
-
-    show text _("In the eye of the storm, a flower blooms at last.")
-    with Pause(3)
-    hide text with dissolve
-
-    v "Would you say i'm worthy of love?"
-
-    v "Give me a reason to believe!"
-
-    v "Do i need to look at the heaven above..."
-
-    v "...So that maybe all of this will suceed?"
-
-    k "..."
-
-    v "Scattered hearts across the floor,"
-
-    v "I can't believe no more that maybe there's..."
-
-    v "...a reason, to believe and maybe a..."
-
-    v "Shot at heaven's love again!"
-
-    v_k "In aeternum in (Forever in a)"
-
-    v_k "Somnio Amoeno (Lovely dream)"
-
-    v_k "Vix exspecto ut (I can't wait to)"
-
-    v_k "Videam quomodo sentiatur (See how it feels to-)"
-
-    k "Love me again at last!"
-
-    v "Shred the worries of my heart!"
-
-    k "Let all dreams bloom again!"
-
-    v "Don't let this tragedy be how it ends!"
-
-    k "Wake me up from this evanescent memento-"
-
-    v "Why do you think you can save us from this lament-"
-
-    v_k "I am all i could ever be for you!"
-
-    v_k "I am all but a dying dream for you."
-
-    "The flowers bloom once more."
-
-    scene black
-    show text _("SubAct 1 - Dies Quo Viviana Rursus Amavit - Complete..")
-    with Pause(3)
-    hide text with dissolve

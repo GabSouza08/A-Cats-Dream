@@ -370,6 +370,24 @@ translate portuguese strings:
     old "Lynx: [lynx_rl]"
     new "Lynx: [lynx_rl]"
 
+    old "Lynx: DEAD"
+    new "Lynx: MORTO"
+
+    old "Mila: DEAD"
+    new "Mila: MORTA"
+
+    old "Artur: DEAD"
+    new "Artur: MORTO"
+
+    old "Juju: DEAD"
+    new "Juju: MORTA"
+
+    old "Katie: DEAD"
+    new "Katie: MORTA"
+
+    old "Vivienne: DEAD"
+    new "Vivienne: MORTA"
+
     # game/screens.rpy:285
     old "Close"
     new "Fechar"
@@ -416,4 +434,12 @@ translate portuguese strings:
     # game/screens.rpy:576
     old "Achievements"
     new "Conquistas"
+
+# TODO: Translation updated at 2026-12-09 08:33
+
+translate portuguese strings:
+
+    # game/screens.rpy:1759
+    old "Could not find character '[char_name]'. Please contact the developer for more info."
+    new "Não foi possível encontrar o personagem '[char_name]'. Entre em contato com o desenvolvedor para obter mais informações."
 

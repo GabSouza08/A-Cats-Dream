@@ -3492,3 +3492,1931 @@ translate portuguese beginnings_082be802:
     # k "I feel like there's no reason to do so."
     k "Sinto que não há motivo para fazer isso."
 
+# TODO: Translation updated at 2026-12-09 08:33
+
+# game/script.rpy:353
+translate portuguese freepointsiguess_93162422:
+
+    # l "...maybe it's for the best, then."
+    l "...talvez seja melhor assim, então."
+
+# game/script.rpy:770
+translate portuguese nuzzle_choice_2a3db275:
+
+    # l "I see. I heard of some... happenings. Was that your doing?"
+    l "Entendi. Ouvi falar de algumas... coisas que aconteceram. Foi obra sua?"
+
+# game/script.rpy:930
+translate portuguese lynx_trigger_df3fc789:
+
+    # l "I wished to change, to not be simply walking in a place not meant for me."
+    l "Eu queria mudar, deixar de simplesmente caminhar por um lugar que não era para mim."
+
+# game/script.rpy:931
+translate portuguese lynx_trigger_8e8cc36c:
+
+    # l "And i guess, while this is not what i wanted, at least as this i'm free of whatever i was expected to be."
+    l "E acho que, embora não fosse isso que eu queria, pelo menos assim estou livre de ser quem esperavam que eu fosse."
+
+# game/script.rpy:1109
+translate portuguese detourpt1_b678cff4:
+
+    # k "Hm."
+    k "Hm."
+
+# game/script.rpy:1111
+translate portuguese detourpt1_571d5a4c:
+
+    # k "What are we missing?"
+    k "Quem está faltando?"
+
+# game/script.rpy:1113
+translate portuguese detourpt1_d782b603:
+
+    # a "That kiddo."
+    a "Aquele pequenino."
+
+# game/script.rpy:1115
+translate portuguese detourpt1_61607103:
+
+    # j "Lynx? He's... Where's him?"
+    j "Lynx? Ele... Cadê ele?"
+
+# game/script.rpy:1117
+translate portuguese detourpt1_e612037c:
+
+    # m "..."
+    m "..."
+
+# game/script.rpy:1119
+translate portuguese detourpt1_22aeb3ae:
+
+    # v "Are you looking for this one?"
+    v "Estão procurando este aqui?"
+
+# game/script.rpy:1121
+translate portuguese detourpt1_fa36cba5:
+
+    # "*She comes, dragging Lynx in, while visibly both are shy to enter.*"
+    "*Ela aparece, trazendo Lynx a reboque, e os dois claramente estão tímidos para entrar.*"
+
+# game/script.rpy:1123
+translate portuguese detourpt1_57777b25:
+
+    # k "That was quick."
+    k "Foi rápido."
+
+# game/script.rpy:1125
+translate portuguese detourpt1_48119f44:
+
+    # m "They do a good pair."
+    m "Eles formam uma boa dupla."
+
+# game/script.rpy:1127
+translate portuguese detourpt1_a8979a5d:
+
+    # k "You and Artur too, Mila."
+    k "Você e o Artur também, Mila."
+
+# game/script.rpy:1129
+translate portuguese detourpt1_7bd3c5f0:
+
+    # a "You and Juju as well. Everyone gets a pair!"
+    a "Você e a Juju também. Todo mundo ganha um par!"
+
+# game/script.rpy:1131
+translate portuguese detourpt1_27701804:
+
+    # l "*rethinking life choices*"
+    l "*repensando as escolhas da vida*"
+
+# game/script.rpy:1133
+translate portuguese detourpt1_5fb7477b:
+
+    # v "*looking away*"
+    v "*desviando o olhar*"
+
+# game/script.rpy:1135
+translate portuguese detourpt1_4d2035ea:
+
+    # m "Uh...."
+    m "Ah..."
+
+# game/script.rpy:1137
+translate portuguese detourpt1_bda97f0f:
+
+    # a "*grinning*"
+    a "*sorrindo de orelha a orelha*"
+
+# game/script.rpy:1139
+translate portuguese detourpt1_aacc8d4a:
+
+    # j "*frozen*"
+    j "*paralisada*"
+
+# game/script.rpy:1141
+translate portuguese detourpt1_bab59075:
+
+    # k "I.. okay."
+    k "Eu... tá bom."
+
+# game/script.rpy:1154
+translate portuguese optional_name_521c9cc2:
+
+    # k "I guess we should just talk about something else."
+    k "Acho melhor a gente falar de outra coisa."
+
+# game/script.rpy:1156
+translate portuguese optional_name_8f729c1c:
+
+    # k "I mean...."
+    k "Quer dizer..."
+
+# game/script.rpy:1158
+translate portuguese optional_name_04bd2176:
+
+    # k "I don't mind, but..."
+    k "Eu não me importo, mas..."
+
+# game/script.rpy:1160
+translate portuguese optional_name_67ae2bba:
+
+    # l "I'm meant to be the matchmaker, you know?"
+    l "Eu é que devia ser o cupido, sabia?"
+
+# game/script.rpy:1162
+translate portuguese optional_name_18ee1f7b:
+
+    # l "Am i fired from my job now?"
+    l "Fui demitido do meu cargo agora?"
+
+# game/script.rpy:1164
+translate portuguese optional_name_abbafe71:
+
+    # k "What job?"
+    k "Que cargo?"
+
+# game/script.rpy:1166
+translate portuguese optional_name_e8edf5ad:
+
+    # l "Matchmaker?"
+    l "O de cupido?"
+
+# game/script.rpy:1168
+translate portuguese optional_name_bfac65df:
+
+    # k "Is that even a real job...."
+    k "Isso sequer é um trabalho de verdade..."
+
+# game/script.rpy:1170
+translate portuguese optional_name_d9e7d3ab:
+
+    # l "I lead people into treasures i cannot possess, and i do it perfectl-"
+    l "Eu guio as pessoas até tesouros que não posso ter, e faço isso perfeitamen-"
+
+# game/script.rpy:1172
+translate portuguese optional_name_12c3d79b:
+
+    # k "Your biggest treasure is by your side, now stop yapping!"
+    k "Seu maior tesouro está bem ao seu lado, agora para de tagarelar!"
+
+# game/script.rpy:1175
+translate portuguese optional_name_70f995e0:
+
+    # v "I.. i am?"
+    v "Eu... sou?"
+
+# game/script.rpy:1178
+translate portuguese optional_name_3d1a888d:
+
+    # l "The concept of perfection only belonging to a god is flawed solely due to your existence. *nuzzles on vivienne*"
+    l "A ideia de que só um deus pode ser perfeito está errada, e a sua existência prova isso. *se esfrega em Vivienne*"
+
+# game/script.rpy:1181
+translate portuguese optional_name_a512768f:
+
+    # v "WHA- OKAY I GET IT AAAAAAH-"
+    v "O QUÊ— TÁ BOM, EU ENTENDI AAAAAAH—"
+
+# game/script.rpy:1184
+translate portuguese optional_name_5172f260:
+
+    # v "*melts into the nuzzles*"
+    v "*se derrete com os carinhos*"
+
+# game/script.rpy:1187
+translate portuguese optional_name_d7baf6e8:
+
+    # k "And you, Artur?"
+    k "E você, Artur?"
+
+# game/script.rpy:1189
+translate portuguese optional_name_185a7f53:
+
+    # a "*nuzzling into Mila fluffy fur*"
+    a "*se esfregando no pelo fofinho de Mila*"
+
+# game/script.rpy:1191
+translate portuguese optional_name_1a8d622f:
+
+    # m "I like it."
+    m "Eu gosto."
+
+# game/script.rpy:1193
+translate portuguese optional_name_9f955d88:
+
+    # "Before you speak, you see Juju nuzzling on your fur."
+    "Antes que você responda, vê Juju se esfregando no seu pelo."
+
+# game/script.rpy:1195
+translate portuguese optional_name_53aa6c0b:
+
+    # k "Aah... this is nice."
+    k "Ah... que gostoso."
+
+# game/script.rpy:1197
+translate portuguese optional_name_00fd5b3d:
+
+    # j "I know..."
+    j "Eu sei..."
+
+# game/script.rpy:1199
+translate portuguese optional_name_8bf0afff:
+
+    # j "Can we all rest now?"
+    j "Agora podemos todos descansar?"
+
+# game/script.rpy:1201
+translate portuguese optional_name_eb4e2463:
+
+    # k "Yeah, we can... *melting into the affection*"
+    k "Sim, podemos... *derretendo com tanto carinho*"
+
+# game/script.rpy:1210
+translate portuguese festwalk_993e1f09:
+
+    # k "So, Vivienne."
+    k "Então, Vivienne."
+
+# game/script.rpy:1212
+translate portuguese festwalk_48fb0446:
+
+    # k "...."
+    k "..."
+
+# game/script.rpy:1214
+translate portuguese festwalk_38120988:
+
+    # k "Actually, no idea of what to say or ask."
+    k "Na verdade, não faço ideia do que dizer ou perguntar."
+
+# game/script.rpy:1216
+translate portuguese festwalk_9228cb54:
+
+    # l "*listening*"
+    l "*ouvindo*"
+
+# game/script.rpy:1218
+translate portuguese festwalk_ba63ae52:
+
+    # k "Don't fall back, Lynx. I know when you're feeling off by now."
+    k "Não fique para trás, Lynx. A essa altura, já sei quando você não está bem."
+
+# game/script.rpy:1221
+translate portuguese festwalk_b8197aa1:
+
+    # v "At this rate you're gonna be our therapist, Katie. Knowing what every person feels or thinks..."
+    v "Desse jeito, você vai acabar sendo nossa terapeuta, Katie. Sabe o que todo mundo sente ou pensa..."
+
+# game/script.rpy:1224
+translate portuguese festwalk_57f1a143:
+
+    # k "You too, Vivi. Lynx is a little like you, but he's more quiet, whereas you're more openly shy."
+    k "Você também, Vivi. O Lynx é um pouco como você, mas é mais quieto, enquanto você demonstra mais a sua timidez."
+
+# game/script.rpy:1226
+translate portuguese festwalk_a4ce5afa:
+
+    # l "What? I... I just try to keep myself grounded..."
+    l "O quê? Eu... só tento manter os pés no chão..."
+
+# game/script.rpy:1228
+translate portuguese festwalk_2fc92f86:
+
+    # v "You didn't say she lied."
+    v "Você não disse que ela estava mentindo."
+
+# game/script.rpy:1230
+translate portuguese festwalk_e9e54367:
+
+    # l "....hey!"
+    l "...ei!"
+
+# game/script.rpy:1232
+translate portuguese festwalk_e20f8627:
+
+    # k "You two..."
+    k "Vocês dois..."
+
+# game/script.rpy:1234
+translate portuguese festwalk_f2b600ce:
+
+    # k "I know you two will be good friends. I know it."
+    k "Sei que vocês dois vão ser bons amigos. Tenho certeza."
+
+# game/script.rpy:1236
+translate portuguese festwalk_8f998403:
+
+    # v "I hope so. I need some now that i am... a cat."
+    v "Espero que sim. Estou precisando de amigos agora que sou... uma gata."
+
+# game/script.rpy:1238
+translate portuguese festwalk_72b3780a:
+
+    # l "I still don't understand how we became this. But, hey, for once, no homeworks or jobs, just meow meow."
+    l "Ainda não entendo como viramos isso. Mas, olha, pelo menos desta vez não tem tarefa nem trabalho, só miau miau."
+
+# game/script.rpy:1240
+translate portuguese festwalk_e13bee62:
+
+    # k "Are we close to the festival?"
+    k "Estamos perto do festival?"
+
+# game/script.rpy:1242
+translate portuguese festwalk_1b1bd491:
+
+    # v "A little closer."
+    v "Um pouco mais perto."
+
+# game/script.rpy:1244
+translate portuguese festwalk_1aec2ba2:
+
+    # k "Eh. This is such a interesting thing to pass the time."
+    k "É. Isso é bem interessante para passar o tempo."
+
+# game/script.rpy:1246
+translate portuguese festwalk_cd87a2a4:
+
+    # l "Yeah."
+    l "É."
+
+# game/script.rpy:1248
+translate portuguese festwalk_8b4c2d97:
+
+    # l "Do you know where are the others?"
+    l "Você sabe onde estão os outros?"
+
+# game/script.rpy:1250
+translate portuguese festwalk_dd8f7dce:
+
+    # k "By the logic, possibly going there too."
+    k "Pela lógica, provavelmente também estão indo para lá."
+
+# game/script.rpy:1252
+translate portuguese festwalk_7c6f7086:
+
+    # l "...Do we really still believe in logic?"
+    l "...A gente ainda acredita mesmo em lógica?"
+
+# game/script.rpy:1254
+translate portuguese festwalk_a5d2e1b6:
+
+    # l "But, i guess that we must try. Anyone has a better idea?"
+    l "Mas acho que temos que tentar. Alguém tem uma ideia melhor?"
+
+# game/script.rpy:1256
+translate portuguese festwalk_e34d981c:
+
+    # v "No, i guess."
+    v "Não, acho que não."
+
+# game/script.rpy:1258
+translate portuguese festwalk_6ab111f2:
+
+    # l "Me neither."
+    l "Eu também não."
+
+# game/script.rpy:1261
+translate portuguese festwalk_ca04ede8:
+
+    # k "Can you two not have the same thoughts every minute?"
+    k "Vocês dois não conseguem parar de pensar a mesma coisa a cada minuto?"
+
+# game/script.rpy:1262
+translate portuguese festwalk_5f7964a7:
+
+    # k "It looks like telepathy but useless."
+    k "Parece telepatia, só que inútil."
+
+# game/script.rpy:1264
+translate portuguese festwalk_f0741f13:
+
+    # v "Hey, i'm not having the same thoughts as him!"
+    v "Ei, eu não estou pensando a mesma coisa que ele!"
+
+# game/script.rpy:1267
+translate portuguese festwalk_1b330f88:
+
+    # l "*meows loudly*"
+    l "*mia alto*"
+
+# game/script.rpy:1268
+translate portuguese festwalk_aa9a4f8e:
+
+    # v "*meows louder*"
+    v "*mia ainda mais alto*"
+
+# game/script.rpy:1269
+translate portuguese festwalk_24665c11:
+
+    # k "Love is in the air..."
+    k "O amor está no ar..."
+
+# game/script.rpy:1270
+translate portuguese festwalk_023b4d1e:
+
+    # l "AAAAAAAAAAAA-"
+    l "AAAAAAAAAAAA—"
+
+# game/script.rpy:1272
+translate portuguese festwalk_920d0949:
+
+    # "*Lynx nuzzles into Vivienne anyways.*"
+    "*Mesmo assim, Lynx se esfrega em Vivienne.*"
+
+# game/script.rpy:1273
+translate portuguese festwalk_b11c6346:
+
+    # k "Too early to say i have a favorite du-"
+    k "Ainda é cedo para dizer que tenho uma duplinha favorit-"
+
+# game/script.rpy:1275
+translate portuguese festwalk_0434b41c:
+
+    # l "For once my efforts are not too little, too late."
+    l "Pela primeira vez, meus esforços não foram insuficientes nem tardios."
+
+# game/script.rpy:1276
+translate portuguese festwalk_e073c598:
+
+    # v "Uhhhhh i don't know."
+    v "Ahhhh, não sei."
+
+# game/script.rpy:1278
+translate portuguese festwalk_5127699f:
+
+    # k "Hey, you two have the same thought-"
+    k "Ei, vocês dois pensaram a mesma cois-"
+
+# game/script.rpy:1279
+translate portuguese festwalk_c8c5f706:
+
+    # "*Lynx bumps Vivienne into you*"
+    "*Lynx empurra Vivienne na sua direção.*"
+
+# game/script.rpy:1280
+translate portuguese festwalk_49b8d379:
+
+    # k "EH-"
+    k "EI—"
+
+# game/script.rpy:1281
+translate portuguese festwalk_0e90db4e:
+
+    # v "LYNX!"
+    v "LYNX!"
+
+# game/script.rpy:1283
+translate portuguese festwalk_09e9af35:
+
+    # l "You two match."
+    l "Vocês combinam."
+
+# game/script.rpy:1284
+translate portuguese festwalk_1f585158:
+
+    # v "TOO EARLY TO PLAY MATCHMAKER-"
+    v "AINDA É CEDO PARA FAZER O CUPIDO—"
+
+# game/script.rpy:1286
+translate portuguese festwalk_fc6ad072:
+
+    # l "IT'S NEVER TOO EARLY FOR LOVE!"
+    l "NUNCA É CEDO DEMAIS PARA O AMOR!"
+
+# game/script.rpy:1287
+translate portuguese festwalk_d9054e06:
+
+    # k "AAAAAAAAAA-"
+    k "AAAAAAAAAA—"
+
+# game/script.rpy:1288
+translate portuguese festwalk_61ae88f8:
+
+    # k "Hey, she's cute at least."
+    k "Ei, pelo menos ela é fofa."
+
+# game/script.rpy:1291
+translate portuguese festwalk_25f647aa:
+
+    # l "See? No matter where, no matter how, no matter when, i will be a professional cupid."
+    l "Viu? Não importa onde, como ou quando, serei um cupido profissional."
+
+# game/script.rpy:1292
+translate portuguese festwalk_e073c598_1:
+
+    # v "Uhhhhh i don't know."
+    v "Ahhhh, não sei."
+
+# game/script.rpy:1296
+translate portuguese festwalk_8e23a662:
+
+    # k "Anyways, uh...."
+    k "Enfim, ah..."
+
+# game/script.rpy:1298
+translate portuguese festwalk_50850903:
+
+    # k "Let's search the res-"
+    k "Vamos procurar o res-"
+
+# game/script.rpy:1300
+translate portuguese festwalk_ffffd17d:
+
+    # k "IS THAT JUJU BEING TAKEN AWAY??"
+    k "AQUELA É A JUJU SENDO LEVADA??"
+
+# game/script.rpy:1310
+translate portuguese festwalk_87942d2f:
+
+    # k "Alright EVERYBODY SQUARE UP, WE NEED TO RECOUNT!!"
+    k "CERTO, TODO MUNDO EM POSIÇÃO, PRECISAMOS CONTAR DE NOVO!!"
+
+# game/script.rpy:1325
+translate portuguese act3_rescue_sequence_9c6b04ef:
+
+    # k "Alright, you're safe."
+    k "Pronto, você está segura."
+
+# game/script.rpy:1326
+translate portuguese act3_rescue_sequence_f2286e78:
+
+    # "Lynx is meowing loudly at someone. You can tell he's ready to go on someone's neck"
+    "Lynx está miando alto para alguém. Dá para ver que ele está pronto para pular no pescoço de alguém."
+
+# game/script.rpy:1327
+translate portuguese act3_rescue_sequence_f658ec27:
+
+    # j "Thanks guys. They were going to take me home."
+    j "Obrigada, gente. Eles iam me levar para casa."
+
+# game/script.rpy:1328
+translate portuguese act3_rescue_sequence_5d3f2f27:
+
+    # k "Lynx, take care of her..."
+    k "Lynx, cuide dela..."
+
+# game/script.rpy:1329
+translate portuguese act3_rescue_sequence_1cd68917:
+
+    # k "Oh. Is that who i think it is?"
+    k "Ah. É quem eu estou pensando?"
+
+# game/script.rpy:1330
+translate portuguese act3_rescue_sequence_203ebbfa:
+
+    # k "VIVIENNE, GET EM!"
+    k "VIVIENNE, PEGA ELES!"
+
+# game/script.rpy:1340
+translate portuguese act3_rescue_mila_3138fd66:
+
+    # k "I think we got her. Vivienne?"
+    k "Acho que conseguimos. Vivienne?"
+
+# game/script.rpy:1341
+translate portuguese act3_rescue_mila_8a8aeeb7:
+
+    # v "She's safe. *distracted whoever was taking Mila.*"
+    v "Ela está segura. *Distraí quem estava levando Mila.*"
+
+# game/script.rpy:1342
+translate portuguese act3_rescue_mila_12314c13:
+
+    # v "Why is everyone going in the same direction?"
+    v "Por que todo mundo está indo na mesma direção?"
+
+# game/script.rpy:1343
+translate portuguese act3_rescue_mila_55579d8f:
+
+    # m "They were mostly same family. Artur is around there..."
+    m "A maioria era da mesma família. O Artur está por ali..."
+
+# game/script.rpy:1344
+translate portuguese act3_rescue_mila_08b8c588:
+
+    # m "There he is!"
+    m "Lá está ele!"
+
+# game/script.rpy:1345
+translate portuguese act3_rescue_mila_b73083b8:
+
+    # k "Vivienne, take care of her. I will get him."
+    k "Vivienne, cuide dela. Eu vou pegar ele."
+
+# game/script.rpy:1359
+translate portuguese act3_juju_rescue_timeout_679437cd:
+
+    # k "Ugh. Juju, i will find you."
+    k "Droga. Juju, vou encontrar você."
+
+# game/script.rpy:1360
+translate portuguese act3_juju_rescue_timeout_28780f01:
+
+    # l "I can find where they are taking her. I don't know for how long."
+    l "Posso descobrir para onde estão levando ela. Não sei por quanto tempo vou conseguir."
+
+# game/script.rpy:1361
+translate portuguese act3_juju_rescue_timeout_ae67078f:
+
+    # k "Do it. Follow them, scare them out, whatever, just get Juju back."
+    k "Faça isso. Siga eles, assuste-os, tanto faz, só traga a Juju de volta."
+
+# game/script.rpy:1362
+translate portuguese act3_juju_rescue_timeout_d6f71f14:
+
+    # k "And there is Mila. I just need to focus and take her..."
+    k "E tem a Mila. Só preciso me concentrar e pegá-la..."
+
+# game/script.rpy:1366
+translate portuguese act3_mila_rescue_timeout_4c3ec9d7:
+
+    # k "Agh, I WILL GET YOU!"
+    k "Argh, EU VOU PEGAR VOCÊ!"
+
+# game/script.rpy:1367
+translate portuguese act3_mila_rescue_timeout_6cd70f20:
+
+    # v "Focus on Artur, Katie. I am ready to get her."
+    v "Concentre-se no Artur, Katie. Eu estou pronta para pegá-la."
+
+# game/script.rpy:1368
+translate portuguese act3_mila_rescue_timeout_9b13b2c1:
+
+    # k "I can't focus..."
+    k "Não consigo me concentrar..."
+
+# game/script.rpy:1369
+translate portuguese act3_mila_rescue_timeout_a65a89ba:
+
+    # k "...But i must. Artur, here i come!"
+    k "...Mas preciso. Artur, estou indo!"
+
+# game/script.rpy:1375
+translate portuguese act3_artur_rescue_timeout_513a1ae8:
+
+    # k "........"
+    k "........"
+
+# game/script.rpy:1376
+translate portuguese act3_artur_rescue_timeout_a5b7b1cc:
+
+    # k "Come on."
+    k "Vamos."
+
+# game/script.rpy:1377
+translate portuguese act3_artur_rescue_timeout_e3ea8d7c:
+
+    # k "....I... why?"
+    k "...Eu... por quê?"
+
+# game/script.rpy:1378
+translate portuguese act3_artur_rescue_timeout_f638599a:
+
+    # k "I gotta keep on trying."
+    k "Preciso continuar tentando."
+
+# game/script.rpy:1379
+translate portuguese act3_artur_rescue_timeout_4302a68a:
+
+    # k "I need a recount."
+    k "Preciso contar de novo."
+
+# game/script.rpy:1392
+translate portuguese outcast_b87fab88:
+
+    # l "I..."
+    l "Eu..."
+
+# game/script.rpy:1394
+translate portuguese outcast_f6168155:
+
+    # l "Why didn't..."
+    l "Por que não..."
+
+# game/script.rpy:1396
+translate portuguese outcast_e49800b4:
+
+    # l "Ugh."
+    l "Aff."
+
+# game/script.rpy:1398
+translate portuguese outcast_8182e85a:
+
+    # l "As always."
+    l "Como sempre."
+
+# game/script.rpy:1400
+translate portuguese outcast_f47bd899:
+
+    # l "As i expected."
+    l "Como eu esperava."
+
+# game/script.rpy:1402
+translate portuguese outcast_63a0530f:
+
+    # l "They are no heros, after all."
+    l "Afinal, eles não são heróis."
+
+# game/script.rpy:1404
+translate portuguese outcast_cfefec15:
+
+    # l "If i close my eyes, maybe i will leave this."
+    l "Se eu fechar os olhos, talvez consiga sair daqui."
+
+# game/script.rpy:1406
+translate portuguese outcast_59823cf9:
+
+    # "*You start roaming aimlessly.*"
+    "*Você começa a vagar sem rumo.*"
+
+# game/script.rpy:1418
+translate portuguese outcast_e8bf027a:
+
+    # l "The roses are pretty. I wonder if i could ever have gifted this to someone."
+    l "As rosas são bonitas. Será que algum dia eu poderia ter dado uma dessas a alguém?"
+
+# game/script.rpy:1424
+translate portuguese aaaa_bf6a8850:
+
+    # l "Despite everything, i wanted just to..."
+    l "Apesar de tudo, eu só queria..."
+
+# game/script.rpy:1425
+translate portuguese aaaa_084bcf25:
+
+    # l "...understand why i was said i was loved..."
+    l "...entender por que me disseram que me amavam..."
+
+# game/script.rpy:1426
+translate portuguese aaaa_90c26f58:
+
+    # l "...and only received violence instead."
+    l "...e, em troca, só recebi violência."
+
+# game/script.rpy:1427
+translate portuguese aaaa_e88151fc:
+
+    # l "Maybe this is the only love im worthy of."
+    l "Talvez esse seja o único amor que mereço."
+
+# game/script.rpy:1428
+translate portuguese aaaa_1f9c023f:
+
+    # l "But can i say anything at all when i was insanely devoted.."
+    l "Mas será que posso reclamar, se eu era tão absurdamente dedicado..."
+
+# game/script.rpy:1429
+translate portuguese aaaa_dd1a84a9:
+
+    # l "Blindly worshipping an stupid attempt at love?"
+    l "Adorando cegamente uma tentativa idiota de amor?"
+
+# game/script.rpy:1430
+translate portuguese aaaa_295621a8:
+
+    # "*You see seven rose petals and one lily petal, hidden among eight covered places.*"
+    "*Você vê sete pétalas de rosa e uma pétala de lírio, escondidas sob oito lugares cobertos.*"
+
+# game/script.rpy:1431
+translate portuguese aaaa_c302c87f:
+
+    # "Lynx mixes them until even he cannot tell which is which."
+    "Lynx as mistura até nem ele conseguir distinguir uma da outra."
+
+# game/script.rpy:1439
+translate portuguese aaaa_e6ca84c3:
+
+    # l "Pick one."
+    l "Escolha uma."
+
+# game/script.rpy:1446
+translate portuguese aaaa_6cecc79d:
+
+    # "*A lily petal.*"
+    "*Uma pétala de lírio.*"
+
+# game/script.rpy:1447
+translate portuguese aaaa_82822a0c:
+
+    # l "..."
+    l "..."
+
+# game/script.rpy:1450
+translate portuguese aaaa_32e80d03:
+
+    # l "The sunset looks pretty today."
+    l "O pôr do sol está bonito hoje."
+
+# game/script.rpy:1451
+translate portuguese aaaa_87a6c4e0:
+
+    # l "I guess, finally everyone can be happy."
+    l "Acho que, enfim, todos podem ser felizes."
+
+# game/script.rpy:1452
+translate portuguese aaaa_f0574eca:
+
+    # l "And so can i be free, at last."
+    l "E eu também posso finalmente ser livre."
+
+# game/script.rpy:1453
+translate portuguese aaaa_598b0293:
+
+    # "The sunset settles over the flowers. Lynx watches it fade without a word."
+    "O pôr do sol se derrama sobre as flores. Lynx o observa desaparecer sem dizer nada."
+
+# game/script.rpy:1454
+translate portuguese aaaa_bc0c6cf7:
+
+    # l "So if anyone said the words i ever longed for.."
+    l "Então, mesmo que alguém dissesse as palavras que eu tanto esperei..."
+
+# game/script.rpy:1455
+translate portuguese aaaa_55c9f2e0:
+
+    # l "It wouldn't matter now, i guess."
+    l "Acho que agora não faria diferença."
+
+# game/script.rpy:1456
+translate portuguese aaaa_3e888d4a:
+
+    # l "But this sunset is pretty, so I will keep watching it."
+    l "Mas este pôr do sol é bonito, então vou continuar olhando para ele."
+
+# game/script.rpy:1462
+translate portuguese aaaa_a2919651:
+
+    # "*A rose petal.*"
+    "*Uma pétala de rosa.*"
+
+# game/script.rpy:1463
+translate portuguese aaaa_d97d1ade:
+
+    # "Choose another covered place to discard. Its petal stays hidden."
+    "Escolha outro lugar coberto para descartar. A pétala continua escondida."
+
+# game/script.rpy:1469
+translate portuguese aaaa_c88fa42a:
+
+    # "Four rose petals. Only now do you know that you made it through."
+    "Quatro pétalas de rosa. Só agora você sabe que conseguiu sobreviver."
+
+# game/script.rpy:1472
+translate portuguese aaaa_3b86d0d2:
+
+    # "The sunset settles over the flowers. Lynx watches it fade."
+    "O pôr do sol se derrama sobre as flores. Lynx o observa desaparecer."
+
+# game/script.rpy:1478
+translate portuguese aaaa_c56f5bea:
+
+    # l "If she is who i think she is, i would love to hand her this."
+    l "Se ela for quem estou pensando, adoraria entregar isto a ela."
+
+# game/script.rpy:1479
+translate portuguese aaaa_974d83c1:
+
+    # l "Maybe in another life."
+    l "Talvez em outra vida."
+
+# game/script.rpy:1480
+translate portuguese aaaa_b99ff3ff:
+
+    # l "But why do i bother to-"
+    l "Mas por que eu me dou ao trabalho de—"
+
+# game/script.rpy:1481
+translate portuguese aaaa_8a5a3201:
+
+    # "*psssst*"
+    "*psiu*"
+
+# game/script.rpy:1485
+translate portuguese poor_fix_0a01f50f:
+
+    # "It's me!"
+    "Sou eu!"
+
+# game/script.rpy:1487
+translate portuguese poor_fix_86157d90:
+
+    # "Found you!"
+    "Encontrei você!"
+
+# game/script.rpy:1489
+translate portuguese poor_fix_860cde21:
+
+    # l "EH-"
+    l "EI—"
+
+# game/script.rpy:1490
+translate portuguese poor_fix_12b28e34:
+
+    # v "Sorry! It's me!"
+    v "Desculpa! Sou eu!"
+
+# game/script.rpy:1491
+translate portuguese poor_fix_2c064d77:
+
+    # v "So, uh..."
+    v "Então, ah..."
+
+# game/script.rpy:1492
+translate portuguese poor_fix_db3765e8:
+
+    # l "This was... unexpected...?"
+    l "Isso foi... inesperado...?"
+
+# game/script.rpy:1493
+translate portuguese poor_fix_6249abfc:
+
+    # v "....*blushing*"
+    v "...*corando*"
+
+# game/script.rpy:1494
+translate portuguese poor_fix_2d12678b:
+
+    # l "What...? *blushes too*"
+    l "O quê...? *também cora*"
+
+# game/script.rpy:1496
+translate portuguese poor_fix_76235bb7:
+
+    # l "Uh, let's... walk?"
+    l "Ah, vamos... caminhar?"
+
+# game/script.rpy:1497
+translate portuguese poor_fix_fcb753d1:
+
+    # v "Y-yeah..."
+    v "S-sim..."
+
+# game/script.rpy:1499
+translate portuguese poor_fix_be9c39fc:
+
+    # l "Why didn't you follow them too?"
+    l "Por que você também não foi com eles?"
+
+# game/script.rpy:1500
+translate portuguese poor_fix_0029f20a:
+
+    # v "...They are so well tight, it's... strange to try to barge in."
+    v "...Eles são tão unidos que é... estranho tentar me intrometer."
+
+# game/script.rpy:1501
+translate portuguese poor_fix_8f6cd7ff:
+
+    # v "Plus, i thought you actually be with them."
+    v "Além disso, achei que você fosse ficar com eles."
+
+# game/script.rpy:1502
+translate portuguese poor_fix_e99f50e1:
+
+    # l "I wanted, but..."
+    l "Eu queria, mas..."
+
+# game/script.rpy:1503
+translate portuguese poor_fix_60398120:
+
+    # v "I see. Don't worry, i can stay with you, if.. if you want."
+    v "Entendi. Não se preocupe, posso ficar com você, se... se quiser."
+
+# game/script.rpy:1510
+translate portuguese last_stand_786efda0:
+
+    # v "Woah."
+    v "Nossa."
+
+# game/script.rpy:1511
+translate portuguese last_stand_0fe09500:
+
+    # v "Sure, i can give it...? I guess."
+    v "Claro, posso dar isso...? Acho."
+
+# game/script.rpy:1512
+translate portuguese last_stand_c6ff12cc:
+
+    # l "You're cute. I like this."
+    l "Você é fofa. Gosto disso."
+
+# game/script.rpy:1514
+translate portuguese last_stand_b40545a5:
+
+    # v "...I..."
+    v "...Eu..."
+
+# game/script.rpy:1515
+translate portuguese last_stand_4ed76ac6:
+
+    # "*You nuzzle gently on Vivienne.*"
+    "*Você se esfrega carinhosamente em Vivienne.*"
+
+# game/script.rpy:1517
+translate portuguese last_stand_ba245ad7:
+
+    # v "You're warm... and clingy..."
+    v "Você é quentinho... e grudado..."
+
+# game/script.rpy:1518
+translate portuguese last_stand_b64deaed:
+
+    # v "But i like it."
+    v "Mas eu gosto."
+
+# game/script.rpy:1519
+translate portuguese last_stand_d26e84af:
+
+    # "*You rest a little by her side*"
+    "*Você descansa um pouco ao lado dela.*"
+
+# game/script.rpy:1521
+translate portuguese last_stand_48026a68:
+
+    # l "Can i rest for a moment? I.."
+    l "Posso descansar um pouco? Eu..."
+
+# game/script.rpy:1522
+translate portuguese last_stand_04ae816b:
+
+    # v "Sure.. I get it."
+    v "Claro... Eu entendo."
+
+# game/script.rpy:1523
+translate portuguese last_stand_3ea74727:
+
+    # "*She curls up on you.*"
+    "*Ela se enrosca em você.*"
+
+# game/script.rpy:1528
+translate portuguese last_stand_65cabcbf:
+
+    # v "..."
+    v "..."
+
+# game/script.rpy:1531
+translate portuguese last_stand_e48baedb:
+
+    # v "You think so low of yourself."
+    v "Você tem uma opinião tão ruim de si mesmo."
+
+# game/script.rpy:1537
+translate portuguese last_stand_8826070e:
+
+    # v "You always have the answers on your tongue."
+    v "Você sempre tem as respostas na ponta da língua."
+
+# game/script.rpy:1538
+translate portuguese last_stand_a21726d1:
+
+    # l "I... okay, thank you, maybe. I'm tired, so..."
+    l "Eu... tá bom, obrigado, eu acho. Estou cansado, então..."
+
+# game/script.rpy:1539
+translate portuguese last_stand_84c017e7:
+
+    # l "*yawns and cuddles onto her.*"
+    l "*boceja e se aconchega nela.*"
+
+# game/script.rpy:1541
+translate portuguese last_stand_1581c5f8:
+
+    # "*And thus, you take a nap, exhausted mentally and physically.*"
+    "*E assim, você tira uma soneca, exausto física e mentalmente.*"
+
+# game/script.rpy:1553
+translate portuguese festival_side_a_8f2f59de:
+
+    # k "Heeey."
+    k "Oieee."
+
+# game/script.rpy:1555
+translate portuguese festival_side_a_9e22802e:
+
+    # j "Heyyyyy."
+    j "Oiiiiii."
+
+# game/script.rpy:1557
+translate portuguese festival_side_a_ebd6d822:
+
+    # l "Heyyyyyyyyy."
+    l "Oiiiiiiiiii."
+
+# game/script.rpy:1559
+translate portuguese festival_side_a_8b68c960:
+
+    # m "Heyyyyyyyyyyyyy."
+    m "Oiiiiiiiiiiiiii."
+
+# game/script.rpy:1561
+translate portuguese festival_side_a_188300ad:
+
+    # a "*From a distance* HEEEEEEEEEEEEEEEEEY-"
+    a "*De longe* OIIIIIIIIIIIIII—"
+
+# game/script.rpy:1563
+translate portuguese festival_side_a_810e39e5:
+
+    # v "SOMEONE STOP THIS RUNAWAY CAT-"
+    v "ALGUÉM PARE ESSE GATO DESGOVERNADO—"
+
+# game/script.rpy:1565
+translate portuguese festival_side_a_c5066124:
+
+    # v "Wow-"
+    v "Nossa—"
+
+# game/script.rpy:1567
+translate portuguese festival_side_a_94ba58d3:
+
+    # v "He's quick! And he nearly started a fire!"
+    v "Ele é rápido! E quase começou um incêndio!"
+
+# game/script.rpy:1569
+translate portuguese festival_side_a_0a75259a:
+
+    # m "Found him."
+    m "Encontrei ele."
+
+# game/script.rpy:1571
+translate portuguese festival_side_a_dadba6c0:
+
+    # k "What the cat doin?"
+    k "O que esse gato tá aprontando?"
+
+# game/script.rpy:1573
+translate portuguese festival_side_a_2ee6154c:
+
+    # j "It's time to shine-"
+    j "Chegou a hora de brilhar—"
+
+# game/script.rpy:1575
+translate portuguese festival_side_a_e0e77776:
+
+    # k "PLEASE NO-"
+    k "POR FAVOR, NÃO—"
+
+# game/script.rpy:1577
+translate portuguese festival_side_a_a6883cb7:
+
+    # l "PLEASE YES-"
+    l "POR FAVOR, SIM—"
+
+# game/script.rpy:1579
+translate portuguese festival_side_a_e3aff64a:
+
+    # k "HEY WHY YOU WANT CHAOS-"
+    k "EI, POR QUE VOCÊ QUER CAOS—"
+
+# game/script.rpy:1581
+translate portuguese festival_side_a_2275654a:
+
+    # l "I WANT BECAUSE I WANT-"
+    l "EU QUERO PORQUE EU QUERO—"
+
+# game/script.rpy:1583
+translate portuguese festival_side_a_a206bef9:
+
+    # a "REEEEEEEEEEEEEEEEE" with vpunch
+    a "REEEEEEEEEEEEEEEEE" with vpunch
+
+# game/script.rpy:1585
+translate portuguese festival_side_a_b2a6409a:
+
+    # k "AH-"
+    k "AH—"
+
+# game/script.rpy:1587
+translate portuguese festival_side_a_3cf73f49:
+
+    # k "Okay, now everyone is here?"
+    k "Certo, agora todo mundo está aqui?"
+
+# game/script.rpy:1589
+translate portuguese festival_side_a_4db5537c:
+
+    # j "I can assure it is. Headcount time!"
+    j "Posso garantir que sim. Hora da contagem!"
+
+# game/script.rpy:1591
+translate portuguese festival_side_a_59242342:
+
+    # j "Katie, Juju, Lynx, Mila, Artur, Vivienne, yeah, everyone here!"
+    j "Katie, Juju, Lynx, Mila, Artur, Vivienne... sim, todo mundo está aqui!"
+
+# game/script.rpy:1593
+translate portuguese festival_side_a_3961f1b3:
+
+    # j "Let's play for a minute or two, then we see what to do!"
+    j "Vamos brincar por um ou dois minutinhos e depois vemos o que fazer!"
+
+# game/script.rpy:1595
+translate portuguese festival_side_a_ce28f702:
+
+    # l "A nice way to distract, surely."
+    l "Uma boa maneira de se distrair, sem dúvida."
+
+# game/script.rpy:1604
+translate portuguese festival_side_a_abf1f047:
+
+    # a "And now, let's all begin to have some food and rest!"
+    a "E agora, vamos comer alguma coisa e descansar!"
+
+# game/script.rpy:1616
+translate portuguese festival_side_b_d2fa360a:
+
+    # k "Hey! We are here."
+    k "Ei! Chegamos."
+
+# game/script.rpy:1618
+translate portuguese festival_side_b_41a14dd6:
+
+    # k "Finally. This walk is tiring. You two are pretty energetic, huh."
+    k "Até que enfim. Essa caminhada cansa. Vocês dois têm bastante energia, hein?"
+
+# game/script.rpy:1620
+translate portuguese festival_side_b_89025827:
+
+    # a "Yeah, whatever. We did it!"
+    a "É, tanto faz. Conseguimos!"
+
+# game/script.rpy:1625
+translate portuguese festival_side_b_4fe3c91d:
+
+    # k "Question is, what we do now? Is there food?"
+    k "A questão é: o que fazemos agora? Tem comida?"
+
+# game/script.rpy:1627
+translate portuguese festival_side_b_830fec8b:
+
+    # j "Most possibly yeah! It's a banquet!"
+    j "Provavelmente, sim! É um banquete!"
+
+# game/script.rpy:1629
+translate portuguese festival_side_b_71eda4a0:
+
+    # k "Okay, i got it."
+    k "Certo, entendi."
+
+# game/script.rpy:1631
+translate portuguese festival_side_b_e8a8bcea:
+
+    # "*You feel a weird feeling, like a knot in your neck.*"
+    "*Você sente algo estranho, como se tivesse um nó no pescoço.*"
+
+# game/script.rpy:1633
+translate portuguese festival_side_b_98af87e1:
+
+    # k "I need water."
+    k "Preciso de água."
+
+# game/script.rpy:1635
+translate portuguese festival_side_b_954714dd:
+
+    # "*Artur quickly finds some water. Pretty agile!*"
+    "*Artur encontra água rapidinho. Bem ágil!*"
+
+# game/script.rpy:1640
+translate portuguese festival_side_b_e817ee7f:
+
+    # k "Thanks! *sipping on some water pot he found*"
+    k "Valeu! *tomando um gole da água que ele encontrou*"
+
+# game/script.rpy:1642
+translate portuguese festival_side_b_2ce9a9d8:
+
+    # j "So, any ideas? Food?"
+    j "Então, alguma ideia? Comida?"
+
+# game/script.rpy:1644
+translate portuguese festival_side_b_abe48027:
+
+    # k "Uhhh, food seems nice i guess."
+    k "Ahhh, comida parece uma boa, eu acho."
+
+# game/script.rpy:1646
+translate portuguese festival_side_b_37329653:
+
+    # j "Hmmmmmm."
+    j "Hmmmmm."
+
+# game/script.rpy:1648
+translate portuguese festival_side_b_d67ba82a:
+
+    # k "Any ideas of what to do now?"
+    k "Alguma ideia do que fazer agora?"
+
+# game/script.rpy:1653
+translate portuguese festival_side_b_625f20f0:
+
+    # a "Hm.... they won't take us again, no?"
+    a "Hm... eles não vão levar a gente de novo, né?"
+
+# game/script.rpy:1655
+translate portuguese festival_side_b_2d572c76:
+
+    # "*Someone caresses Katie, but quickly looks at some flowers*"
+    "*Alguém acaricia Katie, mas logo desvia o olhar para algumas flores.*"
+
+# game/script.rpy:1657
+translate portuguese festival_side_b_30b8ca27:
+
+    # k "I'd say we are safe."
+    k "Eu diria que estamos a salvo."
+
+# game/script.rpy:1659
+translate portuguese festival_side_b_96037946:
+
+    # k "Anyways, any idea of what to do?"
+    k "Enfim, alguma ideia do que fazer?"
+
+# game/script.rpy:1661
+translate portuguese festival_side_b_aecad60a:
+
+    # k "No. *Looking at some flowers*"
+    k "Não. *olhando para algumas flores*"
+
+# game/script.rpy:1663
+translate portuguese festival_side_b_8e70f646:
+
+    # j "Hm. They're pretty."
+    j "Hm. Elas são bonitas."
+
+# game/script.rpy:1665
+translate portuguese festival_side_b_986a5e88:
+
+    # a "I need to take one to..."
+    a "Preciso levar uma para..."
+
+# game/script.rpy:1667
+translate portuguese festival_side_b_e26c3125:
+
+    # j "Juju!"
+    j "Juju!"
+
+# game/script.rpy:1670
+translate portuguese festival_side_b_7fa7104f:
+
+    # a "Okay calm down!!!"
+    a "Calma aí!!!"
+
+# game/script.rpy:1671
+translate portuguese festival_side_b_9b87e9d5:
+
+    # j "I am calm!!"
+    j "Eu estou calma!!"
+
+# game/script.rpy:1672
+translate portuguese festival_side_b_5c27399b:
+
+    # a "I'm going to give a flower to you!"
+    a "Vou dar uma flor para você!"
+
+# game/script.rpy:1673
+translate portuguese festival_side_b_7f968bdb:
+
+    # j "I knew you would take the courage."
+    j "Eu sabia que você ia criar coragem."
+
+# game/script.rpy:1674
+translate portuguese festival_side_b_ce8fde0a:
+
+    # a "HEEEEEEEEEEY-"
+    a "EIIIIIIII—"
+
+# game/script.rpy:1676
+translate portuguese festival_side_b_44e6b779:
+
+    # a "I..."
+    a "Eu..."
+
+# game/script.rpy:1678
+translate portuguese festival_side_b_ee6f4783:
+
+    # j "Wait..."
+    j "Espera..."
+
+# game/script.rpy:1680
+translate portuguese festival_side_b_7a0c2edc:
+
+    # a "Wait a minute..."
+    a "Espera aí..."
+
+# game/script.rpy:1683
+translate portuguese festival_side_b_8e779720:
+
+    # a "Now that you mention..."
+    a "Agora que você falou..."
+
+# game/script.rpy:1684
+translate portuguese festival_side_b_692cc6c9:
+
+    # a "This feels empty."
+    a "Está faltando alguma coisa."
+
+# game/script.rpy:1685
+translate portuguese festival_side_b_bded5c69:
+
+    # a "I am missing something."
+    a "Tem algo faltando."
+
+# game/script.rpy:1686
+translate portuguese festival_side_b_2bc729aa:
+
+    # a "I'm surely missing something."
+    a "Com certeza está faltando alguma coisa."
+
+# game/script.rpy:1687
+translate portuguese festival_side_b_3f507f61:
+
+    # a "But what?"
+    a "Mas o quê?"
+
+# game/script.rpy:1688
+translate portuguese festival_side_b_61d597be:
+
+    # j "WHERE ARE THEY???" with vpunch
+    j "ONDE ELES ESTÃO???" with vpunch
+
+# game/script.rpy:1689
+translate portuguese festival_side_b_0e358a34:
+
+    # k "Oh."
+    k "Ah."
+
+# game/script.rpy:1691
+translate portuguese festival_side_b_f350193b:
+
+    # a "Oh, thanks, the stragglers finally caught up!"
+    a "Ah, ótimo, os retardatários finalmente alcançaram a gente!"
+
+# game/script.rpy:1693
+translate portuguese festival_side_b_684711e9:
+
+    # k "We need a headcount, quick."
+    k "Precisamos contar todo mundo, rápido."
+
+# game/script.rpy:1695
+translate portuguese festival_side_b_71955456:
+
+    # a "Okay..."
+    a "Certo..."
+
+# game/script.rpy:1697
+translate portuguese festival_side_b_53e4c9be:
+
+    # "After some seconds, and thoughts..."
+    "Depois de alguns segundos e de pensar um pouco..."
+
+# game/script.rpy:1711
+translate portuguese festival_side_c_7693a033:
+
+    # k "Hey Ju!"
+    k "Ei, Ju!"
+
+# game/script.rpy:1713
+translate portuguese festival_side_c_0aaaabc1:
+
+    # a "HEEEY-"
+    a "EIIII—"
+
+# game/script.rpy:1715
+translate portuguese festival_side_c_328eab33:
+
+    # j "Alright alright, I'm here first."
+    j "Tá bom, tá bom, cheguei primeiro."
+
+# game/script.rpy:1717
+translate portuguese festival_side_c_b8793284:
+
+    # m "Guess we know who's the quicker cat now."
+    m "Acho que agora sabemos quem é o gato mais rápido."
+
+# game/script.rpy:1719
+translate portuguese festival_side_c_6d33b800:
+
+    # a "Not funny!"
+    a "Não tem graça!"
+
+# game/script.rpy:1723
+translate portuguese festival_side_c_f0d0e050:
+
+    # m "I think it is."
+    m "Eu acho que tem."
+
+# game/script.rpy:1725
+translate portuguese festival_side_c_2384c736:
+
+    # j "Wooo, what can you do now? Lose another race?"
+    j "Uhuu, e agora, vai fazer o quê? Perder outra corrida?"
+
+# game/script.rpy:1727
+translate portuguese festival_side_c_b1a6a60c:
+
+    # "*She looks around*"
+    "*Ela olha ao redor.*"
+
+# game/script.rpy:1729
+translate portuguese festival_side_c_a7138e93:
+
+    # m "So much food. I will taste everything."
+    m "Quanta comida. Vou provar de tudo."
+
+# game/script.rpy:1731
+translate portuguese festival_side_c_5d2e0ad7:
+
+    # k "Ain't this a flower festival? Why so many food?"
+    k "Isso não é um festival de flores? Por que tem tanta comida?"
+
+# game/script.rpy:1733
+translate portuguese festival_side_c_cc747419:
+
+    # m "Silly, food is better than flowers."
+    m "Boba, comida é melhor do que flores."
+
+# game/script.rpy:1735
+translate portuguese festival_side_c_072599a2:
+
+    # m "They use food as a bait, and the flowers so they stay."
+    m "Eles usam a comida como isca e as flores para fazer a gente ficar."
+
+# game/script.rpy:1737
+translate portuguese festival_side_c_75b5c719:
+
+    # k "Makes sense... Makes sense..."
+    k "Faz sentido... Faz sentido..."
+
+# game/script.rpy:1739
+translate portuguese festival_side_c_5a9e301c:
+
+    # m "Did they even put food from us?"
+    m "Será que deixaram comida para a gente?"
+
+# game/script.rpy:1741
+translate portuguese festival_side_c_d43fa751:
+
+    # m "Possibly. Some of them care about us."
+    m "Talvez. Alguns deles se importam com a gente."
+
+# game/script.rpy:1745
+translate portuguese festival_side_c_143203a7:
+
+    # a "Yeah. *already munching on food*"
+    a "É. *já devorando a comida*"
+
+# game/script.rpy:1747
+translate portuguese festival_side_c_55890128:
+
+    # a "Very high quality, that i can tell."
+    a "Dá para ver que é de ótima qualidade."
+
+# game/script.rpy:1749
+translate portuguese festival_side_c_5c18e735:
+
+    # j "Okay okay, check this what i found!"
+    j "Tá bom, tá bom, olha o que eu encontrei!"
+
+# game/script.rpy:1751
+translate portuguese festival_side_c_9ac6e74d:
+
+    # j "A bunch of cat food!"
+    j "Um monte de ração para gatos!"
+
+# game/script.rpy:1753
+translate portuguese festival_side_c_7f3cd012:
+
+    # k "Okay, now this is fun."
+    k "Certo, agora ficou divertido."
+
+# game/script.rpy:1755
+translate portuguese festival_side_c_3ab45065:
+
+    # a "Oh boy, eat what you can buffet?"
+    a "Oba, um bufê de coma à vontade?"
+
+# game/script.rpy:1757
+translate portuguese festival_side_c_e9fc570e:
+
+    # a "And i just got started."
+    a "E eu mal comecei."
+
+# game/script.rpy:1759
+translate portuguese festival_side_c_c8f0dae2:
+
+    # m "Calm down Artur. It's fine."
+    m "Calma, Artur. Está tudo bem."
+
+# game/script.rpy:1761
+translate portuguese festival_side_c_588fb143:
+
+    # k "I... Yeah. i had a weird feeling, but i guess i can just eat and..."
+    k "Eu... É. Estava com uma sensação estranha, mas acho que posso só comer e..."
+
+# game/script.rpy:1763
+translate portuguese festival_side_c_82091822:
+
+    # k "..."
+    k "..."
+
+# game/script.rpy:1765
+translate portuguese festival_side_c_faa5dd08:
+
+    # "You start munching into the food."
+    "Você começa a devorar a comida."
+
+# game/script.rpy:1767
+translate portuguese festival_side_c_a507a77c:
+
+    # m "...You fine Kat? You look weird."
+    m "...Está tudo bem, Kat? Você está estranha."
+
+# game/script.rpy:1769
+translate portuguese festival_side_c_a1cc0a99:
+
+    # k "I'm hungry, don't worry, i am better now. *eating*"
+    k "Estou com fome, não se preocupe, já estou melhor. *comendo*"
+
+# game/script.rpy:1778
+translate portuguese headcount_22df263a:
+
+    # k "Ugh."
+    k "Aff."
+
+# game/script.rpy:1780
+translate portuguese headcount_6a89500d:
+
+    # k "Tomorrow will be a long day."
+    k "Amanhã vai ser um dia longo."
+
+# game/script.rpy:1782
+translate portuguese headcount_58730ca1:
+
+    # k "I can't... *you fall asleep, tired.*"
+    k "Não consigo... *você adormece, exausta.*"
+
+# game/script.rpy:1859
+translate portuguese a_dreamy_requiem_1f9b406b:
+
+    # m "{cps=14}In the end... I am just... #my. Just another...{/cps}"
+    m "{cps=14}No fim... eu sou só... #my. Só mais uma...{/cps}"
+
+# game/script.rpy:2022
+translate portuguese whywedointhis2_0488c3ba:
+
+    # l "And i thought you'd be a saviour..."
+    l "E eu achei que você seria uma salvadora..."
+
+# game/script.rpy:2030
+translate portuguese whywedointhis3_47e4b046:
+
+    # a "WHY?"
+    a "POR QUÊ?"
+
+# game/script.rpy:2032
+translate portuguese whywedointhis3_55930390:
+
+    # l "These sweet insticts ruined my life..."
+    l "Esses instintos bondosos arruinaram a minha vida..."
+
+# game/script.rpy:2038
+translate portuguese whywedointhis4_3f8868f8:
+
+    # a "I still remember when you found us. You looked like a lost child."
+    a "Ainda me lembro de quando você nos encontrou. Parecia uma criança perdida."
+
+# game/script.rpy:2040
+translate portuguese whywedointhis4_66470127:
+
+    # a "You wanted to love, but..."
+    a "Você queria amar, mas..."
+
+# game/script.rpy:2042
+translate portuguese whywedointhis4_82822a0c:
+
+    # l "..."
+    l "..."
+
+# game/script.rpy:2044
+translate portuguese whywedointhis4_2967e80c:
+
+    # a "Don't back off now, coward! That's why you never got what you wanted!"
+    a "Não recue agora, covarde! É por isso que você nunca conseguiu o que queria!"
+
+# game/script.rpy:2050
+translate portuguese whywedointhis5_caab7e51:
+
+    # a "I wonder. How things have fallen out of what we expected."
+    a "Quem diria. As coisas saíram tão diferentes do que esperávamos."
+
+# game/script.rpy:2052
+translate portuguese whywedointhis5_d1476e82:
+
+    # a "We had a dream..."
+    a "Nós tínhamos um sonho..."
+
+# game/script.rpy:2054
+translate portuguese whywedointhis5_8d0ec1a9:
+
+    # m "*Fight for me, Lynx!*"
+    m "*Lute por mim, Lynx!*"
+
+# game/script.rpy:2064
+translate portuguese whywedointhis6_cb7c7cd0:
+
+    # "*The wind rustles once more, as someone finally falls.*"
+    "*O vento sopra mais uma vez, enquanto alguém finalmente cai.*"
+
+# game/script.rpy:2066
+translate portuguese whywedointhis6_c01af328:
+
+    # a "You... were harder than i though. But... not hard enough."
+    a "Você... foi mais difícil do que eu pensei. Mas... não o bastante."
+
+# game/script.rpy:2068
+translate portuguese whywedointhis6_bb26ff5a:
+
+    # a "You deserve this rest, Lynx. Sleep... well."
+    a "Você merece esse descanso, Lynx. Durma... bem."
+
+# game/script.rpy:2106
+translate portuguese love_de8b9a37:
+
+    # ",,,,,,,,,,,,,,,,,,,,,,,,,"
+    ",,,,,,,,,,,,,,,,,,,,,,,,,"
+
+# game/script.rpy:2108
+translate portuguese love_28ee2da0:
+
+    # ",,,,,,,,,,,,,,,,,,,,,,"
+    ",,,,,,,,,,,,,,,,,,,,,,"
+
+# game/script.rpy:2110
+translate portuguese love_253faa23:
+
+    # ",,,,,,,,,,,,,,,,,,,"
+    ",,,,,,,,,,,,,,,,,,,"
+
+# game/script.rpy:2112
+translate portuguese love_82270d4d:
+
+    # ",,,,,,,,,,,,,,"
+    ",,,,,,,,,,,,,,"
+
+# game/script.rpy:2114
+translate portuguese love_03951a84:
+
+    # ",,,,,,,,,,"
+    ",,,,,,,,,,"
+
+# game/script.rpy:2116
+translate portuguese love_c1d1c56d:
+
+    # ",,,,,,,"
+    ",,,,,,,"
+
+translate portuguese strings:
+
+    # game/script.rpy:1107
+    old "Finding a way into the festival"
+    new "Encontrando um jeito de entrar no festival"
+
+    # game/script.rpy:1144
+    old "ViviLynx is the best pair"
+    new "ViviLynx é o melhor casal"
+
+    # game/script.rpy:1147
+    old "MilArtur could give us some fun"
+    new "MilArtur poderia ser divertido"
+
+    # game/script.rpy:1150
+    old "JujuKat is definitely the best"
+    new "JujuKat é, sem dúvida, o melhor"
+
+    # game/script.rpy:1208
+    old "Walking with the shy kids"
+    new "Andando com os tímidos"
+
+    # game/script.rpy:1320
+    old "Reach for Juju!"
+    new "Alcance a Juju!"
+
+    # game/script.rpy:1322
+    old "Keep moving!"
+    new "Continue andando!"
+
+    # game/script.rpy:1335
+    old "Reach for Mila!"
+    new "Alcance a Mila!"
+
+    # game/script.rpy:1350
+    old "Reach for Artur!"
+    new "Alcance o Artur!"
+
+    # game/script.rpy:1385
+    old "Left Behind (As Lynx)"
+    new "Deixado para trás (como Lynx)"
+
+    # game/script.rpy:1411
+    old "???? time later, somewhere else..."
+    new "???? tempo depois, em outro lugar..."
+
+    # game/script.rpy:1420
+    old "But to whom?"
+    new "Mas para quem?"
+
+    # game/script.rpy:1423
+    old "Playing Rose Roulette"
+    new "Jogando a roleta das rosas"
+
+    # game/script.rpy:1473
+    old "Won Against Death (As Lynx)"
+    new "Venceu a morte (como Lynx)"
+
+    # game/script.rpy:1477
+    old "Vivienne"
+    new "Vivienne"
+
+    # game/script.rpy:1482
+    old "*You hear some rustling behind you.*"
+    new "*Você ouve um ruído atrás de você.*"
+
+    # game/script.rpy:1484
+    old "Who are you??"
+    new "Quem é você?"
+
+    # game/script.rpy:1486
+    old "Huh?"
+    new "Hein?"
+
+    # game/script.rpy:1488
+    old "Falling in Love Once More (As Lynx)"
+    new "Apaixonando-se novamente (como Lynx)"
+
+    # game/script.rpy:1504
+    old "I..."
+    new "Eu..."
+
+    # game/script.rpy:1506
+    old "I want, yeah."
+    new "Quero, sim."
+
+    # game/script.rpy:1508
+    old "I NEED it, desperately."
+    new "EU PRECISO disso, desesperadamente."
+
+    # game/script.rpy:1526
+    old "Why me, Vivienne?"
+    new "Por que eu, Vivienne?"
+
+    # game/script.rpy:1529
+    old "*Stay silent.*"
+    new "*Fique em silêncio.*"
+
+    # game/script.rpy:1533
+    old "And so does you."
+    new "E você também."
+
+    # game/script.rpy:1535
+    old "Yeah, i know."
+    new "É, eu sei."
+
+    # game/script.rpy:1551
+    old "In The Flower Festival"
+    new "No Festival das Flores"
+
+    # game/script.rpy:1599
+    old "Some minutes later.."
+    new "Alguns minutos depois..."
+
+    # game/script.rpy:1786
+    old "Act 3 Finished."
+    new "Ato 3 concluído."
+
+    # game/script.rpy:1790
+    old "Act 4 - In Our Final Elegy"
+    new "Ato 4 - Em nossa elegia final"
+
+    # game/script.rpy:2060
+    old "Give up? You cannot keep fighting forever."
+    new "Desistir? Você não pode lutar para sempre."
+

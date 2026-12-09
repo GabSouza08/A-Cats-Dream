@@ -505,3 +505,175 @@ translate portuguese strings:
     new "Um brinde a todos que restaram — alegrem-se mais uma vez, ó filhos!"
 
 
+# TODO: Translation updated at 2026-12-09 08:33
+
+translate portuguese strings:
+
+    # game/achievements.rpy:547
+    old "Quiet Company"
+    new "Companhia tranquila"
+
+    # game/achievements.rpy:547
+    old "Reach +3 affinity with Vivienne."
+    new "Alcance afinidade +3 com Vivienne."
+
+    # game/achievements.rpy:555
+    old "Beneath the Spots"
+    new "Sob as manchas"
+
+    # game/achievements.rpy:555
+    old "Reach +5 affinity with Vivienne."
+    new "Alcance afinidade +5 com Vivienne."
+
+    # game/achievements.rpy:566
+    old "Love, At Last."
+    new "Amor, afinal."
+
+    # game/achievements.rpy:566
+    old "Share a quiet nap at the edge of the world with Vivienne."
+    new "Compartilhe uma tranquila soneca à beira do mundo com Vivienne."
+
+    # game/achievements.rpy:575
+    old "Defying Fate"
+    new "Desafiando o destino"
+
+    # game/achievements.rpy:575
+    old "Survive all four draws of the rose roulette."
+    new "Sobreviva aos quatro sorteios da roleta das rosas."
+
+    # game/achievements.rpy:584
+    old "A Petal Too Far"
+    new "Uma pétala longe demais"
+
+    # game/achievements.rpy:584
+    old "Draw the lily petal."
+    new "Tire a pétala de lírio."
+
+    # game/achievements.rpy:593
+    old "Nobody Gets Left Behind"
+    new "Ninguém fica para trás"
+
+    # game/achievements.rpy:593
+    old "Rescue Juju, Mila, and Artur in time."
+    new "Resgate Juju, Mila e Artur a tempo."
+
+    # game/achievements.rpy:601
+    old "Butterfingers"
+    new "Dedos desajeitados"
+
+    # game/achievements.rpy:601
+    old "Let all three get taken away."
+    new "Deixe os três serem levados embora."
+
+    # game/achievements.rpy:609
+    old "Professional Cupid"
+    new "Cupido profissional"
+
+    # game/achievements.rpy:609
+    old "Play matchmaker between Katie and Vivienne."
+    new "Faça o jogo de casal entre Katie e Vivienne."
+
+    # game/achievements.rpy:617
+    old "Totally Unbiased"
+    new "Totalmente imparcial"
+
+    # game/achievements.rpy:617
+    old "Declare ViviLynx the superior ship."
+    new "Declare ViviLynx o casal superior."
+
+    # game/achievements.rpy:625
+    old "Sweet & Chaotic"
+    new "Fofo e caótico"
+
+    # game/achievements.rpy:625
+    old "Declare MilArtur the superior ship."
+    new "Declare MilArtur o casal superior."
+
+    # game/achievements.rpy:633
+    old "Inseparable Duo"
+    new "Dupla inseparável"
+
+    # game/achievements.rpy:633
+    old "Declare JujuKat the superior ship."
+    new "Declare JujuKat o casal superior."
+
+    # game/achievements.rpy:643
+    old "Project Golden Lily"
+    new "Projeto Lírio Dourado"
+
+    # game/achievements.rpy:643
+    old "Follow Mila into the dark."
+    new "Siga Mila para a escuridão."
+
+    # game/achievements.rpy:652
+    old "Not My Burden"
+    new "Não é minha responsabilidade"
+
+    # game/achievements.rpy:652
+    old "Refuse the lily and run away."
+    new "Recuse o lírio e fuja."
+
+    # game/achievements.rpy:661
+    old "Angel at the World's Edge"
+    new "Anjo à beira do mundo"
+
+    # game/achievements.rpy:661
+    old "Keep fighting until the end."
+    new "Continue lutando até o fim."
+
+    # game/achievements.rpy:670
+    old "RuntimeError: Lynx"
+    new "RuntimeError: Lynx"
+
+    # game/achievements.rpy:670
+    old "Break the story from the inside."
+    new "Quebre a história por dentro."
+
+    # game/achievements.rpy:681
+    old "The Dream Realized"
+    new "O sonho realizado"
+
+    # game/achievements.rpy:681
+    old "Wake up together and reclaim your lives."
+    new "Acordem juntos e recuperem suas vidas."
+
+    # game/achievements.rpy:690
+    old "Graveyard of Dreamers"
+    new "Cemitério dos sonhadores"
+
+    # game/achievements.rpy:690
+    old "Watch the festival burn to ashes."
+    new "Veja o festival virar cinzas."
+
+    # game/achievements.rpy:699
+    old "The Death of Grace"
+    new "A morte da graça"
+
+    # game/achievements.rpy:699
+    old "Witness the dominoes fall one by one."
+    new "Veja as peças caindo uma por uma."
+
+    # game/achievements.rpy:708
+    old "Partners in Death"
+    new "Parceiros na morte"
+
+    # game/achievements.rpy:708
+    old "Find peace together, apart from the world."
+    new "Encontre a paz juntos, afastados do mundo."
+
+    # game/achievements.rpy:717
+    old "Requiem for Love"
+    new "Réquiem pelo amor"
+
+    # game/achievements.rpy:717
+    old "Wake up knowing not everyone made it back."
+    new "Acorde sabendo que nem todos conseguiram voltar."
+
+    # game/achievements.rpy:726
+    old "Our Final Elegy"
+    new "Nossa elegia final"
+
+    # game/achievements.rpy:726
+    old "Survive the reverie, no matter what it cost."
+    new "Sobreviva ao devaneio, custe o que custar."
+

@@ -507,17 +507,51 @@ screen status_information(status_heading_style):
         null height 8
         text _("Relationships") size 28 style status_heading_style
         if lynx_pov:
-            use status_relationship("gui/caticons/mila.png", _("Mila: [mila_rl_lynx]"))
-            use status_relationship("gui/caticons/artur.png", _("Artur: [artur_rl_lynx]"))
-            use status_relationship("gui/caticons/juju.png", _("Juju: [juju_rl_lynx]"))
-            use status_relationship("gui/caticons/katie.png", _("Katie: [katie_rl_lynx]"))
-            use status_relationship("gui/caticons/vivienne.png", _("Vivienne: [vivienne_rl_lynx]"))
+            if mila_dead:
+                use status_relationship("gui/caticons/mila.png", _("Mila: DEAD"))
+            else:
+                use status_relationship("gui/caticons/mila.png", _("Mila: [mila_rl_lynx]"))
+            if artur_dead:
+                use status_relationship("gui/caticons/artur.png", _("Artur: DEAD"))
+            else:
+                use status_relationship("gui/caticons/artur.png", _("Artur: [artur_rl_lynx]"))
+            if juju_dead:
+                use status_relationship("gui/caticons/juju.png", _("Juju: DEAD"))
+            else:
+                use status_relationship("gui/caticons/juju.png", _("Juju: [juju_rl_lynx]"))
+            if katie_dead:
+                use status_relationship("gui/caticons/katie.png", _("Katie: DEAD"))
+            else:
+                use status_relationship("gui/caticons/katie.png", _("Katie: [katie_rl_lynx]"))
+            if vivienne_dead:
+                use status_relationship("gui/caticons/vivienne.png", _("Vivienne: DEAD"))
+            else:
+                use status_relationship("gui/caticons/vivienne.png", _("Vivienne: [vivienne_rl_lynx]"))
+            if lynx_dead:
+                use status_relationship("gui/caticons/lynx.png", _("Lynx: DEAD"))
         else:
-            use status_relationship("gui/caticons/mila.png", _("Mila: [mila_rl]"))
-            use status_relationship("gui/caticons/artur.png", _("Artur: [artur_rl]"))
-            use status_relationship("gui/caticons/juju.png", _("Juju: [juju_rl]"))
-            use status_relationship("gui/caticons/lynx.png", _("Lynx: [lynx_rl]"))
-            use status_relationship("gui/caticons/vivienne.png", _("Vivienne: [vivienne_rl]"))
+            if mila_dead:
+                use status_relationship("gui/caticons/mila.png", _("Mila: DEAD"))
+            else:
+                use status_relationship("gui/caticons/mila.png", _("Mila: [mila_rl]"))
+            if artur_dead:
+                use status_relationship("gui/caticons/artur.png", _("Artur: DEAD"))
+            else:
+                use status_relationship("gui/caticons/artur.png", _("Artur: [artur_rl]"))
+            if juju_dead:
+                use status_relationship("gui/caticons/juju.png", _("Juju: DEAD"))
+            else:
+                use status_relationship("gui/caticons/juju.png", _("Juju: [juju_rl]"))
+            if lynx_dead:
+                use status_relationship("gui/caticons/lynx.png", _("Lynx: DEAD"))
+            else:
+                use status_relationship("gui/caticons/lynx.png", _("Lynx: [lynx_rl]"))
+            if vivienne_dead:
+                use status_relationship("gui/caticons/vivienne.png", _("Vivienne: DEAD"))
+            else:
+                use status_relationship("gui/caticons/vivienne.png", _("Vivienne: [vivienne_rl]"))
+            if katie_dead:
+                use status_relationship("gui/caticons/katie.png", _("Katie: DEAD"))
 
 
 screen status_relationship(icon, relationship_text):
@@ -770,6 +804,21 @@ image main_menu_leaf_effect = ImmersiveParticles(
     particle_size=30,
     xspeed=(-18, 18),
     yspeed=(25, 55),
+    xysize=(config.screen_width, config.screen_height),
+    fast=False,
+    animation=True,
+)
+
+image sunset_petal_effect = ImmersiveParticles(
+    image=[
+        Transform("devourfish_petal1", xsize=28, fit="contain", alpha=0.65),
+        Transform("devourfish_petal2", xsize=28, fit="contain", alpha=0.65),
+        Transform("devourfish_petal3", xsize=28, fit="contain", alpha=0.65),
+    ],
+    amount=12,
+    particle_size=30,
+    xspeed=(-18, 18),
+    yspeed=(20, 45),
     xysize=(config.screen_width, config.screen_height),
     fast=False,
     animation=True,
@@ -1695,7 +1744,23 @@ style help_label_text:
 ##
 ## https://www.renpy.org/doc/html/screen_special.html#confirm
 
-screen confirm(message, yes_action, no_action):
+screen faux_error_preview(char_name="Katie"):
+    modal True
+    zorder 300
+
+    add Solid("#d0d0d0")
+
+    vbox:
+        xalign 0.12
+        yalign 0.2
+        spacing 24
+
+        text _("An exception has occurred.") size 36 color "#444"
+        text _("Could not find character '[char_name]'. Please contact the developer for more info.") size 22 color "#444"
+        textbutton _("Continue") action Return()
+
+
+screen confirm(message, yes_action, no_action, no_enabled=True):
 
     ## Ensure other screens do not get input while this screen is displayed.
     modal True
@@ -1722,10 +1787,11 @@ screen confirm(message, yes_action, no_action):
                 spacing 150
 
                 textbutton _("Yes") action yes_action
-                textbutton _("No") action no_action
+                textbutton _("No") action no_action sensitive no_enabled
 
-    ## Right-click and escape answer "no".
-    key "game_menu" action no_action
+    if no_enabled:
+        ## Right-click and escape answer "no".
+        key "game_menu" action no_action
 
 
 style confirm_frame is gui_frame

@@ -542,6 +542,196 @@ define beauty_in_reverie = Achievement(
     hide_description=True,
 )
 
+## ── VIVIENNE AFFINITY (+3 / +5 RL) ───────────────────────────────────────────
+
+define quiet_company = Achievement(
+    name=_("Quiet Company"),
+    id="quiet_company",
+    description=_("Reach +3 affinity with Vivienne."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#2D3834")),
+    hide_description=True,
+)
+
+define beneath_the_spots = Achievement(
+    name=_("Beneath the Spots"),
+    id="beneath_the_spots",
+    description=_("Reach +5 affinity with Vivienne."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#4A5D57")),
+    hide_name=True,
+    hide_description=True,
+)
+
+## ── ACT 3 MECHANICS & PAIRINGS ───────────────────────────────────────────────
+
+define love_at_last = Achievement(
+    name=_("Love, At Last."),
+    id="love_at_last",
+    description=_("Share a quiet nap at the edge of the world with Vivienne."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#A8DADC")),
+    hide_name=True,
+    hide_description=True,
+)
+
+define defying_fate = Achievement(
+    name=_("Defying Fate"),
+    id="defying_fate",
+    description=_("Survive all four draws of the rose roulette."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#E63946")),
+    hide_name=True,
+    hide_description=True,
+)
+
+define a_petal_too_far = Achievement(
+    name=_("A Petal Too Far"),
+    id="a_petal_too_far",
+    description=_("Draw the lily petal."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#F4F1DE")),
+    hide_name=True,
+    hide_description=True,
+)
+
+define nobody_left_behind = Achievement(
+    name=_("Nobody Gets Left Behind"),
+    id="nobody_left_behind",
+    description=_("Rescue Juju, Mila, and Artur in time."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#52B788")),
+    hide_description=True,
+)
+
+define too_slow = Achievement(
+    name=_("Butterfingers"),
+    id="too_slow",
+    description=_("Let all three get taken away."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#6C757D")),
+    hide_description=True,
+)
+
+define professional_cupid = Achievement(
+    name=_("Professional Cupid"),
+    id="professional_cupid",
+    description=_("Play matchmaker between Katie and Vivienne."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#FF758F")),
+    hide_description=True,
+)
+
+define unbiased_shipper = Achievement(
+    name=_("Totally Unbiased"),
+    id="unbiased_shipper",
+    description=_("Declare ViviLynx the superior ship."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#8D99AE")),
+    hide_description=True,
+)
+
+define chaotic_match = Achievement(
+    name=_("Sweet & Chaotic"),
+    id="chaotic_match",
+    description=_("Declare MilArtur the superior ship."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#F77F00")),
+    hide_description=True,
+)
+
+define inseparable_duo = Achievement(
+    name=_("Inseparable Duo"),
+    id="inseparable_duo",
+    description=_("Declare JujuKat the superior ship."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#FCBF49")),
+    hide_description=True,
+)
+
+## ── ACT 4: META-HORROR & MILESTONES ──────────────────────────────────────────
+
+define golden_lily = Achievement(
+    name=_("Project Golden Lily"),
+    id="golden_lily",
+    description=_("Follow Mila into the dark."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#FFD166")),
+    hide_name=True,
+    hide_description=True,
+)
+
+define not_my_burden = Achievement(
+    name=_("Not My Burden"),
+    id="not_my_burden",
+    description=_("Refuse the lily and run away."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#495057")),
+    hide_name=True,
+    hide_description=True,
+)
+
+define angel_at_worlds_edge = Achievement(
+    name=_("Angel at the World's Edge"),
+    id="angel_at_worlds_edge",
+    description=_("Keep fighting until the end."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#ADB5BD")),
+    hide_name=True,
+    hide_description=True,
+)
+
+define runtime_error = Achievement(
+    name=_("RuntimeError: Lynx"),
+    id="runtime_error",
+    description=_("Break the story from the inside."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=InvertMatrix()),
+    hide_name=True,
+    hide_description=True,
+)
+
+## ── ENDINGS ──────────────────────────────────────────────────────────────────
+
+define ending_dream_realized = Achievement(
+    name=_("The Dream Realized"),
+    id="ending_dream_realized",
+    description=_("Wake up together and reclaim your lives."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#90BE6D")),
+    hide_name=True,
+    hide_description=True,
+)
+
+define ending_graveyard = Achievement(
+    name=_("Graveyard of Dreamers"),
+    id="ending_graveyard",
+    description=_("Watch the festival burn to ashes."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#D62828")),
+    hide_name=True,
+    hide_description=True,
+)
+
+define ending_death_of_grace = Achievement(
+    name=_("The Death of Grace"),
+    id="ending_death_of_grace",
+    description=_("Witness the dominoes fall one by one."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#6D597A")),
+    hide_name=True,
+    hide_description=True,
+)
+
+define ending_partners_in_death = Achievement(
+    name=_("Partners in Death"),
+    id="ending_partners_in_death",
+    description=_("Find peace together, apart from the world."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#457B9D")),
+    hide_name=True,
+    hide_description=True,
+)
+
+define ending_requiem_for_love = Achievement(
+    name=_("Requiem for Love"),
+    id="ending_requiem_for_love",
+    description=_("Wake up knowing not everyone made it back."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#B5838D")),
+    hide_name=True,
+    hide_description=True,
+)
+
+define ending_final_elegy = Achievement(
+    name=_("Our Final Elegy"),
+    id="ending_final_elegy",
+    description=_("Survive the reverie, no matter what it cost."),
+    unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#8E9AAF")),
+    hide_name=True,
+    hide_description=True,
+)
+
 ## ── PLATINUM TROPHY ──────────────────────────────────────────────────────────
 
 define all_witnesses = Achievement(
@@ -572,14 +762,35 @@ init 100 python:
         chaos_lives_on,
         beyond_shadows,
         curtaincall_closer,
+        love_at_last,
+        defying_fate,
+        a_petal_too_far,
+        nobody_left_behind,
+        too_slow,
+        professional_cupid,
+        unbiased_shipper,
+        chaotic_match,
+        inseparable_duo,
+        golden_lily,
+        not_my_burden,
+        angel_at_worlds_edge,
+        runtime_error,
         beyond_the_veil,
         got_you,
         ever_lovely,
         memorable_one,
+        quiet_company,
         moth_and_moon,
         lend_your_light,
         reflect_forever,
         beauty_in_reverie,
+        beneath_the_spots,
+        ending_dream_realized,
+        ending_graveyard,
+        ending_death_of_grace,
+        ending_partners_in_death,
+        ending_requiem_for_love,
+        ending_final_elegy,
         all_witnesses,
     ]
     Achievement.achievement_dict.clear()
@@ -596,6 +807,8 @@ init 100 python:
             ever_lovely.grant()
         if artur_rl >= 3:
             memorable_one.grant()
+        if vivienne_rl >= 3:
+            quiet_company.grant()
         if lynx_rl >= 5:
             moth_and_moon.grant()
         if juju_rl >= 5:
@@ -604,6 +817,8 @@ init 100 python:
             reflect_forever.grant()
         if artur_rl >= 5:
             beauty_in_reverie.grant()
+        if vivienne_rl >= 5:
+            beneath_the_spots.grant()
 
 ################################################################################
 ## SCREENS
