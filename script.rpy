@@ -47,6 +47,26 @@ default juju_rescued = False
 default mila_rescued = False
 default artur_rescued = False
 
+init python:
+    import os
+    import shutil
+    import subprocess
+    import webbrowser
+
+    def launch_dino_brake():
+        dino_dir = os.path.join(renpy.config.gamedir, "dino")
+        dino_exe = os.path.join(dino_dir, "DinoBrake.exe")
+
+        if os.path.exists(dino_exe):
+            if renpy.windows:
+                subprocess.run([dino_exe], cwd=dino_dir)
+            elif shutil.which("wine"):
+                subprocess.run(["wine", dino_exe], cwd=dino_dir)
+            else:
+                webbrowser.open("https://joelmbn.itch.io/dino-brake")
+        else:
+            webbrowser.open("https://joelmbn.itch.io/dino-brake")
+
 # lynx is a black cat (black york chocolate)
 # artur is pure orange energy and we all know it (orange domestic shorthair)
 # mila is a fluffy white cat (white ragdoll)
@@ -119,10 +139,6 @@ define text_pool = [
     "Without beginning or end, the world cycles upon the infinite.",
     "I have never hurt a fly, but i have got walls to climb!",
     "Tested on Linux, on a Google TV and on a Hackintosh. Those cats truly are lost, huh",
-    "Quo vadis pater?",
-    "This is not a rereading of 2023 events",
-    "This is also not a rereading of 2026 events",
-    "Hopefully this is also not a prophecy"
 ]
 
 define text_pool_pt = [
@@ -146,10 +162,6 @@ define text_pool_pt = [
     "Sem começo nem fim, o mundo gira perante o infinito.",
     "I have never hurt a fly, but i have got walls to climb!",
     "Testado no Linux, numa Google TV e num Hackintosh. Esses gatos estão mesmo perdidos, hein?",
-    "Quo vadis pater?",
-    "Esta não é uma releitura dos acontecimentos de 2023.",
-    "Esta também não é uma releitura dos acontecimentos de 2026.",
-    "Tomara que isto também não seja uma profecia."
 ]
 
 
@@ -171,11 +183,11 @@ label splashscreen:
         "Choose a language / Escolha o idioma."
         "English":
             $ renpy.change_language(None)
-            $ content_warning = "CONTENT WARNING: \nsocial rejection, isolation, implied abuse and emotional distress; \ndeath and suicidal themes; \nanimals in danger; and sudden lights."
+            $ content_warning = "CONTENT WARNING: \nThis prototype has content not suited to minors."
             $ lc_text = renpy.random.choice(text_pool)
         "Português":
             $ renpy.change_language("portuguese")
-            $ content_warning = "AVISO DE CONTEÚDO: \nRejeição social, isolamento, implicações de abuso e sofrimento emocional; \nmorte e temas de suicídio; \nanimais em perigo; e luzes repentinas."
+            $ content_warning = "AVISO DE CONTEÚDO: \nEste protótipo tem conteúdo não adequado para menores."
             $ lc_text = renpy.random.choice(text_pool_pt)
 
     show text "[content_warning]" with dissolve
@@ -211,9 +223,6 @@ label splashscreen:
 
 
 label start:
-    #$ current_act = 3
-    #jump outcast
-    $ current_act = 1
 
     scene black with dissolve
     with Pause(1)
@@ -223,6 +232,32 @@ label start:
 
     scene ccs_ext with dissolve
     with Pause(1)
+
+    #$ current_act = 3
+    #jump a_dreamy_requiem
+
+    $ current_act = 1
+
+    k "The day is pretty"
+
+    k "I sure wonder what happens if..."
+
+    k "Wha- is that a NEWSPAPER FLYING AT ME?"
+
+    scene black with dissolve
+    with Pause(1)
+
+
+    $ discord.update(state=_("Caught playing Dino Brake"), details=_("Inside A Cat's Dream (no brakes)"))
+    $ launch_dino_brake()
+
+    $ discord.update(state=_("Going back to the VN..."), details=_("Caught in 4K"))
+    a "Banger game, the dev is peak too."
+    l "Anyway, back to the visual novel."
+    jump real_act_1
+
+
+label real_act_1:
 
     k "I feel weird. Why? Why did this happen? WHY?"
 
@@ -901,7 +936,7 @@ label start:
                 if lynx_event == True:
                     jump outcast
                 else:
-                    jump festwalk
+                    jump detourpt1
             "Lynx":
                 $ hunger_lv += 1
                 $ discord.update(state=_("Chasing a hopeful soul..."), details=_("Act 3/4 - Across Our Lovely Reverie"))
@@ -919,7 +954,7 @@ label start:
                 l "No, i dont."
                 "*A minute or two later, a bus passes, and the student leaves him to go on the bus*"
                 l "Finally. I crave the warmth of someone, not theirs though."
-                l "I wonder, though. One of they had a cross. I was taught that cats don't go to heaven, because no soul."
+                l "I wonder, though. One of them had a cross. I was taught that cats don't go to heaven, because cats have no soul."
                 "You listen intently."
                 l "Does that mean we are condemned out of heaven just because we became this, no matter what our actions were?"
                 k "Woah, so deep thoughts outta nowhere."
@@ -967,7 +1002,7 @@ label start:
                 $ vivienne_rl += 1
                 $ beyond_shadows.grant()
                 $ check_rl_achievements()
-                jump detourpt1
+                jump festwalk
             "Juju":
                 $ hunger_lv += 1
                 $ discord.update(state=_("Chasing a lovely dream..."), details=_("Act 3/4 - Across Our Lovely Reverie"))
@@ -1241,7 +1276,7 @@ label festwalk:
 
     v "A little closer."
 
-    k "Eh. This is such a interesting thing to pass the time."
+    k "Eh. This is such a interesting thing to pass the time."  
 
     l "Yeah."
 
@@ -1299,7 +1334,7 @@ label festwalk:
 
     k "IS THAT JUJU BEING TAKEN AWAY??"
 
-    call act3_rescue_sequence
+    call act3_rescue_sequence from _call_act3_rescue_sequence
 
     if juju_rescued and mila_rescued and artur_rescued:
         $ nobody_left_behind.grant()
@@ -1793,8 +1828,27 @@ label headcount:
     return
 
 
-# ACT 4 PROTOTYPES BELOW. Leave them alone while finishing Act 3.
-# Next: achievements and discord rpc updates for act 3.
+# ACT 4 PROTOTYPES BELOW. May we finally finish this!
+
+
+label we_said_we_would_stop_with_this_come_on:
+
+    "See what we have become?"
+
+    "That day we promised we would become one?"
+
+    "I wondered as a quiet rain fell down"
+
+    "In this world we created, in this dream of our own"
+
+    "And may we be loved at last"
+
+    "May they shred the worries of your heart"
+
+    "Let our dreams bloom again"
+
+    "And please, don't let this tragedy be how it ends."
+
 
 
 label a_dreamy_requiem:

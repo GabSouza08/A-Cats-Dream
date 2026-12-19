@@ -5420,3 +5420,155 @@ translate portuguese strings:
     old "Give up? You cannot keep fighting forever."
     new "Desistir? Você não pode lutar para sempre."
 
+# TODO: Translation updated at 2026-12-18 15:35
+
+# game/script.rpy:241
+translate portuguese start_4ae05c80:
+
+    # k "The day is pretty"
+    k "O dia está bonito."
+
+# game/script.rpy:243
+translate portuguese start_73529e87:
+
+    # k "I sure wonder what happens if..."
+    k "Fico imaginando o que acontece se..."
+
+# game/script.rpy:245
+translate portuguese start_6d8006ac:
+
+    # k "Wha- is that a NEWSPAPER FLYING AT ME?"
+    k "O quê? É um JORNAL VOANDO NA MINHA DIREÇÃO?"
+
+# game/script.rpy:251
+translate portuguese start_8848f8be:
+
+    # a "Banger game, the dev is peak too."
+    a "Que jogo incrível, o desenvolvedor também manda muito."
+
+# game/script.rpy:252
+translate portuguese start_5ef0cfca:
+
+    # l "Anyway, back to the visual novel."
+    l "Bom, voltando à visual novel."
+
+# game/script.rpy:258
+translate portuguese real_act_1_22381b93:
+
+    # k "I feel weird. Why? Why did this happen? WHY?"
+    k "Eu me sinto estranho. Por quê? Por que isso aconteceu? POR QUÊ?"
+
+# game/script.rpy:260
+translate portuguese real_act_1_ec49bb0b:
+
+    # "A dizzying sensation storms your heart."
+    "Uma sensação vertiginosa toma conta do seu coração."
+
+# game/script.rpy:274
+translate portuguese real_act_1_60eeedb3:
+
+    # k "Ugh.. why do i feel.."
+    k "Aff... por que eu estou me sentindo..."
+
+# game/script.rpy:276
+translate portuguese real_act_1_9207e44b:
+
+    # k "{cps=60}WHAT-{/cps}" with vpunch
+    k "{cps=60}O QUÊ?!{/cps}" with vpunch
+
+# game/script.rpy:278
+translate portuguese real_act_1_7a05143c:
+
+    # k "{cps=60}I'm.... a cat?!?{/cps}"
+    k "{cps=60}Eu... virei um gato?!?{/cps}"
+
+# game/script.rpy:282
+translate portuguese real_act_1_4c065576:
+
+    # k "Great. that is all i needed."
+    k "Ótimo. Era só o que me faltava."
+
+# game/script.rpy:284
+translate portuguese real_act_1_652938c2:
+
+    # "You walk aimlessly by the streets of the campus."
+    "Você anda sem rumo pelas ruas do campus."
+
+# game/script.rpy:291
+translate portuguese real_act_1_d1f1bba0:
+
+    # k "Ugh, i am hungry. I heard some cats hijacked the RU, maybe i could join them or something."
+    k "Aff, estou com fome. Dizem que uns gatos invadiram o RU. Talvez eu possa me juntar a eles ou algo assim."
+
+# game/script.rpy:953
+translate portuguese lynx_trigger_0f286c8e:
+
+    # l "I wonder, though. One of them had a cross. I was taught that cats don't go to heaven, because cats have no soul."
+    l "Mas fiquei pensando. Um deles tinha uma cruz. Me ensinaram que gatos não vão para o céu, porque não têm alma."
+
+# game/script.rpy:1832
+translate portuguese we_said_we_would_stop_with_this_come_on_4554ed5a:
+
+    # "See what we have become?"
+    "Veja no que nós nos tornamos?"
+
+# game/script.rpy:1834
+translate portuguese we_said_we_would_stop_with_this_come_on_7a841684:
+
+    # "That day we promised we would become one?"
+    "Naquele dia em que prometemos que seríamos um só?"
+
+# game/script.rpy:1836
+translate portuguese we_said_we_would_stop_with_this_come_on_498ea1cc:
+
+    # "I wondered as a quiet rain fell down"
+    "Eu me perguntei enquanto uma chuva silenciosa caía"
+
+# game/script.rpy:1838
+translate portuguese we_said_we_would_stop_with_this_come_on_77c3324c:
+
+    # "In this world we created, in this dream of our own"
+    "Neste mundo que criamos, neste sonho só nosso"
+
+# game/script.rpy:1840
+translate portuguese we_said_we_would_stop_with_this_come_on_c648aefc:
+
+    # "And may we be loved at last"
+    "E que sejamos amados, enfim"
+
+# game/script.rpy:1842
+translate portuguese we_said_we_would_stop_with_this_come_on_230d60bd:
+
+    # "May they shred the worries of your heart"
+    "Que eles dilacerem as preocupações do seu coração"
+
+# game/script.rpy:1844
+translate portuguese we_said_we_would_stop_with_this_come_on_d7ac1c89:
+
+    # "Let our dreams bloom again"
+    "Deixe nossos sonhos florescerem novamente"
+
+# game/script.rpy:1846
+translate portuguese we_said_we_would_stop_with_this_come_on_67e91c8b:
+
+    # "And please, don't let this tragedy be how it ends."
+    "E, por favor, não deixe que esta tragédia seja como tudo termina."
+
+translate portuguese strings:
+
+    # game/script.rpy:247
+    old "Caught playing Dino Brake"
+    new "Pego jogando Dino Brake"
+
+    # game/script.rpy:247
+    old "Inside A Cat's Dream (no brakes)"
+    new "Dentro dos Sonhos de um Gato (sem freios)"
+
+    # game/script.rpy:250
+    old "Going back to the VN..."
+    new "Voltando para a VN..."
+
+    # game/script.rpy:250
+    old "Caught in 4K"
+    new "Pego em 4K"
+

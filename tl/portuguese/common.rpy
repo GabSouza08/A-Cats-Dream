@@ -520,11 +520,11 @@ translate portuguese strings:
 
     # renpy/common/00gui.rpy:459
     old "This save was created on a different device. Maliciously constructed save files can harm your computer. Do you trust this save's creator and everyone who could have changed the file?"
-    new "This save was created on a different device. Maliciously constructed save files can harm your computer. Do you trust this save's creator and everyone who could have changed the file?"
+    new "Este save foi criado em outro dispositivo. Arquivos de save construídos de forma maliciosa podem prejudicar seu computador. Você confia no criador deste save e em todos que podem ter alterado o arquivo?"
 
     # renpy/common/00gui.rpy:460
     old "Do you trust the device the save was created on? You should only choose yes if you are the device's sole user."
-    new "Do you trust the device the save was created on? You should only choose yes if you are the device's sole user."
+    new "Você confia no dispositivo em que o save foi criado? Só escolha sim se você for o único usuário do dispositivo."
 
     # renpy/common/00keymap.rpy:325
     old "Failed to save screenshot as %s."
@@ -804,35 +804,35 @@ translate portuguese strings:
 
     # renpy/common/00speechbubble.rpy:436
     old "(clear retained bubbles)"
-    new '(clear retained bubbles)'
+    new '(limpar balões retidos)'
 
     # renpy/common/00sync.rpy:70
     old "Sync downloaded."
-    new 'Sync downloaded.'
+    new 'Sincronização concluída.'
 
     # renpy/common/00sync.rpy:184
     old "Could not connect to the Ren'Py Sync server."
-    new "Could not connect to the Ren'Py Sync server."
+    new "Não foi possível conectar ao servidor de sincronização do Ren'Py."
 
     # renpy/common/00sync.rpy:186
     old "The Ren'Py Sync server timed out."
-    new "The Ren'Py Sync server timed out."
+    new "O servidor de sincronização do Ren'Py atingiu o tempo limite."
 
     # renpy/common/00sync.rpy:188
     old "An unknown error occurred while connecting to the Ren'Py Sync server."
-    new "An unknown error occurred while connecting to the Ren'Py Sync server."
+    new "Ocorreu um erro desconhecido ao conectar ao servidor de sincronização do Ren'Py."
 
     # renpy/common/00sync.rpy:204
     old "The Ren'Py Sync server does not have a copy of this sync. The sync ID may be invalid, or it may have timed out."
-    new "The Ren'Py Sync server does not have a copy of this sync. The sync ID may be invalid, or it may have timed out."
+    new "O servidor de sincronização do Ren'Py não possui uma cópia desta sincronização. O ID de sincronização pode ser inválido ou ter expirado."
 
     # renpy/common/00sync.rpy:305
     old "Please enter the sync ID you generated.\nNever enter a sync ID you didn't create yourself."
-    new "Please enter the sync ID you generated.\nNever enter a sync ID you didn't create yourself."
+    new "Digite o ID de sincronização que você gerou.\nNunca digite um ID de sincronização que você não criou."
 
     # renpy/common/00sync.rpy:324
     old "The sync ID is not in the correct format."
-    new 'The sync ID is not in the correct format.'
+    new 'O ID de sincronização não está no formato correto.'
 
     # renpy/common/00sync.rpy:344
     old "The sync could not be decrypted."
@@ -840,39 +840,39 @@ translate portuguese strings:
 
     # renpy/common/00sync.rpy:367
     old "The sync belongs to a different game."
-    new 'The sync belongs to a different game.'
+    new 'A sincronização pertence a outro jogo.'
 
     # renpy/common/00sync.rpy:372
     old "The sync contains a file with an invalid name."
-    new 'The sync contains a file with an invalid name.'
+    new 'A sincronização contém um arquivo com nome inválido.'
 
     # renpy/common/00sync.rpy:425
     old "This will upload your saves to the {a=https://sync.renpy.org}Ren'Py Sync Server{/a}.\nDo you want to continue?"
-    new "This will upload your saves to the {a=https://sync.renpy.org}Ren'Py Sync Server{/a}.\nDo you want to continue?"
+    new "Isso enviará seus saves ao {a=https://sync.renpy.org}servidor de sincronização do Ren'Py{/a}.\nDeseja continuar?"
 
     # renpy/common/00sync.rpy:457
     old "Enter Sync ID"
-    new 'Enter Sync ID'
+    new 'Digite o ID de sincronização'
 
     # renpy/common/00sync.rpy:468
     old "This will contact the {a=https://sync.renpy.org}Ren'Py Sync Server{/a}."
-    new "This will contact the {a=https://sync.renpy.org}Ren'Py Sync Server{/a}."
+    new "Isso entrará em contato com o {a=https://sync.renpy.org}servidor de sincronização do Ren'Py{/a}."
 
     # renpy/common/00sync.rpy:498
     old "Sync Success"
-    new 'Sync Success'
+    new 'Sincronização concluída'
 
     # renpy/common/00sync.rpy:501
     old "The Sync ID is:"
-    new 'The Sync ID is:'
+    new 'O ID de sincronização é:'
 
     # renpy/common/00sync.rpy:507
     old "You can use this ID to download your save on another device.\nThis sync will expire in an hour.\nRen'Py Sync is supported by {a=https://www.renpy.org/sponsors.html}Ren'Py's Sponsors{/a}."
-    new "You can use this ID to download your save on another device.\nThis sync will expire in an hour.\nRen'Py Sync is supported by {a=https://www.renpy.org/sponsors.html}Ren'Py's Sponsors{/a}."
+    new "Você pode usar este ID para baixar o save em outro dispositivo.\nEsta sincronização expirará em uma hora.\nO Ren'Py Sync é mantido pelos {a=https://www.renpy.org/sponsors.html}patrocinadores do Ren'Py{/a}."
 
     # renpy/common/00sync.rpy:511
     old "Continue"
-    new 'Continue'
+    new 'Continuar'
 
     # renpy/common/00sync.rpy:536
     old "Sync Error"

@@ -553,7 +553,7 @@ define quiet_company = Achievement(
 )
 
 define beneath_the_spots = Achievement(
-    name=_("Beneath the Spots"),
+    name=_("Beneath the Stars, A Spot For Us"),
     id="beneath_the_spots",
     description=_("Reach +5 affinity with Vivienne."),
     unlocked_image=Transform("gui/window_icon.png", matrixcolor=TintMatrix("#4A5D57")),

@@ -677,3 +677,11 @@ translate portuguese strings:
     old "Survive the reverie, no matter what it cost."
     new "Sobreviva ao devaneio, custe o que custar."
 
+# TODO: Translation updated at 2026-12-18 15:39
+
+translate portuguese strings:
+
+    # game/achievements.rpy:555
+    old "Beneath the Stars, A Spot For Us"
+    new "Sob as Estrelas, um Lugar para Nós"
+

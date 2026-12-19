@@ -23,7 +23,7 @@ define gui.show_name = True
 
 ## The version of the game.
 
-define config.version = "0.6.1"
+define config.version = "0.6.5-dbver"
 
 
 ## Text that is placed on the game's about screen. Place the text between the
@@ -33,8 +33,8 @@ define gui.about = _p("""
 A game created during the Digital Games course.\n
 Made originally as a board game, turned digital as a VN.\n
 Special thanks to Izaquiel, for giving me the final push to start making this game.\n
-Thanks to Enrico, Joel, Hudson and Pedro for creative feedback, playtesting, and supporting this silly idea.\n
-And of course, thanks to Mikael and Luiza for the original board prototype plus refining College Kittens.\n
+Thanks to Enrico, joelmbn, lupysz and cloudye for creative feedback, playtesting, and supporting this silly idea.\n
+Dino Brake is a property of JoelMbn, all rights reserved.\n
 While I'd love to have more people here, I think it's so fun this chaos already lol.\n
 
 Discord Rich Presence: Jan "Lezalith" Masek (LezCave.com)\n
